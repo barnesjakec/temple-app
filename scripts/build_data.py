@@ -54,12 +54,13 @@ def log(msg: str) -> None:
     log_lines.append(msg)
 
 
-def api_get(url: str, params: dict, tries: int = 4) -> dict:
-    params = {"format": "json", "formatversion": "2", **params}
+def api_get(url: str, params: dict, tries: int = 8) -> dict:
+    params = {"format": "json", "formatversion": "2", "maxlag": "5", **params}
     for attempt in range(tries):
         r = SESSION.get(url, params=params, timeout=60)
-        if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(2 + attempt * 3)
+        if r.status_code == 429 or r.status_code >= 500 or "maxlag" in r.text[:200]:
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(int(wait) if wait.isdigit() else 5 * (attempt + 1))
             continue
         r.raise_for_status()
         return r.json()
@@ -238,6 +239,12 @@ def parse_list() -> list[dict]:
             # The first table a temple appears in wins (dedicated temples table first).
             temples.setdefault(t["id"], t)
     log(f"List page: {len(temples)} temples")
+    by_section: dict[str, int] = {}
+    for t in temples.values():
+        by_section[t["listSection"]] = by_section.get(t["listSection"], 0) + 1
+    log("List sections: " + "; ".join(f"{k}: {v}" for k, v in by_section.items()))
+    odd = [t["name"] for t in temples.values() if not t.get("wikipediaTitle")]
+    log(f"Rows without a temple article link ({len(odd)}): {odd[:40]}")
     return list(temples.values())
 
 
@@ -252,6 +259,7 @@ def parse_comparison(temples: list[dict]) -> None:
     for table in soup.select("table.wikitable"):
         headers, body = expand_table(table)
         name_i = first_col(headers, "name", "temple")
+        log(f"Comparison table headers: {headers}")
         if name_i is None:
             continue
         cols = {
@@ -333,7 +341,8 @@ def add_coords_and_images(temples: list[dict]) -> None:
     # are usually fair-use renderings, so they come back missing here and are skipped.
     files = sorted({t["_pageimage"] for t in temples if t.get("_pageimage")})
     info: dict[str, dict] = {}
-    for chunk in batched(files, 50):
+    for chunk in batched(files, 20):
+        time.sleep(2)
         data = api_get(
             COMMONS_API,
             {
@@ -413,7 +422,14 @@ def main() -> int:
         REPORT.write_text("\n".join(log_lines) + "\n")
         return 1
     parse_comparison(temples)
-    add_coords_and_images(temples)
+    try:
+        add_coords_and_images(temples)
+    except requests.HTTPError as e:
+        log(f"WARNING: coordinates/photos step stopped early: {e}")
+        for t in temples:
+            t.pop("_pageimage", None)
+            t.setdefault("location", None)
+            t.setdefault("photo", None)
     game_hints(temples)
     temples.sort(key=lambda t: t["name"].lower())
 
