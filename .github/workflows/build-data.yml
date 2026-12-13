@@ -19,7 +19,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,9 +28,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Build data/temples.json
-        run: python scripts/build_data.py
+        run: python -u scripts/build_data.py
       - name: Make silhouettes
-        run: python scripts/make_silhouettes.py ${{ inputs.all_silhouettes && '--all' || '' }}
+        run: python -u scripts/make_silhouettes.py ${{ inputs.all_silhouettes && '--all' || '' }}
       - name: Commit results
         if: always()
         run: |

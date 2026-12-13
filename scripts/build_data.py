@@ -675,6 +675,135 @@ def add_derived(temples: list[dict]) -> None:
             t["kmFromSaltLake"] = round(6371.0 * 2 * math.asin(math.sqrt(a)), 1)
 
 
+def wikitext_plain(v: str) -> str:
+    v = re.sub(r"<ref[^>]*/>", "", v)
+    v = re.sub(r"<ref[^>]*>.*?</ref>", "", v, flags=re.S)
+    v = re.sub(r"<!--.*?-->", "", v, flags=re.S)
+    v = re.sub(r"<br\s*/?>", ", ", v)
+    v = re.sub(r"<[^>]+>", "", v)
+    # {{convert|6800|sqft|...}} -> 6800 sqft
+    v = re.sub(r"\{\{\s*convert\s*\|([^|}]+)\|([^|}]+)[^}]*\}\}", r"\1 \2", v, flags=re.I)
+    v = re.sub(r"\{\{\s*(?:start date|dts|date)[^|}]*\|([^}]*)\}\}", lambda m: " ".join(p for p in m.group(1).split("|") if "=" not in p), v, flags=re.I)
+    v = re.sub(r"\{\{\s*(?:plainlist|ubl|unbulleted list|flatlist|hlist)\s*\|", "", v, flags=re.I)
+    v = re.sub(r"\{\{[^{}]*\}\}", "", v)
+    v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
+    v = re.sub(r"\[https?://\S+\s+([^\]]*)\]", r"\1", v)
+    v = re.sub(r"'''?", "", v)
+    v = re.sub(r"^\s*\*\s*", "", v, flags=re.M)
+    v = v.replace("}}", "").replace("{{", "")
+    return re.sub(r"\s+", " ", v).strip(" ,;")
+
+
+def infobox_params(text: str) -> dict[str, str]:
+    m = re.search(r"\{\{\s*Infobox[^|\n]*temple", text, flags=re.I)
+    if not m:
+        return {}
+    # walk to the matching closing braces
+    depth, i = 0, m.start()
+    while i < len(text):
+        if text.startswith("{{", i):
+            depth, i = depth + 1, i + 2
+            continue
+        if text.startswith("}}", i):
+            depth, i = depth - 1, i + 2
+            if depth == 0:
+                break
+            continue
+        i += 1
+    body = text[m.start() + 2 : i - 2]
+    # split on top-level pipes
+    parts, buf, d = [], [], 0
+    j = 0
+    while j < len(body):
+        two = body[j : j + 2]
+        if two in ("{{", "[["):
+            d += 1; buf.append(two); j += 2; continue
+        if two in ("}}", "]]"):
+            d -= 1; buf.append(two); j += 2; continue
+        if body[j] == "|" and d == 0:
+            parts.append("".join(buf)); buf = []; j += 1; continue
+        buf.append(body[j]); j += 1
+    parts.append("".join(buf))
+    out = {}
+    for p in parts[1:]:
+        if "=" in p:
+            k, v = p.split("=", 1)
+            k = k.strip().lower().replace(" ", "_")
+            v = wikitext_plain(v)
+            if k and v:
+                out[k] = v
+    return out
+
+
+INFOBOX_FIELDS = {
+    # data-file field: infobox keys to try, in order
+    "exteriorFinish": ("exterior_finish", "finish", "exterior"),
+    "architect": ("architect", "designer", "architects"),
+    "architecturalStyle": ("architectural_style", "style", "design"),
+    "openHouse": ("open_house", "open_house_dates", "open_house_date"),
+    "openHouseAttendance": ("open_house_attendance", "attendance", "visitors"),
+    "ordinanceRooms": ("ordinance_rooms", "endowment_rooms", "instruction_rooms"),
+    "sealingRoomsInfobox": ("sealing_rooms",),
+    "siteAreaInfobox": ("site", "site_area"),
+    "dedicatedByInfobox": ("dedicated_by", "dedicator"),
+}
+
+
+def add_infoboxes(temples: list[dict]) -> None:
+    by_title = {t["wikipediaTitle"]: t for t in temples if t.get("wikipediaTitle")}
+    key_counts: dict[str, int] = {}
+    found = 0
+    for chunk in batched(list(by_title), 50):
+        pages, _ = query_all(WP_API, {
+            "action": "query", "titles": "|".join(chunk), "prop": "revisions",
+            "rvprop": "content", "rvslots": "main",
+        })
+        for page in pages:
+            t = by_title.get(page["title"])
+            revs = page.get("revisions") or []
+            if not t or not revs:
+                continue
+            text = revs[0].get("slots", {}).get("main", {}).get("content", "")
+            params = infobox_params(text)
+            if not params:
+                continue
+            found += 1
+            for k in params:
+                key_counts[k] = key_counts.get(k, 0) + 1
+            for field, keys in INFOBOX_FIELDS.items():
+                for k in keys:
+                    if params.get(k):
+                        t[field] = params[k][:300]
+                        break
+        time.sleep(1)
+    for t in temples:
+        a = t.pop("openHouseAttendance", None)
+        if a:
+            n = re.search(r"([\d,]{3,})", a)
+            t["openHouseAttendance"] = int(n.group(1).replace(",", "")) if n else None
+            if t["openHouseAttendance"] is None:
+                del t["openHouseAttendance"]
+        for f in ("ordinanceRooms",):
+            if t.get(f):
+                n = re.match(r"(\d+)", t[f])
+                t[f] = int(n.group(1)) if n else t[f]
+        if not t.get("sealingRooms") and t.get("sealingRoomsInfobox"):
+            n = re.match(r"(\d+)", t["sealingRoomsInfobox"])
+            if n:
+                t["sealingRooms"] = int(n.group(1))
+        t.pop("sealingRoomsInfobox", None)
+        if not t.get("dedicatedBy") and t.get("dedicatedByInfobox"):
+            t["dedicatedBy"] = t["dedicatedByInfobox"]
+        t.pop("dedicatedByInfobox", None)
+        if not t.get("siteAreaAcres") and t.get("siteAreaInfobox"):
+            t["siteAreaAcres"] = number_from(t["siteAreaInfobox"], r"(?:acres?|acre)")
+        t.pop("siteAreaInfobox", None)
+        # Written later in the app's own words, each with a link to its Church Newsroom source.
+        t["designNotes"] = {"motifs": None, "motifsSource": None, "localTouches": None, "localTouchesSource": None}
+    top = sorted(key_counts.items(), key=lambda kv: -kv[1])[:45]
+    log(f"Infoboxes: {found} temples; keys seen: {top}")
+
+
 EASY = {
     "salt-lake-temple", "washington-d-c-temple", "laie-hawaii-temple", "nauvoo-illinois-temple",
     "san-diego-california-temple", "kirtland-temple", "mesa-arizona-temple", "manti-utah-temple",
@@ -712,6 +841,10 @@ def main() -> int:
         log(f"STOP: coordinates/photos step failed ({e}). Keeping the previous data file.")
         REPORT.write_text("\n".join(log_lines) + "\n")
         return 1
+    try:
+        add_infoboxes(temples)
+    except Exception as e:
+        log(f"Infobox step skipped: {e}")
     add_places(temples)
     add_elevation(temples)
     add_derived(temples)
@@ -727,7 +860,9 @@ def main() -> int:
     for field in ("floorAreaSqFt", "elevationM", "announced", "groundbreaking", "dedicated", "sealingRooms",
                   "endowmentRooms", "baptistries", "rededications", "country", "region", "commonsCategory",
                   "heightFt", "style", "endowmentStyle", "designer", "dedicatedBy", "renovationClosed",
-                  "renovationReopened", "daysAnnouncedToDedicated", "daysGroundbreakingToDedicated"):
+                  "renovationReopened", "daysAnnouncedToDedicated", "daysGroundbreakingToDedicated",
+                  "exteriorFinish", "architect", "architecturalStyle", "openHouse", "openHouseAttendance",
+                  "ordinanceRooms", "siteAreaAcres", "photo", "location", "kmFromSaltLake"):
         log(f"With {field}: {sum(1 for t in temples if t.get(field))}")
 
     out = {

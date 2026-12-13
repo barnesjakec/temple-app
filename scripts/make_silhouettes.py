@@ -42,7 +42,8 @@ SAMPLE = [
 
 SIZE = 512
 UA = {"User-Agent": "TempleAppDataBuilder/0.1 (private hobby app; silhouette build)"}
-MAX_CANDIDATES = 6
+MAX_CANDIDATES = 4
+GOOD_ENOUGH = 0.7
 SKIP_WORDS = ("interior", "inside", "room", "font", "baptist", "sign", "plaque", "statue", "moroni", "map",
               "logo", "painting", "drawing", "rendering", "aerial", "drone", "construction", "groundbreaking",
               "model", "door", "detail", "window", "panorama", "visitor")
@@ -50,7 +51,7 @@ PICKS = OUT / "picks.json"  # optional {"temple-id": "File_name.jpg"} to pin a p
 
 
 def fetch(url: str) -> bytes:
-    for attempt in range(6):
+    for attempt in range(4):
         r = requests.get(url, headers=UA, timeout=60)
         if r.status_code == 429 or r.status_code >= 500:
             wait = r.headers.get("Retry-After", "")
@@ -156,23 +157,33 @@ def main() -> int:
     session = new_session("isnet-general-use")
     picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
     credits, rows, problems = [], [], []
+    deadline = time.time() + 25 * 60
     for tid in ids:
+        if time.time() > deadline:
+            problems.append(f"{tid}: stopped, out of time for this run")
+            continue
         t = temples.get(tid)
         if not t:
             problems.append(f"{tid}: not in data file (name may differ)")
             continue
         best = None
         tried = 0
-        for p in candidates(t, picks):
+        cands = candidates(t, picks)
+        print(f"{t['name']}: {len(cands)} candidate photos", flush=True)
+        for p in cands:
             try:
                 photo = Image.open(io.BytesIO(fetch(p["thumbUrl"] or p["url"]))).convert("RGB")
+                photo.thumbnail((900, 900))
                 sil, coverage, quality = silhouette(photo, session)
                 tried += 1
+                print(f"  {p['file']}: score {quality}", flush=True)
             except Exception as e:  # keep going, report at the end
                 print(f"{t['name']} / {p['file']}: {e}")
                 continue
             if best is None or quality > best[3]:
                 best = (p, photo, sil, quality, coverage)
+            if quality >= GOOD_ENOUGH:
+                break
             time.sleep(1)
         if best is None:
             problems.append(f"{t['name']}: no usable free photo")
@@ -194,6 +205,7 @@ def main() -> int:
             "photosTried": tried,
         })
         rows.append((f"{t['name']} [{quality}]", t["game"]["difficulty"], photo, sil))
+        (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
 
     (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
     if rows:
