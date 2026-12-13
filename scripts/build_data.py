@@ -210,7 +210,8 @@ def parse_list() -> list[dict]:
         num_i = first_col(headers, "nº", "no.", "#")
         floor_i = first_col(headers, "floor", "area")
         site_i = find_col(headers, "site")
-        ded_i = first_col(headers, ("dedicat", "date"), "dedicat")
+        ded_i = next((i for i, h in enumerate(headers) if "dedicat" in h and "date" in h and "scheduled" not in h), None)
+        sched_i = next((i for i, h in enumerate(headers) if "dedication scheduled" in h and "date" in h), None)
         by_i = first_col(headers, ("dedicat", "by"), "by")
         closed_i = first_col(headers, "closed", "closure")
         reopen_i = first_col(headers, "reopen", "rededicat")
@@ -238,6 +239,7 @@ def parse_list() -> list[dict]:
                 "siteAreaAcres": number_from(get(site_i), r"acres?") if site_i is not None else None,
                 "dedicated": parse_date(get(ded_i)) if ded_i is not None else None,
                 "dedicatedBy": get(by_i) or None,
+                "dedicationScheduled": parse_date(get(sched_i)) if sched_i is not None else None,
                 "renovationClosed": parse_date(get(closed_i)) if closed_i is not None else None,
                 "renovationReopened": parse_date(get(reopen_i)) if reopen_i is not None else None,
             }
@@ -392,7 +394,12 @@ def add_coords_and_images(temples: list[dict]) -> None:
                 t["wikidataId"] = page["pageprops"]["wikibase_item"]
         time.sleep(0.5)
 
-    enrich_wikidata(temples)
+    try:
+        enrich_wikidata(temples)
+    except Exception as e:  # rate limits here shouldn't cost the photos
+        log(f"Wikidata step skipped: {e}")
+        for t in temples:
+            t.pop("_countryId", None)
 
     # Photo license check on Commons. Files that only exist on English Wikipedia
     # are usually fair-use renderings, so they come back missing here and are skipped.
@@ -521,6 +528,39 @@ REGIONS = US_STATES + [
 ]
 
 
+COUNTRIES = [
+    "United States", "Canada", "Mexico", "Guatemala", "El Salvador", "Honduras", "Nicaragua", "Costa Rica",
+    "Panama", "Belize", "Dominican Republic", "Haiti", "Jamaica", "Puerto Rico", "Cuba", "Trinidad and Tobago",
+    "Bahamas", "Barbados", "Colombia", "Venezuela", "Ecuador", "Peru", "Bolivia", "Chile", "Argentina",
+    "Uruguay", "Paraguay", "Brazil", "Guyana", "Suriname", "United Kingdom", "England", "Scotland", "Wales",
+    "Northern Ireland", "Ireland", "Portugal", "Spain", "France", "Belgium", "Netherlands", "Germany",
+    "Switzerland", "Austria", "Italy", "Denmark", "Norway", "Sweden", "Finland", "Poland", "Czech Republic",
+    "Hungary", "Ukraine", "Russia", "Romania", "Bulgaria", "Greece", "Cyprus", "Turkey", "Israel", "Lebanon",
+    "United Arab Emirates", "UAE", "Bahrain", "Kazakhstan", "Mongolia", "India", "Pakistan", "Sri Lanka",
+    "Bangladesh", "Nepal", "Thailand", "Cambodia", "Vietnam", "Laos", "Malaysia", "Singapore", "Indonesia",
+    "Philippines", "Taiwan", "China", "Hong Kong", "Japan", "South Korea", "Korea", "Australia", "New Zealand",
+    "Papua New Guinea", "Fiji", "Samoa", "American Samoa", "Tonga", "Tahiti", "French Polynesia", "Vanuatu",
+    "Kiribati", "Marshall Islands", "Micronesia", "Guam", "Solomon Islands", "New Caledonia", "Nigeria", "Ghana",
+    "Ivory Coast", "Côte d'Ivoire", "Sierra Leone", "Liberia", "Benin", "Togo", "Cameroon", "Gabon",
+    "Republic of the Congo", "DR Congo", "Democratic Republic of the Congo", "Congo", "Angola", "Zambia",
+    "Zimbabwe", "Mozambique", "Malawi", "Madagascar", "South Africa", "Botswana", "Namibia", "Kenya", "Uganda",
+    "Tanzania", "Rwanda", "Burundi", "Ethiopia", "Cape Verde", "Senegal", "Mali", "Burkina Faso", "Niger",
+    "Egypt", "Morocco", "Tunisia", "Cabo Verde", "Guinea", "Equatorial Guinea", "Lesotho", "Eswatini",
+]
+
+
+# Temples whose names don't follow "City Region Temple".
+PLACE_OVERRIDES = {
+    "salt-lake-temple": ("Salt Lake City", "Utah", "United States"),
+    "washington-d-c-temple": ("Kensington", "Maryland", "United States"),
+    "kirtland-temple": ("Kirtland", "Ohio", "United States"),
+    "nauvoo-temple": ("Nauvoo", "Illinois", "United States"),
+    "far-west-temple": ("Far West", "Missouri", "United States"),
+    "adam-ondi-ahman-temple": ("Adam-ondi-Ahman", "Missouri", "United States"),
+    "temple-lot": ("Independence", "Missouri", "United States"),
+}
+
+
 def add_places(temples: list[dict]) -> None:
     """City and state/province from the temple's name ('Boise Idaho Temple'),
     country from Wikidata. Names that don't follow the pattern keep city only."""
@@ -535,15 +575,22 @@ def add_places(temples: list[dict]) -> None:
                 break
         if region in US_STATES and not country:
             t["country"] = country = "United States"
+        if not country and region in REGIONS[50:58]:
+            t["country"] = country = "Canada"
+        if not country:
+            for c in sorted(COUNTRIES, key=len, reverse=True):
+                if base.endswith(" " + c) or base == c:
+                    t["country"] = country = c
+                    break
         if country:
-            for c in (country, "Mexico", "DR Congo", "Congo"):
+            for c in sorted({country, "Mexico", "DR Congo", "Congo", "England", "Scotland"}, key=len, reverse=True):
                 if base.endswith(" " + c):
                     base = base[: -len(c) - 1].strip()
                     break
         t["city"] = base or None
         t["region"] = region
-        if base == "Washington D.C." or t["id"] == "washington-d-c-temple":
-            t["city"], t["region"] = "Washington, D.C. area", "Maryland"
+        if t["id"] in PLACE_OVERRIDES:
+            t["city"], t["region"], t["country"] = PLACE_OVERRIDES[t["id"]]
     log(f"Places: region for {sum(1 for t in temples if t.get('region'))}, country for {sum(1 for t in temples if t.get('country'))}")
 
 
@@ -662,11 +709,9 @@ def main() -> int:
     try:
         add_coords_and_images(temples)
     except requests.HTTPError as e:
-        log(f"WARNING: coordinates/photos step stopped early: {e}")
-        for t in temples:
-            t.pop("_pageimage", None)
-            t.setdefault("location", None)
-            t.setdefault("photo", None)
+        log(f"STOP: coordinates/photos step failed ({e}). Keeping the previous data file.")
+        REPORT.write_text("\n".join(log_lines) + "\n")
+        return 1
     add_places(temples)
     add_elevation(temples)
     add_derived(temples)

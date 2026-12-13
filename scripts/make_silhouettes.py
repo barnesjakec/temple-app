@@ -76,14 +76,28 @@ def category_files(category: str) -> list[str]:
     return names
 
 
+def search_files(name: str) -> list[str]:
+    data = bd.api_get(bd.COMMONS_API, {
+        "action": "query", "list": "search", "srsearch": f'"{name}"', "srnamespace": 6, "srlimit": 30,
+    })
+    names = []
+    for m in data.get("query", {}).get("search", []):
+        n = m["title"][5:]
+        low = n.lower()
+        if low.endswith((".jpg", ".jpeg", ".png")) and not any(w in low for w in SKIP_WORDS):
+            names.append(n)
+    return names
+
+
 def candidates(t: dict, picks: dict) -> list[dict]:
     if t["id"] in picks:
         info = bd.commons_info([picks[t["id"]].replace("_", " ")])
         return list(info.values())
     out = [t["photo"]] if t.get("photo") else []
-    if t.get("commonsCategory"):
+    if True:
         try:
-            names = [n for n in category_files(t["commonsCategory"]) if not out or n.replace(" ", "_") != out[0]["file"]]
+            names = category_files(t["commonsCategory"]) if t.get("commonsCategory") else search_files(t["name"])
+            names = [n for n in names if not out or n.replace(" ", "_") != out[0]["file"]]
             info = bd.commons_info(names[:20])
             extra = [p for p in info.values() if (p.get("width") or 0) >= 800 and (p.get("width") or 0) >= (p.get("height") or 0) * 0.8]
             out += extra[: MAX_CANDIDATES - len(out)]
