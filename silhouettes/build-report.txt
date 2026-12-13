@@ -1,3 +1,16 @@
-Made 13 silhouettes
-Skipped: Bismarck North Dakota Temple: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/e/ea/BismarkTemple7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-Skipped: Spokane Washington Temple: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/18/Spokane_Temple_by_colors_fade.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+Made 0 silhouettes
+Skipped: Salt Lake Temple: no usable free photo
+Skipped: Washington D.C. Temple: no usable free photo
+Skipped: Laie Hawaii Temple: no usable free photo
+Skipped: Nauvoo Illinois Temple: no usable free photo
+Skipped: San Diego California Temple: no usable free photo
+Skipped: Bern Switzerland Temple: no usable free photo
+Skipped: Manti Utah Temple: no usable free photo
+Skipped: Oakland California Temple: no usable free photo
+Skipped: Idaho Falls Idaho Temple: no usable free photo
+Skipped: Boise Idaho Temple: no usable free photo
+Skipped: Anchorage Alaska Temple: no usable free photo
+Skipped: Bismarck North Dakota Temple: no usable free photo
+Skipped: Medford Oregon Temple: no usable free photo
+Skipped: Columbia River Washington Temple: no usable free photo
+Skipped: Spokane Washington Temple: no usable free photo

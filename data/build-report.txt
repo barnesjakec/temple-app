@@ -1,12 +1,45 @@
+List table 'Destroyed' headers: ['image', '', 'name', 'status', 'area / floor', 'area / site', 'dedication / date', 'dedication / by', '']
+List table 'Temple not in use' headers: ['image', '', 'name', 'status', 'area / floor', 'area / site', 'dedication / date', 'dedication / by', '']
+List table 'Dedicated' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'dedication / date', 'dedication / by', '']
+List table 'Dedication scheduled' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'dedication scheduled / date', 'dedication scheduled / by', '']
+List table 'Under construction' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'ground\xadbreaking / date', 'ground\xadbreaking / by', '']
+List table 'Groundbreaking scheduled' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'ground\xadbreaking scheduled / date', 'ground\xadbreaking scheduled / by', '']
+List table 'Announced' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'announced / date', 'announced / by', '']
+List table 'Under renovation' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'original dedication / date', 'original dedication / by', '']
+List table 'Under renovation' headers: ['image', 'nº', 'name', 'status', 'area / floor', 'area / site', 'original dedication / date', 'original dedication / by', '']
+List table 'Under renovation' headers: ['', '', 'name', 'status', 'area / floor', 'area / site', 'dedication / date', 'dedication / by', '']
+List table 'Efforts suspended' headers: ['', '', 'name', 'status', 'area / floor', 'area / site', 'announced / date', 'announced / by', '']
 List page: 393 temples
 List sections: Destroyed: 2; Temple not in use: 1; Dedicated: 231; Dedication scheduled: 5; Under construction: 63; Announced: 86; Under renovation: 1; Efforts suspended: 4
 Rows without a temple article link (0): []
 Comparison table headers: ['#', 'status', 'name', 'site', 'floor', 'height', 'baptistries', 'endowment rooms', 'endowment style', 'sealing rooms', 'style', 'designer', 'visitor center']
 Comparison table headers: ['#', 'status', 'name', 'announcement / date', 'announcement / by', 'groundbreaking / date', 'groundbreaking / by', 'open house', 'dedication / date', 'dedication / by', 'president']
 Comparison table headers: ['#', 'name', 'status', 'rededication / open house', 'rededication / date', 'rededication / by', '2nd rededication / open house', '2nd rededication / date', '2nd rededication / by', '']
-Comparison page: matched 47 rows
-Photos: 302 free, 5 skipped as non-free or not on Commons
+Comparison page: matched 824 rows, 1 unmatched
+WARNING: coordinates/photos step stopped early: 429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?format=json&formatversion=2&maxlag=5&action=wbgetentities&ids=Q7722881%7CQ7722998%7CQ7723005%7CQ7722926%7CQ7722914%7CQ7722990%7CQ107028068%7CQ5909268%7CQ7722939%7CQ7722889%7CQ9557621%7CQ7722971%7CQ7722886%7CQ7722883%7CQ7722984%7CQ7722922%7CQ7722914%7CQ7722989%7CQ7722904%7CQ9557641%7CQ7723001%7CQ7722895%7CQ7722924%7CQ5909250%7CQ7722985%7CQ106630156%7CQ7722995%7CQ7722950%7CQ7722939%7CQ7722966%7CQ7722987%7CQ7722889%7CQ3290200%7CQ7722956%7CQ7723005%7CQ108179295%7CQ7722886%7CQ7722918%7CQ7722883%7CQ7722977%7CQ7722976%7CQ7722990%7CQ7722988%7CQ137640119%7CQ7722993%7CQ7722903%7CQ3844779%7CQ3850068%7CQ3112714%7CQ3849540&props=claims
+Places: region for 169, country for 157
+Elevation: 331 temples (331 from terrain model)
 Status counts: announced 86, closed 2, construction 63, dedication_scheduled 7, operating 223, other 7, renovation 5
-With coordinates: 222
-With height: 0
-With floor area: 345
+With coordinates: 331
+With height: 164
+With floorAreaSqFt: 345
+With elevationM: 330
+With announced: 392
+With groundbreaking: 304
+With dedicated: 240
+With sealingRooms: 252
+With endowmentRooms: 252
+With baptistries: 254
+With rededications: 43
+With country: 157
+With region: 169
+With commonsCategory: 0
+With heightFt: 164
+With style: 182
+With endowmentStyle: 173
+With designer: 138
+With dedicatedBy: 391
+With renovationClosed: 0
+With renovationReopened: 0
+With daysAnnouncedToDedicated: 238
+With daysGroundbreakingToDedicated: 238
