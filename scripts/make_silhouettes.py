@@ -23,6 +23,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from rembg import new_session, remove
 from scipy import ndimage
 
+import build_data as bd
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "temples.json"
 OUT = ROOT / "silhouettes"
@@ -40,11 +42,79 @@ SAMPLE = [
 
 SIZE = 512
 UA = {"User-Agent": "TempleAppDataBuilder/0.1 (private hobby app; silhouette build)"}
+MAX_CANDIDATES = 6
+SKIP_WORDS = ("interior", "inside", "room", "font", "baptist", "sign", "plaque", "statue", "moroni", "map",
+              "logo", "painting", "drawing", "rendering", "aerial", "drone", "construction", "groundbreaking",
+              "model", "door", "detail", "window", "panorama", "visitor")
+PICKS = OUT / "picks.json"  # optional {"temple-id": "File_name.jpg"} to pin a photo by hand
 
 
-def silhouette(photo: Image.Image, session) -> tuple[Image.Image, float]:
+def fetch(url: str) -> bytes:
+    for attempt in range(6):
+        r = requests.get(url, headers=UA, timeout=60)
+        if r.status_code == 429 or r.status_code >= 500:
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(int(wait) if wait.isdigit() else 5 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        return r.content
+    r.raise_for_status()
+    return b""
+
+
+def category_files(category: str) -> list[str]:
+    data = bd.api_get(bd.COMMONS_API, {
+        "action": "query", "list": "categorymembers", "cmtitle": "Category:" + category,
+        "cmtype": "file", "cmlimit": 60,
+    })
+    names = []
+    for m in data.get("query", {}).get("categorymembers", []):
+        name = m["title"][5:]
+        low = name.lower()
+        if low.endswith((".jpg", ".jpeg", ".png")) and not any(w in low for w in SKIP_WORDS):
+            names.append(name)
+    return names
+
+
+def candidates(t: dict, picks: dict) -> list[dict]:
+    if t["id"] in picks:
+        info = bd.commons_info([picks[t["id"]].replace("_", " ")])
+        return list(info.values())
+    out = [t["photo"]] if t.get("photo") else []
+    if t.get("commonsCategory"):
+        try:
+            names = [n for n in category_files(t["commonsCategory"]) if not out or n.replace(" ", "_") != out[0]["file"]]
+            info = bd.commons_info(names[:20])
+            extra = [p for p in info.values() if (p.get("width") or 0) >= 800 and (p.get("width") or 0) >= (p.get("height") or 0) * 0.8]
+            out += extra[: MAX_CANDIDATES - len(out)]
+        except Exception as e:
+            print(f"{t['name']}: category lookup failed: {e}")
+    return out
+
+
+def score(mask: np.ndarray, raw: np.ndarray) -> float:
+    """Higher is better: a solid building fully inside the frame, little clutter."""
+    h, w = mask.shape
+    ys, xs = np.where(mask)
+    bw, bh = xs.max() - xs.min() + 1, ys.max() - ys.min() + 1
+    solidity = mask.sum() / float(bw * bh)
+    side = (mask[:, :3].sum() + mask[:, -3:].sum()) / float(2 * 3 * h)
+    top = mask[:3, :].sum() / float(3 * w)
+    clutter = max(0.0, raw.sum() - mask.sum()) / float(mask.sum())
+    coverage = mask.mean()
+    aspect = bw / float(bh)
+    s = solidity - 3 * side - 3 * top - 1.5 * clutter
+    if not 0.08 <= coverage <= 0.65:
+        s -= 0.5
+    if not 0.6 <= aspect <= 3.5:
+        s -= 0.3
+    return round(float(s), 3)
+
+
+def silhouette(photo: Image.Image, session) -> tuple[Image.Image, float, float]:
     cut = remove(photo, session=session)  # RGBA with background removed
     alpha = np.array(cut.split()[-1]) > 128
+    raw = alpha.copy()
     # Keep the largest connected shape (the building), fill holes such as windows.
     labels, n = ndimage.label(alpha)
     if n == 0:
@@ -54,13 +124,14 @@ def silhouette(photo: Image.Image, session) -> tuple[Image.Image, float]:
     mask = ndimage.binary_fill_holes(mask)
     mask = ndimage.binary_opening(mask, iterations=2)
     coverage = float(mask.mean())
+    quality = score(mask, raw)
     ys, xs = np.where(mask)
     box = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
     img = Image.fromarray(np.where(mask, 0, 255).astype("uint8"), "L").crop(box)
     img = ImageOps.contain(img, (SIZE - 40, SIZE - 40))
     canvas = Image.new("L", (SIZE, SIZE), 255)
     canvas.paste(img, ((SIZE - img.width) // 2, SIZE - 20 - img.height))
-    return canvas, coverage
+    return canvas, coverage, quality
 
 
 def main() -> int:
@@ -69,24 +140,30 @@ def main() -> int:
     ids = [i for i, t in temples.items() if t["game"]["eligible"]] if "--all" in sys.argv else SAMPLE
     OUT.mkdir(exist_ok=True)
     session = new_session("isnet-general-use")
+    picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
     credits, rows, problems = [], [], []
     for tid in ids:
         t = temples.get(tid)
         if not t:
             problems.append(f"{tid}: not in data file (name may differ)")
             continue
-        p = t.get("photo")
-        if not p:
-            problems.append(f"{t['name']}: no free Commons photo")
+        best = None
+        tried = 0
+        for p in candidates(t, picks):
+            try:
+                photo = Image.open(io.BytesIO(fetch(p["thumbUrl"] or p["url"]))).convert("RGB")
+                sil, coverage, quality = silhouette(photo, session)
+                tried += 1
+            except Exception as e:  # keep going, report at the end
+                print(f"{t['name']} / {p['file']}: {e}")
+                continue
+            if best is None or quality > best[3]:
+                best = (p, photo, sil, quality, coverage)
+            time.sleep(1)
+        if best is None:
+            problems.append(f"{t['name']}: no usable free photo")
             continue
-        try:
-            r = requests.get(p["thumbUrl"] or p["url"], headers=UA, timeout=60)
-            r.raise_for_status()
-            photo = Image.open(io.BytesIO(r.content)).convert("RGB")
-            sil, coverage = silhouette(photo, session)
-        except Exception as e:  # keep going, report at the end
-            problems.append(f"{t['name']}: {e}")
-            continue
+        p, photo, sil, quality, coverage = best
         sil.save(OUT / f"{tid}.png", optimize=True)
         credits.append({
             "id": tid,
@@ -99,9 +176,10 @@ def main() -> int:
             "licenseUrl": p["licenseUrl"],
             "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
             "buildingCoverage": round(coverage, 3),
+            "qualityScore": quality,
+            "photosTried": tried,
         })
-        rows.append((t["name"], t["game"]["difficulty"], photo, sil))
-        time.sleep(1)
+        rows.append((f"{t['name']} [{quality}]", t["game"]["difficulty"], photo, sil))
 
     (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
     if rows:

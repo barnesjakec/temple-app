@@ -212,7 +212,10 @@ def parse_list() -> list[dict]:
         site_i = find_col(headers, "site")
         ded_i = first_col(headers, ("dedicat", "date"), "dedicat")
         by_i = first_col(headers, ("dedicat", "by"), "by")
+        closed_i = first_col(headers, "closed", "closure")
+        reopen_i = first_col(headers, "reopen", "rededicat")
         section = section_heading(table)
+        log(f"List table '{section}' headers: {headers}")
         for row in body:
             if name_i >= len(row):
                 continue
@@ -235,6 +238,8 @@ def parse_list() -> list[dict]:
                 "siteAreaAcres": number_from(get(site_i), r"acres?") if site_i is not None else None,
                 "dedicated": parse_date(get(ded_i)) if ded_i is not None else None,
                 "dedicatedBy": get(by_i) or None,
+                "renovationClosed": parse_date(get(closed_i)) if closed_i is not None else None,
+                "renovationReopened": parse_date(get(reopen_i)) if reopen_i is not None else None,
             }
             # The first table a temple appears in wins (dedicated temples table first).
             temples.setdefault(t["id"], t)
@@ -255,44 +260,69 @@ def parse_comparison(temples: list[dict]) -> None:
         log(f"Comparison page skipped: {e}")
         return
     by_id = {t["id"]: t for t in temples}
-    hits = 0
+    by_title = {norm_title(t["wikipediaTitle"]): t for t in temples if t.get("wikipediaTitle")}
+
+    def match(cell):
+        title = temple_link(cell)
+        if title and norm_title(title) in by_title:
+            return by_title[norm_title(title)]
+        name = clean(cell.get_text(" "))
+        for cand in (name, name + " Temple"):
+            if slugify(cand) in by_id:
+                return by_id[slugify(cand)]
+        return None
+
+    int_cols = {"baptistries": "baptistries", "endowment rooms": "endowmentRooms", "sealing rooms": "sealingRooms"}
+    text_cols = {"endowment style": "endowmentStyle", "style": "style", "designer": "designer"}
+    hits = unmatched = 0
     for table in soup.select("table.wikitable"):
         headers, body = expand_table(table)
         name_i = first_col(headers, "name", "temple")
         log(f"Comparison table headers: {headers}")
         if name_i is None:
             continue
-        cols = {
-            "heightFt": find_col(headers, "height"),
-            "announced": find_col(headers, "announce"),
-            "groundbreaking": find_col(headers, "groundbreak"),
-            "style": first_col(headers, "style", "design"),
-            "spires": find_col(headers, "spire"),
-        }
         for row in body:
             if name_i >= len(row):
                 continue
-            t = by_id.get(slugify(clean(row[name_i].get_text(" "))))
+            t = match(row[name_i])
             if not t:
+                unmatched += 1
                 continue
             hits += 1
-            for key, i in cols.items():
-                if i is None or i >= len(row):
+            for i, h in enumerate(headers):
+                if i >= len(row) or i == name_i:
                     continue
                 text = clean(row[i].get_text(" "))
-                if not text:
+                if not text or text in ("—", "-", "N/A", "TBA", "TBD"):
                     continue
-                if key == "heightFt":
+                if h == "height":
                     v = number_from(text, r"(?:ft|feet|′)")
                     if v:
                         t["heightFt"] = v
-                elif key in ("announced", "groundbreaking"):
+                elif h in int_cols:
+                    m = re.match(r"(\d+)", text)
+                    if m:
+                        t[int_cols[h]] = int(m.group(1))
+                elif h in text_cols:
+                    t[text_cols[h]] = text
+                elif h == "announcement / date":
+                    t["announced"] = parse_date(text) or t.get("announced")
+                elif h == "groundbreaking / date":
+                    t["groundbreaking"] = parse_date(text) or t.get("groundbreaking")
+                elif h == "dedication / date" and not t.get("dedicated"):
+                    t["dedicated"] = parse_date(text)
+                elif "rededication" in h and h.endswith("/ date"):
                     d = parse_date(text)
-                    if d:
-                        t[key] = d
-                else:
-                    t[key] = text
-    log(f"Comparison page: matched {hits} rows")
+                    if d and d not in t.setdefault("rededications", []):
+                        t["rededications"].append(d)
+    for t in temples:
+        if t.get("rededications"):
+            t["rededications"].sort()
+    log(f"Comparison page: matched {hits} rows, {unmatched} unmatched")
+
+
+def norm_title(title: str) -> str:
+    return title.replace("_", " ").strip().lower()
 
 
 def batched(seq, n):
@@ -300,11 +330,34 @@ def batched(seq, n):
         yield seq[i : i + n]
 
 
+def query_all(url: str, params: dict) -> list[dict]:
+    """action=query with continuation; returns merged pages plus redirect/normalize maps."""
+    pages: dict[str, dict] = {}
+    alias: dict[str, str] = {}
+    cont: dict = {}
+    while True:
+        data = api_get(url, {**params, **cont})
+        q = data.get("query", {})
+        for r in q.get("redirects", []) + q.get("normalized", []):
+            alias[r["to"]] = r["from"]
+        for page in q.get("pages", []):
+            cur = pages.setdefault(page["title"], {})
+            for k, v in page.items():
+                if isinstance(v, list) and isinstance(cur.get(k), list):
+                    cur[k].extend(v)
+                else:
+                    cur.setdefault(k, v)
+        if "continue" not in data:
+            break
+        cont = data["continue"]
+        time.sleep(0.5)
+    return list(pages.values()), alias
+
+
 def add_coords_and_images(temples: list[dict]) -> None:
-    titled = [t for t in temples if t.get("wikipediaTitle")]
-    by_title = {t["wikipediaTitle"]: t for t in titled}
+    by_title = {t["wikipediaTitle"]: t for t in temples if t.get("wikipediaTitle")}
     for chunk in batched(list(by_title), 50):
-        data = api_get(
+        pages, alias = query_all(
             WP_API,
             {
                 "action": "query",
@@ -312,55 +365,39 @@ def add_coords_and_images(temples: list[dict]) -> None:
                 "redirects": 1,
                 "prop": "coordinates|pageimages|pageprops",
                 "piprop": "name",
+                "pilimit": 50,
                 "ppprop": "wikibase_item",
+                "coprimary": "all",
                 "colimit": "max",
             },
         )
-        q = data.get("query", {})
-        alias = {r["to"]: r["from"] for r in q.get("redirects", [])}
-        alias.update({n["to"]: n["from"] for n in q.get("normalized", [])})
-        for page in q.get("pages", []):
+        for page in pages:
             orig = page["title"]
-            while orig in alias:
+            seen = set()
+            while orig in alias and orig not in seen:
+                seen.add(orig)
                 orig = alias[orig]
             t = by_title.get(orig) or by_title.get(page["title"])
             if not t:
                 continue
             t["wikipediaTitle"] = page["title"]
             t["wikipediaUrl"] = "https://en.wikipedia.org/wiki/" + page["title"].replace(" ", "_")
-            coords = page.get("coordinates")
+            coords = page.get("coordinates") or []
+            coords.sort(key=lambda c: 0 if c.get("primary") else 1)
             if coords:
-                t["location"] = {"lat": round(coords[0]["lat"], 6), "lon": round(coords[0]["lon"], 6)}
+                t["location"] = {"lat": round(coords[0]["lat"], 6), "lon": round(coords[0]["lon"], 6), "source": "wikipedia"}
             if page.get("pageimage"):
                 t["_pageimage"] = page["pageimage"]
             if page.get("pageprops", {}).get("wikibase_item"):
                 t["wikidataId"] = page["pageprops"]["wikibase_item"]
         time.sleep(0.5)
 
+    enrich_wikidata(temples)
+
     # Photo license check on Commons. Files that only exist on English Wikipedia
     # are usually fair-use renderings, so they come back missing here and are skipped.
     files = sorted({t["_pageimage"] for t in temples if t.get("_pageimage")})
-    info: dict[str, dict] = {}
-    for chunk in batched(files, 20):
-        time.sleep(2)
-        data = api_get(
-            COMMONS_API,
-            {
-                "action": "query",
-                "titles": "|".join("File:" + f for f in chunk),
-                "prop": "imageinfo",
-                "iiprop": "url|extmetadata|size",
-                "iiurlwidth": 1280,
-            },
-        )
-        norm = {n["to"]: n["from"] for n in data.get("query", {}).get("normalized", [])}
-        for page in data.get("query", {}).get("pages", []):
-            if page.get("missing") or "imageinfo" not in page:
-                continue
-            title = norm.get(page["title"], page["title"])
-            info[title[5:]] = page["imageinfo"][0]
-        time.sleep(0.5)
-
+    info = commons_info(files)
     skipped = 0
     for t in temples:
         f = t.pop("_pageimage", None)
@@ -368,27 +405,227 @@ def add_coords_and_images(temples: list[dict]) -> None:
         t["photo"] = None
         if not f:
             continue
-        ii = info.get(f) or info.get(f.replace("_", " "))
-        if not ii:
+        p = info.get(f.replace("_", " "))
+        if not p:
             skipped += 1
             continue
-        meta = ii.get("extmetadata", {})
-        lic = clean(BeautifulSoup(meta.get("LicenseShortName", {}).get("value", ""), "html.parser").get_text())
-        if meta.get("NonFree", {}).get("value") or not FREE_LICENSE.search(lic):
-            skipped += 1
-            continue
-        t["photo"] = {
-            "file": f,
-            "pageUrl": ii.get("descriptionurl"),
-            "url": ii.get("url"),
-            "thumbUrl": ii.get("thumburl"),
-            "width": ii.get("width"),
-            "height": ii.get("height"),
-            "author": clean(BeautifulSoup(meta.get("Artist", {}).get("value", ""), "html.parser").get_text()) or None,
-            "license": lic,
-            "licenseUrl": meta.get("LicenseUrl", {}).get("value"),
-        }
+        t["photo"] = p
     log(f"Photos: {sum(1 for t in temples if t['photo'])} free, {skipped} skipped as non-free or not on Commons")
+
+
+def commons_info(files: list[str]) -> dict[str, dict]:
+    """License-checked photo records keyed by file name (spaces, no 'File:')."""
+    out: dict[str, dict] = {}
+    for chunk in batched(files, 20):
+        time.sleep(2)
+        pages, _ = query_all(
+            COMMONS_API,
+            {
+                "action": "query",
+                "titles": "|".join("File:" + f for f in chunk),
+                "prop": "imageinfo",
+                "iiprop": "url|extmetadata|size|mime",
+                "iiurlwidth": 1280,
+            },
+        )
+        for page in pages:
+            if page.get("missing") or not page.get("imageinfo"):
+                continue
+            ii = page["imageinfo"][0]
+            meta = ii.get("extmetadata", {})
+            lic = clean(BeautifulSoup(meta.get("LicenseShortName", {}).get("value", ""), "html.parser").get_text())
+            if meta.get("NonFree", {}).get("value") or not FREE_LICENSE.search(lic):
+                continue
+            name = page["title"][5:]
+            out[name] = {
+                "file": name.replace(" ", "_"),
+                "pageUrl": ii.get("descriptionurl"),
+                "url": ii.get("url", "").split("?")[0],
+                "thumbUrl": (ii.get("thumburl") or "").split("?")[0] or None,
+                "width": ii.get("width"),
+                "height": ii.get("height"),
+                "mime": ii.get("mime"),
+                "author": clean(BeautifulSoup(meta.get("Artist", {}).get("value", ""), "html.parser").get_text()) or None,
+                "license": lic,
+                "licenseUrl": meta.get("LicenseUrl", {}).get("value"),
+            }
+    return out
+
+
+WIKIDATA_API = "https://www.wikidata.org/w/api.php"
+
+
+def enrich_wikidata(temples: list[dict]) -> None:
+    """Country, coordinate fallback, elevation (where Wikidata has it) and Commons category."""
+    ids = [t["wikidataId"] for t in temples if t.get("wikidataId")]
+    entities: dict[str, dict] = {}
+    for chunk in batched(ids, 50):
+        data = api_get(WIKIDATA_API, {"action": "wbgetentities", "ids": "|".join(chunk), "props": "claims"})
+        entities.update(data.get("entities", {}))
+        time.sleep(0.5)
+
+    def first(claims, prop):
+        for c in claims.get(prop, []):
+            v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
+            if v is not None:
+                return v
+        return None
+
+    country_ids = set()
+    for t in temples:
+        e = entities.get(t.get("wikidataId") or "", {})
+        claims = e.get("claims", {})
+        if not claims:
+            continue
+        coord = first(claims, "P625")
+        if coord and not t.get("location"):
+            t["location"] = {"lat": round(coord["latitude"], 6), "lon": round(coord["longitude"], 6), "source": "wikidata"}
+        cat = first(claims, "P373")
+        if cat:
+            t["commonsCategory"] = cat
+        elev = first(claims, "P2044")
+        if elev and "amount" in elev:
+            unit = elev.get("unit", "")
+            v = float(elev["amount"])
+            if unit.endswith("Q3710"):  # foot
+                v = v * 0.3048
+            t["_wdElevationM"] = round(v, 1)
+        country = first(claims, "P17")
+        if country:
+            t["_countryId"] = country["id"]
+            country_ids.add(country["id"])
+
+    labels: dict[str, str] = {}
+    for chunk in batched(sorted(country_ids), 50):
+        data = api_get(WIKIDATA_API, {"action": "wbgetentities", "ids": "|".join(chunk), "props": "labels", "languages": "en"})
+        for qid, e in data.get("entities", {}).items():
+            labels[qid] = e.get("labels", {}).get("en", {}).get("value", "")
+    for t in temples:
+        cid = t.pop("_countryId", None)
+        if cid and labels.get(cid):
+            t["country"] = labels[cid]
+    log(f"Wikidata: {len(entities)} items, country for {sum(1 for t in temples if t.get('country'))}")
+
+
+US_STATES = [
+    "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida",
+    "Georgia", "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine",
+    "Maryland", "Massachusetts", "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska",
+    "Nevada", "New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota", "Ohio",
+    "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas",
+    "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming",
+]
+REGIONS = US_STATES + [
+    "Alberta", "British Columbia", "Manitoba", "New Brunswick", "Nova Scotia", "Ontario", "Quebec", "Saskatchewan",
+    "Chihuahua", "Sonora", "Baja California", "Nuevo León", "Jalisco", "Puebla",
+]
+
+
+def add_places(temples: list[dict]) -> None:
+    """City and state/province from the temple's name ('Boise Idaho Temple'),
+    country from Wikidata. Names that don't follow the pattern keep city only."""
+    for t in temples:
+        base = re.sub(r"\s*\(.*?\)\s*", " ", t["name"])
+        base = re.sub(r"\s+Temple\s*$", "", base).strip()
+        country = t.get("country")
+        region = None
+        for r in sorted(REGIONS, key=len, reverse=True):
+            if base.endswith(" " + r):
+                region, base = r, base[: -len(r) - 1].strip()
+                break
+        if region in US_STATES and not country:
+            t["country"] = country = "United States"
+        if country:
+            for c in (country, "Mexico", "DR Congo", "Congo"):
+                if base.endswith(" " + c):
+                    base = base[: -len(c) - 1].strip()
+                    break
+        t["city"] = base or None
+        t["region"] = region
+        if base == "Washington D.C." or t["id"] == "washington-d-c-temple":
+            t["city"], t["region"] = "Washington, D.C. area", "Maryland"
+    log(f"Places: region for {sum(1 for t in temples if t.get('region'))}, country for {sum(1 for t in temples if t.get('country'))}")
+
+
+def add_elevation(temples: list[dict]) -> None:
+    """Ground elevation at each temple's coordinates from the Open-Meteo elevation API
+    (Copernicus 90 m terrain model, CC BY 4.0). Falls back to Wikidata's value."""
+    located = [t for t in temples if t.get("location")]
+    got = 0
+    for chunk in batched(located, 100):
+        try:
+            r = SESSION.get(
+                "https://api.open-meteo.com/v1/elevation",
+                params={
+                    "latitude": ",".join(str(t["location"]["lat"]) for t in chunk),
+                    "longitude": ",".join(str(t["location"]["lon"]) for t in chunk),
+                },
+                timeout=60,
+            )
+            r.raise_for_status()
+            for t, v in zip(chunk, r.json().get("elevation", [])):
+                if v is not None:
+                    t["elevationM"] = round(float(v), 1)
+                    t["elevationSource"] = "Copernicus DEM via Open-Meteo"
+                    got += 1
+        except Exception as e:
+            log(f"Elevation lookup failed for a batch: {e}")
+        time.sleep(1)
+    for t in temples:
+        wd = t.pop("_wdElevationM", None)
+        if "elevationM" not in t and wd is not None:
+            t["elevationM"], t["elevationSource"] = wd, "Wikidata"
+    log(f"Elevation: {sum(1 for t in temples if 'elevationM' in t)} temples ({got} from terrain model)")
+
+
+def add_derived(temples: list[dict]) -> None:
+    """Values the superlatives sort on, worked out once here."""
+    import math
+
+    def days(a, b):
+        try:
+            return (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
+        except (TypeError, ValueError):
+            return None  # partial dates (year or month only) are skipped
+
+    pts = [t for t in temples if t.get("location") and t["status"] not in ("other",)]
+    for t in pts:
+        la1, lo1 = math.radians(t["location"]["lat"]), math.radians(t["location"]["lon"])
+        best, best_t = None, None
+        for u in pts:
+            if u is t:
+                continue
+            la2, lo2 = math.radians(u["location"]["lat"]), math.radians(u["location"]["lon"])
+            a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+            d = 6371.0 * 2 * math.asin(math.sqrt(a))
+            if best is None or d < best:
+                best, best_t = d, u
+        if best is not None:
+            t["nearestTemple"] = {"id": best_t["id"], "km": round(best, 1)}
+    for t in temples:
+        w = days(t.get("announced"), t.get("dedicated"))
+        if w is not None and w >= 0:
+            t["daysAnnouncedToDedicated"] = w
+        b = days(t.get("groundbreaking"), t.get("dedicated"))
+        if b is not None and b >= 0:
+            t["daysGroundbreakingToDedicated"] = b
+        t["rededicationCount"] = len(t.get("rededications", []))
+        c, r = t.get("renovationClosed"), t.get("renovationReopened")
+        if c and r:
+            d = days(c, r)
+            if d is not None and d >= 0:
+                t["daysClosedForRenovation"] = d
+        # Filled in by hand later; null means not tagged yet.
+        t["handTagged"] = {"spireCount": None, "hasAngelMoroniStatue": None, "exteriorStone": None}
+    slc = next((t for t in temples if t["id"] == "salt-lake-temple" and t.get("location")), None)
+    if slc:
+        la1, lo1 = math.radians(slc["location"]["lat"]), math.radians(slc["location"]["lon"])
+        for t in temples:
+            if not t.get("location"):
+                continue
+            la2, lo2 = math.radians(t["location"]["lat"]), math.radians(t["location"]["lon"])
+            a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+            t["kmFromSaltLake"] = round(6371.0 * 2 * math.asin(math.sqrt(a)), 1)
 
 
 EASY = {
@@ -430,6 +667,9 @@ def main() -> int:
             t.pop("_pageimage", None)
             t.setdefault("location", None)
             t.setdefault("photo", None)
+    add_places(temples)
+    add_elevation(temples)
+    add_derived(temples)
     game_hints(temples)
     temples.sort(key=lambda t: t["name"].lower())
 
@@ -439,7 +679,11 @@ def main() -> int:
     log("Status counts: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     log(f"With coordinates: {sum(1 for t in temples if t['location'])}")
     log(f"With height: {sum(1 for t in temples if t.get('heightFt'))}")
-    log(f"With floor area: {sum(1 for t in temples if t.get('floorAreaSqFt'))}")
+    for field in ("floorAreaSqFt", "elevationM", "announced", "groundbreaking", "dedicated", "sealingRooms",
+                  "endowmentRooms", "baptistries", "rededications", "country", "region", "commonsCategory",
+                  "heightFt", "style", "endowmentStyle", "designer", "dedicatedBy", "renovationClosed",
+                  "renovationReopened", "daysAnnouncedToDedicated", "daysGroundbreakingToDedicated"):
+        log(f"With {field}: {sum(1 for t in temples if t.get(field))}")
 
     out = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
