@@ -1,0 +1,12 @@
+List page: 393 temples
+List sections: Destroyed: 2; Temple not in use: 1; Dedicated: 231; Dedication scheduled: 5; Under construction: 63; Announced: 86; Under renovation: 1; Efforts suspended: 4
+Rows without a temple article link (0): []
+Comparison table headers: ['#', 'status', 'name', 'site', 'floor', 'height', 'baptistries', 'endowment rooms', 'endowment style', 'sealing rooms', 'style', 'designer', 'visitor center']
+Comparison table headers: ['#', 'status', 'name', 'announcement / date', 'announcement / by', 'groundbreaking / date', 'groundbreaking / by', 'open house', 'dedication / date', 'dedication / by', 'president']
+Comparison table headers: ['#', 'name', 'status', 'rededication / open house', 'rededication / date', 'rededication / by', '2nd rededication / open house', '2nd rededication / date', '2nd rededication / by', '']
+Comparison page: matched 47 rows
+Photos: 302 free, 5 skipped as non-free or not on Commons
+Status counts: announced 86, closed 2, construction 63, dedication_scheduled 7, operating 223, other 7, renovation 5
+With coordinates: 222
+With height: 0
+With floor area: 345
