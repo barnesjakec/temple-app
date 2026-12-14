@@ -1,16 +1,1 @@
-Made 0 silhouettes
-Skipped: Salt Lake Temple: no usable free photo
-Skipped: Washington D.C. Temple: no usable free photo
-Skipped: Laie Hawaii Temple: no usable free photo
-Skipped: Nauvoo Illinois Temple: no usable free photo
-Skipped: San Diego California Temple: no usable free photo
-Skipped: Bern Switzerland Temple: no usable free photo
-Skipped: Manti Utah Temple: no usable free photo
-Skipped: Oakland California Temple: no usable free photo
-Skipped: Idaho Falls Idaho Temple: no usable free photo
-Skipped: Boise Idaho Temple: no usable free photo
-Skipped: Anchorage Alaska Temple: no usable free photo
-Skipped: Bismarck North Dakota Temple: no usable free photo
-Skipped: Medford Oregon Temple: no usable free photo
-Skipped: Columbia River Washington Temple: no usable free photo
-Skipped: Spokane Washington Temple: no usable free photo
+Made 15 silhouettes

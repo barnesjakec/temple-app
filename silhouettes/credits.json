@@ -9,9 +9,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.288,
-  "qualityScore": -0.032,
-  "photosTried": 3
+  "buildingCoverage": 0.286,
+  "qualityScore": -0.046,
+  "photosTried": 4
  },
  {
   "id": "washington-d-c-temple",
@@ -23,9 +23,9 @@
   "license": "Public domain",
   "licenseUrl": null,
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.285,
-  "qualityScore": 0.492,
-  "photosTried": 4
+  "buildingCoverage": 0.284,
+  "qualityScore": 0.49,
+  "photosTried": 1
  },
  {
   "id": "laie-hawaii-temple",
@@ -37,9 +37,9 @@
   "license": "Public domain",
   "licenseUrl": null,
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.424,
-  "qualityScore": 0.51,
-  "photosTried": 2
+  "buildingCoverage": 0.415,
+  "qualityScore": 0.572,
+  "photosTried": 1
  },
  {
   "id": "nauvoo-illinois-temple",
@@ -51,23 +51,23 @@
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.432,
-  "qualityScore": 0.603,
-  "photosTried": 3
+  "buildingCoverage": 0.431,
+  "qualityScore": 0.601,
+  "photosTried": 1
  },
  {
   "id": "san-diego-california-temple",
   "name": "San Diego California Temple",
   "difficulty": "easy",
-  "sourceFile": "TemploSanDiegoLDS.jpg",
-  "sourcePage": "https://commons.wikimedia.org/wiki/File:TemploSanDiegoLDS.jpg",
-  "author": "Armenta isai",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceFile": "2019_San_Diego_LDS_Temple_1.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:2019_San_Diego_LDS_Temple_1.jpg",
+  "author": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.353,
-  "qualityScore": 0.389,
-  "photosTried": 4
+  "buildingCoverage": 0.278,
+  "qualityScore": 0.35,
+  "photosTried": 1
  },
  {
   "id": "bern-switzerland-temple",
@@ -81,7 +81,7 @@
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
   "buildingCoverage": 0.186,
   "qualityScore": 0.342,
-  "photosTried": 4
+  "photosTried": 1
  },
  {
   "id": "manti-utah-temple",
@@ -95,7 +95,7 @@
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
   "buildingCoverage": 0.219,
   "qualityScore": 0.586,
-  "photosTried": 3
+  "photosTried": 1
  },
  {
   "id": "oakland-california-temple",
@@ -107,9 +107,9 @@
   "license": "Public domain",
   "licenseUrl": null,
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.107,
-  "qualityScore": 0.403,
-  "photosTried": 4
+  "buildingCoverage": 0.047,
+  "qualityScore": -0.811,
+  "photosTried": 1
  },
  {
   "id": "idaho-falls-idaho-temple",
@@ -121,9 +121,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.082,
-  "qualityScore": 0.236,
-  "photosTried": 2
+  "buildingCoverage": 0.083,
+  "qualityScore": 0.262,
+  "photosTried": 3
  },
  {
   "id": "boise-idaho-temple",
@@ -135,8 +135,8 @@
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.095,
-  "qualityScore": 0.004,
+  "buildingCoverage": 0.117,
+  "qualityScore": -0.101,
   "photosTried": 4
  },
  {
@@ -149,8 +149,64 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.205,
-  "qualityScore": 0.385,
-  "photosTried": 2
+  "buildingCoverage": 0.194,
+  "qualityScore": 0.389,
+  "photosTried": 1
+ },
+ {
+  "id": "bismarck-north-dakota-temple",
+  "name": "Bismarck North Dakota Temple",
+  "difficulty": "hard",
+  "sourceFile": "BismarckTempleChapel.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:BismarckTempleChapel.jpg",
+  "author": "Bobjgalindo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
+  "buildingCoverage": 0.083,
+  "qualityScore": 0.037,
+  "photosTried": 4
+ },
+ {
+  "id": "medford-oregon-temple",
+  "name": "Medford Oregon Temple",
+  "difficulty": "hard",
+  "sourceFile": "Foggy_Medford_temple.jpeg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Foggy_Medford_temple.jpeg",
+  "author": "User:bobjgalindo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
+  "buildingCoverage": 0.01,
+  "qualityScore": -0.357,
+  "photosTried": 4
+ },
+ {
+  "id": "columbia-river-washington-temple",
+  "name": "Columbia River Washington Temple",
+  "difficulty": "medium",
+  "sourceFile": "Columbia_River_Washington_Temple_front_view.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Columbia_River_Washington_Temple_front_view.jpg",
+  "author": "Bobjgalindo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
+  "buildingCoverage": 0.103,
+  "qualityScore": 0.155,
+  "photosTried": 4
+ },
+ {
+  "id": "spokane-washington-temple",
+  "name": "Spokane Washington Temple",
+  "difficulty": "hard",
+  "sourceFile": "Front_view_of_the_Spokane_Washington_Temple.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Spokane_Washington_Temple.jpg",
+  "author": "Bobjgalindo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
+  "buildingCoverage": 0.003,
+  "qualityScore": 0.37,
+  "photosTried": 3
  }
 ]
