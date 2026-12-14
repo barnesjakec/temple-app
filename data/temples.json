@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:16:07+00:00",
+ "generatedAt": "2026-12-14T03:11:07+00:00",
  "sources": {
   "list": "https://en.wikipedia.org/wiki/List_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
   "comparison": "https://en.wikipedia.org/wiki/Comparison_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
@@ -16790,6 +16790,7 @@
     "lon": -170.7322,
     "source": "wikipedia"
    },
+   "wikidataId": "Q142563796",
    "photo": null,
    "openHouse": "4-21 November 2026",
    "ordinanceRooms": 2,
