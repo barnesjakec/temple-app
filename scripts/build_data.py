@@ -60,7 +60,7 @@ def api_get(url: str, params: dict, tries: int = 8) -> dict:
         r = SESSION.get(url, params=params, timeout=60)
         if r.status_code == 429 or r.status_code >= 500 or "maxlag" in r.text[:200]:
             wait = r.headers.get("Retry-After", "")
-            time.sleep(int(wait) if wait.isdigit() else 5 * (attempt + 1))
+            time.sleep(min(int(wait), 30) if wait.isdigit() else 5 * (attempt + 1))
             continue
         r.raise_for_status()
         return r.json()
@@ -432,7 +432,7 @@ def commons_info(files: list[str]) -> dict[str, dict]:
                 "titles": "|".join("File:" + f for f in chunk),
                 "prop": "imageinfo",
                 "iiprop": "url|extmetadata|size|mime",
-                "iiurlwidth": 1280,
+                "iiurlwidth": 960,
             },
         )
         for page in pages:

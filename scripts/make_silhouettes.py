@@ -55,9 +55,10 @@ def fetch(url: str) -> bytes:
         r = requests.get(url, headers=UA, timeout=60)
         if r.status_code == 429 or r.status_code >= 500:
             wait = r.headers.get("Retry-After", "")
-            time.sleep(int(wait) if wait.isdigit() else 5 * (attempt + 1))
+            time.sleep(min(int(wait), 30) if wait.isdigit() else 10 * (attempt + 1))
             continue
         r.raise_for_status()
+        time.sleep(3)  # stay well under Wikimedia's download limits
         return r.content
     r.raise_for_status()
     return b""
@@ -206,6 +207,7 @@ def main() -> int:
         })
         rows.append((f"{t['name']} [{quality}]", t["game"]["difficulty"], photo, sil))
         (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
+        review_sheet(rows).save(OUT / "review-sheet.png", optimize=True)
 
     (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
     if rows:
