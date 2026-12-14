@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:56:11+00:00",
+ "generatedAt": "2026-12-13T23:38:07+00:00",
  "sources": {
   "list": "https://en.wikipedia.org/wiki/List_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
   "comparison": "https://en.wikipedia.org/wiki/Comparison_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
@@ -47,6 +47,17 @@
    },
    "wikidataId": "Q3844736",
    "photo": null,
+   "exteriorFinish": "Namibian pearl granite",
+   "architect": "Adeniyi Coker Consultants Limited",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "18 June – 2 July 2005",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Aba",
    "region": null,
@@ -97,6 +108,13 @@
    },
    "wikidataId": "Q19871402",
    "photo": null,
+   "openHouse": "1-17 May 2025",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Ivory Coast",
    "city": "Abidjan",
    "region": null,
@@ -139,6 +157,12 @@
    "announced": "2024-10-06",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Abuja",
    "region": null,
@@ -196,6 +220,17 @@
     "author": "Paul Moncur",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "Namibia Pearl granite",
+   "architect": "ARUP",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "3–20 December 2003",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ghana",
    "city": "Accra",
@@ -256,6 +291,12 @@
     "author": "Own work by Americasroof (Transfered by Jeneme)",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "city": "Adam-ondi-Ahman",
    "region": "Missouri",
@@ -318,6 +359,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Snow-white granite of Campolonghi, Italy",
+   "architect": "Simon Drew",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "3&ndash;10 June 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Australia",
    "city": "Adelaide",
    "region": null,
@@ -367,6 +419,13 @@
    },
    "wikidataId": "Q96371666",
    "photo": null,
+   "openHouse": "21 November-13 December 2025",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Alabang",
    "region": null,
@@ -433,6 +492,17 @@
     "author": "Eric Ward from Provo, UT, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "Desert Rose pre-cast concrete trimmed with Texas pearl granite",
+   "architect": "Fanning Bard & Tatum",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "February 17–26, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Albuquerque",
@@ -503,6 +573,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Anchorage",
    "region": "Alaska",
@@ -560,6 +636,17 @@
     "author": "Art Chase",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "Stone-clad Sierra white granite quarried from near Fresno, California",
+   "architect": "McCool Carlson Green",
+   "openHouse": "December 29–31, 1998",
+   "ordinanceRooms": 2,
+   "sealingRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Anchorage",
@@ -619,6 +706,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Madagascar",
    "city": "Antananarivo",
    "region": null,
@@ -666,6 +759,13 @@
    },
    "wikidataId": "Q106652163",
    "photo": null,
+   "openHouse": "14-24 May 2025",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Chile",
    "city": "Antofagasta",
    "region": null,
@@ -719,6 +819,16 @@
    ],
    "location": null,
    "photo": null,
+   "exteriorFinish": "Granite",
+   "architect": "Naylor, Wentworth, Lund",
+   "openHouse": "19–30 July 1983",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Samoa",
    "city": "Apia",
    "region": null,
@@ -761,6 +871,12 @@
    },
    "wikidataId": "Q618565",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Samoa",
    "city": "Apia",
    "region": null,
@@ -819,6 +935,14 @@
     "author": "Dmm1169",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "November 15–30, 2019",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Peru",
    "city": "Arequipa",
@@ -889,6 +1013,17 @@
     "author": "Bwood720 at English Wikipedia",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "Light gray Asa Branca Brazilian granite",
+   "architect": "Eduardo Signorelli",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "4–11 May 2002",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Paraguay",
    "city": "Asunción",
@@ -961,6 +1096,16 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Pre-cast stone walls",
+   "architect": "Emil B. Fetzer",
+   "openHouse": "May 3–21, 1983",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Atlanta",
    "region": "Georgia",
@@ -1023,6 +1168,14 @@
     "author": "CreatorPtah",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   "openHouse": "27 February–22 March 2025",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "New Zealand",
    "city": "Auckland",
@@ -1087,6 +1240,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Austin",
    "region": "Texas",
@@ -1149,6 +1308,14 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "openHouse": "16 April–2 May 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Bacolod",
    "region": null,
@@ -1202,6 +1369,14 @@
    },
    "wikidataId": "Q135225039",
    "photo": null,
+   "openHouse": "16 October-1 November 2025",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Bahía Blanca",
    "region": null,
@@ -1247,6 +1422,12 @@
    "announced": "2023-04-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Bakersfield",
    "region": "California",
@@ -1299,6 +1480,14 @@
     "author": "Medelam",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Precast concrete panels fabricated by Asia Group of Chom Thong, Bangkok",
+   "openHouse": "1-16 September 2023",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Thailand",
    "city": "Bangkok",
@@ -1363,6 +1552,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Spain",
    "city": "Barcelona",
    "region": null,
@@ -1415,6 +1610,15 @@
    },
    "wikidataId": "Q4863242",
    "photo": null,
+   "exteriorFinish": "Limestone",
+   "openHouse": "Scheduled for 3-24 November 2018",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Colombia",
    "city": "Barranquilla",
    "region": null,
@@ -1485,6 +1689,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby White marble from Vermont",
+   "architect": "Paul Tessier & Associates and Church A&E Services.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "July 1&ndash;8, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Baton Rouge",
    "region": "Louisiana",
@@ -1544,6 +1759,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mozambique",
    "city": "Beira",
    "region": null,
@@ -1589,6 +1810,12 @@
    "groundbreaking": "2023-06-17",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Belo Horizonte",
    "region": null,
@@ -1635,6 +1862,15 @@
    },
    "wikidataId": "Q24949686",
    "photo": null,
+   "exteriorFinish": "Brazilian granite",
+   "openHouse": "22 October-5 November 2022",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Belém",
    "region": null,
@@ -1696,6 +1932,12 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "India",
    "city": "Bengaluru",
    "region": null,
@@ -1740,6 +1982,12 @@
    "groundbreaking": "2025-05-24",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Benin City",
    "region": null,
@@ -1794,6 +2042,14 @@
     "author": "Dmm1169",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "17 June-1 July 2023",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Bentonville",
@@ -1865,6 +2121,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Cream terra cotta",
+   "architect": "Edward O. Anderson",
+   "architecturalStyle": "Modern, single spire",
+   "openHouse": "9–10 September 1955",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Switzerland",
    "city": "Bern",
    "region": null,
@@ -1931,6 +2198,17 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Wyoming white dolomite precast concrete",
+   "architect": "CTA Architects Engineers",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "October 8–23, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Billings",
@@ -1999,6 +2277,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby White Marble quarried in Vermont",
+   "architect": "Robert Waldrip and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 19&ndash;26, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Birmingham",
    "region": "Alabama",
@@ -2058,6 +2347,12 @@
     "author": "Andy Munzer from Bristol, UK",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "England",
    "city": "Birmingham",
@@ -2123,6 +2418,17 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Granite veneer from Québec",
+   "architect": "Ritterbush–Ellig–Hulsing and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "September 10–11, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Bismarck",
@@ -2190,6 +2496,17 @@
     "author": "EEIM",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Brazilian granite, Asa Branca",
+   "architect": "Cerrano y Gomez Cuellar",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "27 March – 18 April 1999",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Colombia",
    "city": "Bogotá",
@@ -2262,6 +2579,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Light-colored marble face with a slate roof",
+   "architect": "Church A&E Services",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "May 1–19, 1984",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Boise",
    "region": "Idaho",
@@ -2328,6 +2656,17 @@
     "author": "w:en:User:Sesmith",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "Olympia white granite",
+   "architect": "Tsoi/Kobus & Associates and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 29 &ndash; September 23, 2000",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Boston",
@@ -2396,6 +2735,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Bethel white granite",
+   "architect": "Allen B. Erekson",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "November 4 – December 17, 1994",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Bountiful",
    "region": "Utah",
@@ -2448,6 +2798,14 @@
    },
    "wikidataId": "Q105044542",
    "photo": null,
+   "openHouse": "12 August-2 September 2023",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Brasília",
    "region": null,
@@ -2497,6 +2855,12 @@
    },
    "wikidataId": "Q106867467",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Republic of the Congo",
    "city": "Brazzaville",
    "region": null,
@@ -2561,6 +2925,15 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Precast concrete",
+   "openHouse": "August 18-September 15, 2012",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Brigham City",
    "region": "Utah",
@@ -2615,6 +2988,12 @@
     "author": "Scott contini at English Wikipedia",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "city": "Brisbane Australia South",
    "region": null,
@@ -2672,6 +3051,17 @@
     "author": "Bertknot",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "Gray granite",
+   "architect": "Phillips, Smith, Conwell",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "10 May &ndash; 7 June 2003",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Australia",
    "city": "Brisbane",
@@ -2733,6 +3123,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Belgium",
    "city": "Brussels",
    "region": null,
@@ -2790,6 +3186,12 @@
     "author": "Rakás",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Hungary",
    "city": "Budapest",
@@ -2859,6 +3261,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Light gray native granite",
+   "architect": "Ramon Paez and Church A&E Services",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "17–24 December 1985",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Buenos Aires",
    "region": null,
@@ -2901,6 +3314,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Buenos Aires City Center",
    "region": null,
@@ -2955,6 +3374,14 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "6-22 November 2025",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Burley",
@@ -3015,6 +3442,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Korea",
    "city": "Busan",
    "region": null,
@@ -3056,6 +3489,12 @@
    "groundbreaking": "2024-08-31",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Cagayan de Oro",
    "region": null,
@@ -3096,6 +3535,12 @@
    },
    "wikidataId": "Q7722956",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Calabar",
    "region": null,
@@ -3152,6 +3597,12 @@
     "author": "benmckune",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Caldwell",
@@ -3216,6 +3667,15 @@
     "author": "Unknown authorUnknown author",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   "exteriorFinish": "Gray granite from China",
+   "openHouse": "29 September-20 October 2012",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Canada",
    "city": "Calgary",
@@ -3282,6 +3742,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Colombia",
    "city": "Cali",
    "region": null,
@@ -3346,6 +3812,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Light gray Asa Branca granite from the state of Ceara",
+   "architect": "JCL Arquitetos Ltd., and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "20 April &ndash; 11 May 2002",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Campinas",
    "region": null,
@@ -3405,6 +3882,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Campo Grande",
    "region": null,
@@ -3445,6 +3928,12 @@
    "announced": "2023-10-01",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Cancún",
    "region": null,
@@ -3494,6 +3983,12 @@
     "author": "Amuzujoe",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ghana",
    "city": "Cape Coast",
@@ -3557,6 +4052,12 @@
     "author": "Greg",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "South Africa",
    "city": "Cape Town",
@@ -3622,6 +4123,17 @@
     "author": "Guillermo Ramos Flamerich",
     "license": "CC BY 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+   },
+   "exteriorFinish": "Granite",
+   "architect": "Taller de Arquitectura and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "5&ndash;12 August 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Venezuela",
    "city": "Caracas",
@@ -3693,6 +4205,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "White granite",
+   "architect": "Hyrum Pope and Harold W. Burton",
+   "openHouse": "Tours offered, 1920–23",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Cardston",
    "region": "Alberta",
@@ -3746,6 +4268,14 @@
    },
    "wikidataId": "Q130192114",
    "photo": null,
+   "openHouse": "29 August-14 September 2024",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Casper",
    "region": "Wyoming",
@@ -3813,6 +4343,16 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Mountain grey granite from China",
+   "architect": "Architectural Nexus and Recio & Casa Architects",
+   "openHouse": "21 May – 5 June 2010",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Cebu City",
    "region": null,
@@ -3878,6 +4418,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Precast concrete panels with sections of gypsum fiber reinforced concrete",
+   "architect": "Architectural Nexus, Salt Lake City, Utah",
+   "openHouse": "October 27 – November 18, 2017",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Cedar City",
    "region": "Utah",
@@ -3936,6 +4486,12 @@
     "author": "Thegeologygeek",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Charlotte",
@@ -4005,6 +4561,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Temple granite",
+   "architect": "Wight & Co and Church A&E Services",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "July 15 – August 3, 1985",
+   "ordinanceRooms": 5,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Chicago",
    "region": "Illinois",
@@ -4047,6 +4614,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Chiclayo",
    "region": null,
@@ -4096,6 +4669,12 @@
     "author": "KES47",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Chihuahua",
@@ -4154,6 +4733,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Chorrillos",
    "region": null,
@@ -4211,6 +4796,12 @@
     "author": "JonRidinger",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Cincinnati",
@@ -4277,6 +4868,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "White marble veneer",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "12–19 February 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Ciudad Juárez",
    "region": null,
@@ -4341,6 +4943,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "18 June – 3 July 2026",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Cleveland",
    "region": "Ohio",
@@ -4395,6 +5005,14 @@
    },
    "wikidataId": "Q106763709",
    "photo": null,
+   "openHouse": "April 25 to May 11, 2024",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Guatemala",
    "city": "Cobán",
    "region": null,
@@ -4461,6 +5079,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Blend of hand-hewn Comanche granite and plaster",
+   "architect": "BSW and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-tower design reflecting the Bolivian culture",
+   "openHouse": "18–22 April 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Bolivia",
    "city": "Cochabamba",
    "region": null,
@@ -4526,6 +5155,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Cody",
    "region": "Wyoming",
@@ -4585,6 +5220,12 @@
     "author": "benmckune",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Coeur d'Alene",
@@ -4651,6 +5292,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "Gleaming white marble",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "25–27 February 1999",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Colonia Juárez Chihuahua",
    "region": null,
@@ -4710,6 +5362,12 @@
     "author": "Andyknelson (talk)Andy K. Nelson",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Colorado Springs",
@@ -4774,6 +5432,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Bethel white granite from Vermont and Italy",
+   "architect": "A & E Services, Joseph E. Marty Architect",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "October 27 &ndash; November 10, 2001",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Columbia River",
    "region": "Washington",
@@ -4830,6 +5499,17 @@
    },
    "wikidataId": "Q5149839",
    "photo": null,
+   "exteriorFinish": "Imperial Danby White variegated marble quarried from Vermont",
+   "architect": "Mike Watson",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "September 30 – October 9, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Columbia",
    "region": "South Carolina",
@@ -4900,6 +5580,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby White variegated marble quarried from Vermont",
+   "architect": "Firestone J. Mullin",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 21–28, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Columbus",
    "region": "Ohio",
@@ -4954,6 +5645,15 @@
    },
    "wikidataId": "Q5158363",
    "photo": null,
+   "exteriorFinish": "Precast concrete",
+   "openHouse": "15 September-13 October 2018",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Chile",
    "city": "Concepción",
    "region": null,
@@ -5020,6 +5720,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Original brick and columns of meetinghouse dedicated in 1931",
+   "architect": "Arcito",
+   "architecturalStyle": "Neo-classical, detached single-spire design",
+   "openHouse": "29 April &ndash; 15 May 2004",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Denmark",
    "city": "Copenhagen",
    "region": null,
@@ -5080,6 +5791,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Cuernavaca",
    "region": null,
@@ -5120,6 +5837,12 @@
    "announced": "2021-10-03",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Culiacán",
    "region": null,
@@ -5178,6 +5901,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Sienna white granite over reinforced concrete; granite native to the state of Espírito Santo, Brazil",
+   "architect": "Jeronimo da Cunha Lima and GSBS",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "10 May – 24 May 2008",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Curitiba",
    "region": null,
@@ -5220,6 +5954,12 @@
    "announced": "2022-04-03",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Cusco",
    "region": null,
@@ -5264,6 +6004,15 @@
    },
    "wikidataId": "Q5202719",
    "photo": null,
+   "exteriorFinish": "Light grey granite quarried in Córdoba and milled in Buenos Aires, Argentina",
+   "openHouse": "17 April-2 May 2015",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Córdoba",
    "region": null,
@@ -5334,6 +6083,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Marble tile",
+   "architect": "Church A&E Services and West & Humphries",
+   "architecturalStyle": "Sloping roof, six spire",
+   "openHouse": "September 7–26, 1984",
+   "ordinanceRooms": 5,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Dallas",
    "region": "Texas",
@@ -5383,6 +6143,13 @@
    },
    "wikidataId": "Q105043906",
    "photo": null,
+   "openHouse": "26 March–10 April 2026",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Davao",
    "region": null,
@@ -5450,6 +6217,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Precast stone walls and a built-up roof",
+   "architect": "Church A&E Services and Bobby R. Thomas",
+   "architecturalStyle": "Modern, single-spire design",
+   "openHouse": "September 8–27, 1986",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Denver",
    "region": "Colorado",
@@ -5508,6 +6286,12 @@
     "author": "Farragutful",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Des Moines",
@@ -5570,6 +6354,15 @@
     "author": "Lomrjyo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Cast stone",
+   "openHouse": "26 September-19 October 2024",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Deseret Peak",
@@ -5638,6 +6431,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Imperial Danby White marble quarried in Vermont",
+   "architect": "John Coakley, Sr.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "October 8–16, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Detroit",
    "region": "Michigan",
@@ -5705,6 +6509,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "White granite",
+   "architect": "FFKR Architects",
+   "openHouse": "January 15 – March 14, 2009",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Draper",
    "region": "Utah",
@@ -5760,6 +6574,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United Arab Emirates",
    "city": "Dubai",
    "region": null,
@@ -5805,6 +6625,12 @@
     "author": "Harold Strong",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ireland",
    "city": "Dublin",
@@ -5861,6 +6687,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "22 January-1 February 2020",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "South Africa",
    "city": "Durban",
    "region": null,
@@ -5915,6 +6749,12 @@
     "author": "Stephen Branley",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Scotland",
    "city": "Edinburgh",
@@ -5974,6 +6814,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Light gray granite veneer quarried in Quebec",
+   "architect": "Robert Bennett and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "3–7 December 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Edmonton",
    "region": "Alberta",
@@ -6017,6 +6868,12 @@
    "groundbreaking": "2026-11-28",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Eket",
    "region": null,
@@ -6050,6 +6907,12 @@
    "announced": "2024-10-06",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "El Paso",
    "region": "Texas",
@@ -6105,6 +6968,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "30 August-13 September 2025",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Elko",
    "region": "Nevada",
@@ -6158,6 +7029,14 @@
    },
    "wikidataId": "Q141272499",
    "photo": null,
+   "openHouse": "2-19 September 2026",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Ephraim",
    "region": "Utah",
@@ -6218,6 +7097,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Fairbanks",
    "region": "Alaska",
@@ -6270,6 +7155,13 @@
    },
    "wikidataId": "Q133567668",
    "photo": null,
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Fairview",
    "region": "Texas",
@@ -6328,6 +7220,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Far West",
    "region": "Missouri",
    "country": "United States",
@@ -6375,6 +7273,14 @@
    },
    "wikidataId": "Q128811849",
    "photo": null,
+   "openHouse": "17 July-2 August 2025",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Farmington",
    "region": "New Mexico",
@@ -6428,6 +7334,14 @@
    },
    "wikidataId": "Q105044408",
    "photo": null,
+   "openHouse": "19 August-9 September 2023",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Feather River",
    "region": "California",
@@ -6487,6 +7401,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Flagstaff",
    "region": "Arizona",
@@ -6544,6 +7464,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Florianópolis",
    "region": null,
@@ -6600,6 +7526,12 @@
     "author": "David B. from West Jordan, Utah",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Fort Bend",
@@ -6663,6 +7595,14 @@
     "author": "Glennfcowan",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "Friday, August 19, 2016-Saturday, September 10, 2016",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Fort Collins",
@@ -6730,6 +7670,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Architectural precast concrete.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 29 – April 19, 2014",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Fort Lauderdale",
    "region": "Florida",
@@ -6782,6 +7732,14 @@
    },
    "wikidataId": "Q130752952",
    "photo": null,
+   "openHouse": "5-21 November 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Fort Worth",
    "region": "Texas",
@@ -6844,6 +7802,15 @@
     "author": "Porto Neto",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Branco Ceara granite",
+   "openHouse": "April 27 to May 18, 2019",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Brazil",
    "city": "Fortaleza",
@@ -6915,6 +7882,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "White granite and copper roof",
+   "architect": "Church A&E Services and Borchers-Metzner-Kramer",
+   "architecturalStyle": "Modern, detached single-spire design",
+   "openHouse": "29 July 29 – 8 August 1987",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Germany",
    "city": "Frankfurt",
    "region": null,
@@ -6978,6 +7956,12 @@
     "author": "Zscout370",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Sierra Leone",
    "city": "Freetown",
@@ -7047,6 +8031,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "White German stucco plastered over 24-inch thick brick walls and a blue gray slate stone slab roof",
+   "architect": "Emil B. Fetzer and Rolf Metzner",
+   "architecturalStyle": "Modern, single-spire design with German influence and use of Gothic-style arches",
+   "openHouse": "3–15 June 1985",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Germany",
    "city": "Freiberg",
    "region": null,
@@ -7113,6 +8108,17 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "White Sierra granite quarried in Raymond, California",
+   "architect": "Paul Stommel AIA",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 25 – April 4, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Fresno",
@@ -7181,6 +8187,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Two tones of polished granite, Empress White and Majestic Grey, quarried in China",
+   "architect": "Kanji Moriya and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "1–3 June 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Japan",
    "city": "Fukuoka",
    "region": null,
@@ -7248,6 +8265,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Architectural precast stone",
+   "architect": "Gregory B. Lambright",
+   "openHouse": "April 23 – May 15, 2010",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Gila Valley",
    "region": "Arizona",
@@ -7314,6 +8341,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "architecturalStyle": "Neoclassical center spire",
+   "openHouse": "January 18, 2014 – February 15, 2014",
+   "ordinanceRooms": 3,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Gilbert",
    "region": "Arizona",
@@ -7356,6 +8392,12 @@
    "announced": "2023-10-01",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Goiânia",
    "region": null,
@@ -7410,6 +8452,14 @@
     "author": "Xnatedawgx",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "11-27 September 2025",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Grand Junction",
@@ -7474,6 +8524,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Grand Rapids",
    "region": "Michigan",
@@ -7530,6 +8586,12 @@
     "author": "Murry Dalton",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Greenville",
@@ -7595,6 +8657,17 @@
     "author": "Richard E. Struempler",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "14&ndash;21 April 2001",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Guadalajara",
@@ -7663,6 +8736,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Natural white Guatemalan marble",
+   "architect": "Church A&E Services and Jose Asturias",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "27 November – 10 December 1984",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Guatemala",
    "city": "Guatemala City",
    "region": null,
@@ -7728,6 +8812,17 @@
     "author": "PhoenixTeam1",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "exteriorFinish": "Brazilian granite, Asa Branca",
+   "architect": "Rafael Velez Calisto, Architects & Consultants and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "23 June – 5 July 1999",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ecuador",
    "city": "Guayaquil",
@@ -7796,6 +8891,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "White Bethel granite",
+   "architect": "L.A. Beaubien and Associates, and Church A&E Services",
+   "architecturalStyle": "Classic modern, single spire design",
+   "openHouse": "4–7 November 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Halifax",
    "region": "Nova Scotia",
@@ -7854,6 +8960,12 @@
     "author": "The Church of Jesus Christ of Latter-day Saints",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Germany",
    "city": "Hamburg",
@@ -7923,6 +9035,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "Concrete block and white-painted structural steel",
+   "architect": "Edward O. Anderson",
+   "architecturalStyle": "Modern contemporary, single spire",
+   "openHouse": "28 March – 19 April 1958",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "New Zealand",
    "city": "Hamilton",
    "region": null,
@@ -7976,6 +9099,14 @@
    },
    "wikidataId": "Q24235953",
    "photo": null,
+   "openHouse": "22 January-7 February 2025",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Zimbabwe",
    "city": "Harare",
    "region": null,
@@ -8035,6 +9166,12 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Harrisburg",
    "region": "Pennsylvania",
@@ -8091,6 +9228,12 @@
     "author": "USGS contributors, unspecified",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Harrison",
@@ -8150,6 +9293,14 @@
     "author": "Fullrabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "Friday, September 30, 2016-Saturday, October 22, 2016",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Hartford",
@@ -8215,6 +9366,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Heber Valley",
    "region": "Utah",
@@ -8276,6 +9433,14 @@
     "author": "Fullrabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "18 May-3 June 2023",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Helena",
@@ -8344,6 +9509,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Light gray Italian granite and Finnish brown granite (stone walls surrounding temple)",
+   "architect": "Evata Architects",
+   "architecturalStyle": "Classic elegance, single-spire design",
+   "openHouse": "21 September &ndash; 7 October 2006",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Finland",
    "city": "Helsinki",
    "region": null,
@@ -8410,6 +9586,17 @@
     "author": "Miguel Javier Robles Leyva",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "White marble veneer",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "15–19 February 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Hermosillo Sonora",
@@ -8481,6 +9668,17 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
    },
+   "exteriorFinish": "Polished granite",
+   "architect": "Liang Peddle Thorpe Architects",
+   "architecturalStyle": "Hong Kong colonial, single-spire design",
+   "openHouse": "7–21 May 1996",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "China",
    "city": "Hong Kong",
    "region": null,
@@ -8539,6 +9737,12 @@
     "author": "Gh5046 at English Wikipedia",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Honolulu",
@@ -8608,6 +9812,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Luna pearl granite",
+   "architect": "Spencer Partnership Architects and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 5&ndash;22, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Houston",
    "region": "Texas",
@@ -8666,6 +9881,12 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Peru",
    "city": "Huancayo",
@@ -8729,6 +9950,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Guatemala",
    "city": "Huehuetenango",
    "region": null,
@@ -8786,6 +10013,12 @@
     "author": "Nate Grigg",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Huntsville",
@@ -8855,6 +10088,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Concrete",
+   "architect": "John Fetzer, Sr.",
+   "architecturalStyle": "Modern, center spire",
+   "openHouse": "September 15–20, 1945",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Idaho Falls",
    "region": "Idaho",
@@ -8897,6 +10141,12 @@
    "announced": "2023-04-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Iloilo",
    "region": null,
@@ -8953,6 +10203,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "July 17-August 8, 2015",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Indianapolis",
    "region": "Indiana",
@@ -8996,6 +10255,12 @@
    "groundbreaking": "2026-10-10",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Iquitos",
    "region": null,
@@ -9036,6 +10301,12 @@
    },
    "wikidataId": "Q7722907",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Jacksonville",
    "region": "Florida",
@@ -9092,6 +10363,12 @@
     "author": "The Church of Jesus Christ of Latter-day Saints",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Indonesia",
    "city": "Jakarta",
@@ -9157,6 +10434,17 @@
     "author": "Greg",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "Masonry exterior",
+   "architect": "Church A&E Services and Halford & Halford",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "20 July – 10 August 1985",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "South Africa",
    "city": "Johannesburg",
@@ -9228,6 +10516,16 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
    },
+   "exteriorFinish": "Cast stone with white marble chips, tower is cemlite",
+   "architect": "Emil B. Fetzer",
+   "openHouse": "September 29 – October 31, 1981 (original)",
+   "ordinanceRooms": 6,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Jordan River",
    "region": "Utah",
@@ -9288,6 +10586,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "João Pessoa",
    "region": null,
@@ -9328,6 +10632,12 @@
    "announced": "2024-10-06",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Juchitan de Zaragoza",
    "region": null,
@@ -9377,6 +10687,12 @@
     "author": "Gh5046 at English Wikipedia",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Kahului",
@@ -9431,6 +10747,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Uganda",
    "city": "Kampala",
    "region": null,
@@ -9464,6 +10786,12 @@
    "announced": "2021-10-03",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Democratic Republic of the Congo",
    "city": "Kananga",
    "region": null,
@@ -9520,6 +10848,15 @@
     "author": "Valerie Anderson",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "Precast concrete",
+   "openHouse": "April 7–28, 2012",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Kansas City",
@@ -9586,6 +10923,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Taiwan",
    "city": "Kaohsiung",
    "region": null,
@@ -9636,6 +10979,15 @@
    },
    "wikidataId": "Q60775556",
    "photo": null,
+   "exteriorFinish": "White plaster",
+   "openHouse": "12–30 March 2019",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Democratic Republic of the Congo",
    "city": "Kinshasa",
    "region": null,
@@ -9696,6 +11048,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Sandstone and stucco",
+   "architecturalStyle": "Federal Georgian and New England Colonial",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Kirtland",
    "region": "Ohio",
    "country": "United States",
@@ -9755,6 +11115,12 @@
     "author": "Dmm1169 (talk)",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Knoxville",
@@ -9823,6 +11189,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "White marble veneer",
+   "architect": "Church A & E Services, Bob Lowder",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "January 12–15, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Kona",
    "region": "Hawaii",
@@ -9882,6 +11259,12 @@
     "author": "Amuzujoe",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ghana",
    "city": "Kumasi",
@@ -9948,6 +11331,16 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    },
+   "exteriorFinish": "Amarelo Macieira granite with quartzite crystals",
+   "architect": "MHTN and Strabag AG",
+   "openHouse": "7–21 August 2010",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Ukraine",
    "city": "Kyiv",
    "region": null,
@@ -10008,6 +11401,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Bolivia",
    "city": "La Paz",
    "region": null,
@@ -10052,6 +11451,12 @@
    "groundbreaking": "2025-05-10",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Lagos",
    "region": null,
@@ -10113,6 +11518,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Concrete from native lava rock and coral",
+   "architect": "Hyrum Pope and Harold Burton",
+   "architecturalStyle": "Solomon's Temple, no spire",
+   "openHouse": "May 2–27, 1978",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Laie",
    "region": "Hawaii",
@@ -10171,6 +11587,12 @@
     "author": "Judgefloro",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Philippines",
    "city": "Laoag",
@@ -10237,6 +11659,17 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
    },
+   "exteriorFinish": "White precast stone walls and copper roof and detailing",
+   "architect": "Tate & Snyder Architects",
+   "architecturalStyle": "Modern, six-spire design",
+   "openHouse": "November 16 – December 9, 1989",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Las Vegas",
    "region": "Nevada",
@@ -10296,6 +11729,13 @@
     "author": "Whatsupchadjames",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "19 April to 1 June 2024",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Layton",
@@ -10357,6 +11797,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Lehi",
    "region": "Utah",
@@ -10398,6 +11844,12 @@
    "groundbreaking": "2025-04-26",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Lethbridge",
    "region": "Alberta",
@@ -10450,6 +11902,13 @@
     "author": "Gianmarco Rivera Taipe -When I asked if I could use the image on Wikipedia, he said: \"Está bien\" (\"Alright\" in English).",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "10 November-9 December 2023",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "city": "Lima Peru Los Olivos",
    "region": null,
@@ -10517,6 +11976,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Local granite, Oriental design",
+   "architect": "Jesse M. Harris",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "11–28 December 1985",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Lima",
    "region": null,
@@ -10579,6 +12049,14 @@
     "author": "Whatsupchadjames",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "12 March-11 April 2026",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Lindon",
@@ -10645,6 +12123,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "architect": "Simão Silva, ACS Architects",
+   "openHouse": "17-31 August 2019",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Portugal",
    "city": "Lisbon",
    "region": null,
@@ -10699,6 +12186,12 @@
     "author": "Scott contini at English Wikipedia",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Australia",
    "city": "Liverpool",
@@ -10760,6 +12253,16 @@
     "author": "Cory Maylett",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "exteriorFinish": "Dark-colored siliceous limestone",
+   "architect": "Truman O. Angell",
+   "architecturalStyle": "Castellated Gothic",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Logan",
@@ -10831,6 +12334,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "brick masonry faced with white Portland limestone; the spire is lead-coated copper",
+   "architect": "Edward O. Anderson",
+   "architecturalStyle": "Modern contemporary, single spire",
+   "openHouse": "16 August &ndash; 3 September 1958",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "England",
    "city": "London",
    "region": null,
@@ -10874,6 +12388,12 @@
    "groundbreaking": "2024-08-17",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Londrina",
    "region": null,
@@ -10915,6 +12435,12 @@
    },
    "wikidataId": "Q134035762",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Lone Mountain",
    "region": "Nevada",
@@ -10978,6 +12504,17 @@
     "author": "Brian Davis at en.wikipedia",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "exteriorFinish": "Mo-Sai stone facing",
+   "architect": "Edward O. Anderson",
+   "architecturalStyle": "Modern, single-tower design",
+   "openHouse": "December 19, 1955 – February 18, 1956",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Los Angeles",
@@ -11046,6 +12583,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Imperial Danby White marble quarried in Vermont",
+   "architect": "Firestone Jaros Mullin--Mike Karpinski Architect",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 4–11, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Louisville",
    "region": "Kentucky",
@@ -11100,6 +12648,12 @@
     "author": "Original: Henrique de Carvalho Santos Vector: SKopp",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Angola",
    "city": "Luanda",
@@ -11157,6 +12711,17 @@
     "author": "w:en:User:Joetaylor",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "exteriorFinish": "Empress white and majestic gray granite quarried in China",
+   "architect": "Tisdel Minckler and Associates.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 23&ndash;30, 2002",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Lubbock",
@@ -11222,6 +12787,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Democratic Republic of the Congo",
    "city": "Lubumbashi",
    "region": null,
@@ -11263,6 +12834,12 @@
    "groundbreaking": "2026-10-10",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Maceió",
    "region": null,
@@ -11320,6 +12897,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Italian Camaro Marble",
+   "architect": "Arquitechior Langdon, SA.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "20 February – 13 March 1999",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Spain",
    "city": "Madrid",
    "region": null,
@@ -11372,6 +12960,14 @@
    },
    "wikidataId": "Q141403418",
    "photo": null,
+   "openHouse": "10-26 September 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nicaragua",
    "city": "Managua",
    "region": null,
@@ -11437,6 +13033,15 @@
     "author": "União da Juventude Mestiça",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "Branco Paris granite from Brazil",
+   "openHouse": "18 May-2 June 2012",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Brazil",
    "city": "Manaus",
@@ -11505,6 +13110,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Light, variegated granite",
+   "architect": "Frank Fernandez",
+   "openHouse": "May 8 – June 5, 2004",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Manhattan",
    "region": "New York",
@@ -11571,6 +13186,17 @@
     "author": "18sdjackson",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Ceramic tile",
+   "architect": "Church A&E Services with Felipe M. Mendoza & Partners",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "3–15 September 1984",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Philippines",
    "city": "Manila",
@@ -11642,6 +13268,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "Cream-colored oolite limestone",
+   "architect": "William H. Folsom",
+   "architecturalStyle": "Castellated Gothic",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Manti",
    "region": "Utah",
@@ -11701,6 +13337,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mozambique",
    "city": "Maputo",
    "region": null,
@@ -11754,6 +13396,12 @@
     "license": "CC BY 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Venezuela",
    "city": "Maracaibo",
    "region": null,
@@ -11803,6 +13451,12 @@
     "author": "Joe Mabel",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Marysville",
@@ -11861,6 +13515,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Democratic Republic of the Congo",
    "city": "Mbuji-Mayi",
    "region": null,
@@ -11912,6 +13572,14 @@
    },
    "wikidataId": "Q86762029",
    "photo": null,
+   "openHouse": "25 August-9 September 2023",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "McAllen",
    "region": "Texas",
@@ -11970,6 +13638,12 @@
     "author": "Matt Lemmon from Colorado, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Colombia",
    "city": "Medellín",
@@ -12035,6 +13709,17 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Gray granite quarried from Mount Airy, North Carolina",
+   "architect": "Dan Park, Church A&E Services, Joseph E. Marty, Architect",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 24–31, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Medford",
@@ -12102,6 +13787,17 @@
     "author": "Ricardo630 (Yes, this is my photograph)",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "exteriorFinish": "Snow white granite of Campolonghi, Italy",
+   "architect": "Warwick Tempany and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "2–10 June 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Australia",
    "city": "Melbourne",
@@ -12173,6 +13869,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby White marble",
+   "architect": "Dusty Driver; Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "April 8–15, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Memphis",
    "region": "Tennessee",
@@ -12236,6 +13943,12 @@
     "author": "KES47",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Argentina",
    "city": "Mendoza",
@@ -12301,6 +14014,15 @@
     "author": "Frank Schulenburg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Precast concrete",
+   "openHouse": "October 21 – November 11, 2017",
+   "ordinanceRooms": 3,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Meridian",
@@ -12373,6 +14095,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Concrete",
+   "architect": "Don Carlos Young, Jr. and Ramm Hansen",
+   "architecturalStyle": "Neoclassical Architecture",
+   "openHouse": "Tours were available upon request 1920–22",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Mesa",
    "region": "Arizona",
@@ -12415,6 +14148,12 @@
    "announced": "2022-04-03",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Mexico City Benemérito",
    "region": null,
@@ -12477,6 +14216,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "White cast stone",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Modern adaptation of ancient Mayan architecture",
+   "openHouse": "9–19 November 1983",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Mexico City",
    "region": null,
@@ -12532,6 +14282,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Italy",
    "city": "Milan",
    "region": null,
@@ -12577,6 +14333,12 @@
     "author": "Corey Coyle",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Milwaukee",
@@ -12631,6 +14393,12 @@
     "author": "Apoxyomenus",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Guatemala",
    "city": "Miraflores Guatemala City",
@@ -12691,6 +14459,12 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Missoula",
@@ -12753,6 +14527,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "16-31 October 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Modesto",
    "region": "California",
@@ -12807,6 +14589,12 @@
     "author": "Spwolf6",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Liberia",
    "city": "Monrovia",
@@ -12864,6 +14652,17 @@
     "author": "w:en:Jsrduck",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "White granite from Vermont",
+   "architect": "Alvaro Inigo",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "8&ndash;20 April 2002",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Monterrey",
@@ -12931,6 +14730,17 @@
     "author": "Alex Kolkena from USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "Asa branca granite",
+   "architect": "Edvardo Signorelli",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "28 February &ndash; 10 March 2001",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Uruguay",
    "city": "Montevideo",
@@ -13002,6 +14812,17 @@
     "license": "CC BY 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
    },
+   "exteriorFinish": "Turkish off-white marble",
+   "architect": "Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "July 16–18, 1998",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Monticello",
    "region": "Utah",
@@ -13055,6 +14876,14 @@
    },
    "wikidataId": "Q141445744",
    "photo": null,
+   "openHouse": "10–26 September 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Montpelier",
    "region": "Idaho",
@@ -13125,6 +14954,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Bethel white granite from northern Vermont",
+   "architect": "Andrij Serbyn, Fichten Soiferman and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "20–27 May 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Montreal",
    "region": "Quebec",
@@ -13188,6 +15028,14 @@
     "author": "Fullrabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "4-17 August 2023",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Moses Lake",
@@ -13256,6 +15104,17 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
    },
+   "exteriorFinish": "Sierra white granite clad temple with art glass windows and bronze doors",
+   "architect": "Allen Erekson, Keith Stepan, and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 6 – September 21, 1996",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Mount Timpanogos",
    "region": "Utah",
@@ -13323,6 +15182,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Coahuila",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "24 June &ndash; 1 July 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Mérida",
    "region": null,
@@ -13383,6 +15253,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Naga",
    "region": null,
@@ -13434,6 +15310,14 @@
    },
    "wikidataId": "Q109312915",
    "photo": null,
+   "openHouse": "17 April-3 May 2025",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Kenya",
    "city": "Nairobi",
    "region": null,
@@ -13501,6 +15385,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby white marble",
+   "architect": "Robert Waldrip and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "May 6–13, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Nashville",
    "region": "Tennessee",
@@ -13544,6 +15439,12 @@
    "groundbreaking": "2025-05-17",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Natal",
    "region": null,
@@ -13601,6 +15502,17 @@
     "author": "BouncyDeer8",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   "exteriorFinish": "Limestone block quarried in Russellville, Alabama",
+   "architect": "FFKR Architecture based on design by William Weeks",
+   "architecturalStyle": "Greek revival",
+   "openHouse": "May 6 &ndash; June 22, 2002",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Nauvoo",
@@ -13662,6 +15574,14 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "architect": "William Weeks",
+   "architecturalStyle": "Greek revival",
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Nauvoo",
    "region": "Illinois",
    "country": "United States",
@@ -13711,6 +15631,13 @@
    },
    "wikidataId": "Q138047911",
    "photo": null,
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Tonga",
    "city": "Neiafu",
    "region": null,
@@ -13776,6 +15703,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Salisbury pink granite from North Carolina",
+   "architect": "Lloyd Platt and Allen Erekson",
+   "architecturalStyle": "Southern California traditional design",
+   "openHouse": "July 23 &ndash; August 20, 2005",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Newport Beach",
    "region": "California",
@@ -13835,6 +15773,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Norfolk",
    "region": "Virginia",
@@ -13877,6 +15821,12 @@
    "wikidataId": "Q108179295",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "New Caledonia",
    "city": "Nouméa",
    "region": null,
@@ -13926,6 +15876,16 @@
    },
    "wikidataId": "Q3845259",
    "photo": null,
+   "exteriorFinish": "\"R-wall\" exterior finish and insulation system on concrete block; roof covered by split cedar shake shingles.",
+   "architect": "Emil B. Fetzer",
+   "openHouse": "19&ndash;30 July 1983",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Tonga",
    "city": "Nuku'alofa",
    "region": null,
@@ -13996,6 +15956,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Sierra white granite over reinforced concrete",
+   "architect": "Harold W. Burton",
+   "architecturalStyle": "Modern, five-spire design",
+   "openHouse": "October 5–31, 1964",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Oakland",
    "region": "California",
@@ -14062,6 +16033,17 @@
     "author": "Henok Montoya",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "White marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "28 February – 4 March 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Oaxaca",
@@ -14132,6 +16114,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Mo-Sai stone facing",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Modern, single-tower design",
+   "openHouse": "December 16–30, 1971 (original)",
+   "ordinanceRooms": 6,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Ogden",
    "region": "Utah",
@@ -14196,6 +16189,15 @@
     "author": "Epachamo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "architect": "McNicholas Architects MGLM",
+   "openHouse": "23 September-8 October 2023",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Japan",
    "city": "Okinawa",
@@ -14267,6 +16269,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "White marble quarried in Vermont",
+   "architect": "Richard Lueb and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "July 8&ndash;22, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Oklahoma City",
    "region": "Oklahoma",
@@ -14334,6 +16347,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Light beige granite",
+   "architect": "Naylor Wentworth",
+   "openHouse": "June 1, 2009 to August 1, 2009",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Oquirrh Mountain",
    "region": "Utah",
@@ -14396,6 +16419,14 @@
     "author": "Itsetsyoufree32",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   "openHouse": "27 October-16 December 2023",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Orem",
@@ -14464,6 +16495,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "White precast concrete with marble chips",
+   "architect": "Scott Partnership Architects",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "September 10–30, 1994",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Orlando",
    "region": "Florida",
@@ -14522,6 +16564,12 @@
     "author": "David Wiley from Logan, United States",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Japan",
    "city": "Osaka",
@@ -14585,6 +16633,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Norway",
    "city": "Oslo",
    "region": null,
@@ -14642,6 +16696,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Ecuador",
    "city": "Otavalo",
    "region": null,
@@ -14682,6 +16742,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Pachuca",
    "region": null,
@@ -14725,6 +16791,14 @@
     "source": "wikipedia"
    },
    "photo": null,
+   "openHouse": "4-21 November 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "American Samoa",
    "city": "Pago Pago",
    "region": null,
@@ -14790,6 +16864,17 @@
     "author": "User:MeekMark",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "Bethel White granite",
+   "architect": "Dave A. Richards; Church A&E Services",
+   "architecturalStyle": "Classic modern, single spire",
+   "openHouse": "March 25 – April 1, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Palmyra",
@@ -14857,6 +16942,17 @@
     "author": "Tatiana Salazar from Panama, Panama (Flickr profile)",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "exteriorFinish": "China stone",
+   "architect": "Mallol & Mallol and Naylor W. Lund",
+   "architecturalStyle": "Classic modern, single spire design",
+   "openHouse": "11-26 July 2008",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Panama",
    "city": "Panama City",
@@ -14928,6 +17024,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Painted plaster over stucco",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Modern, single-spire design with influences of French and Polynesian cultures",
+   "openHouse": "13&ndash;22 October 1983",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Tahiti",
    "city": "Papeete",
    "region": null,
@@ -14981,6 +17088,15 @@
    },
    "wikidataId": "Q7137286",
    "photo": null,
+   "exteriorFinish": "Warm-toned limestone with character reflective of limestone used in the Le Chesnay and Versailles regions",
+   "openHouse": "22 April - 13 May 2017",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "France",
    "city": "Paris",
    "region": null,
@@ -15042,6 +17158,14 @@
     "author": "Evanmanning",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "April 24-May 23, 2015",
+   "ordinanceRooms": 3,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Payson",
@@ -15110,6 +17234,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Italian Olympia white granite",
+   "architect": "Christou Cassella & JEC",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "28 April &ndash; 12 May 2001",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Australia",
    "city": "Perth",
    "region": null,
@@ -15175,6 +17310,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Granite",
+   "openHouse": "Friday, August 5, 2016-Saturday, September 3, 2016",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Philadelphia",
    "region": "Pennsylvania",
@@ -15238,6 +17382,12 @@
     "author": "The Church of Jesus Christ of Latter-day Saints",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Cambodia",
    "city": "Phnom Penh",
@@ -15305,6 +17455,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Precast integral colored concrete panels",
+   "openHouse": "October 10 – November 1, 2014",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Phoenix",
    "region": "Arizona",
@@ -15369,6 +17528,14 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "openHouse": "15-31 August 2024",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Pittsburgh",
    "region": "Pennsylvania",
@@ -15428,6 +17595,12 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Peru",
    "city": "Piura",
@@ -15491,6 +17664,14 @@
     "author": "Bobjgalindo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "white granite",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Pocatello",
@@ -15557,6 +17738,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Papua New Guinea",
    "city": "Port Moresby",
    "region": null,
@@ -15622,6 +17809,12 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Vanuatu",
    "city": "Port Vila",
    "region": null,
@@ -15683,6 +17876,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "3&ndash;17 August 2019",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Haiti",
    "city": "Port-au-Prince",
    "region": null,
@@ -15727,6 +17928,12 @@
    "wikidataId": "Q137640119",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Portland",
    "region": "Maine",
@@ -15784,6 +17991,17 @@
     "author": "Michael Whiffen of Altus Photo Design",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "exteriorFinish": "White Vermont marble walls with green Vermont slate roof",
+   "architect": "Leland A. Gray",
+   "architecturalStyle": "Modern, six-spire design",
+   "openHouse": "June 15 – July 8, 1989",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Portland",
@@ -15852,6 +18070,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "Cotton-white granite from Ceara State of Brazil",
+   "architect": "Andre Belo de Faria and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "2&ndash;9 December 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Porto Alegre",
    "region": null,
@@ -15907,6 +18136,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Portugal",
    "city": "Porto",
    "region": null,
@@ -15951,6 +18186,14 @@
    },
    "wikidataId": "Q104849397",
    "photo": null,
+   "openHouse": "21 May-11 June 2022",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Cape Verde",
    "city": "Praia",
    "region": null,
@@ -16018,6 +18261,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Olympia white granite from Sardinia",
+   "architect": "Church A&E Services",
+   "architecturalStyle": "Modern, single-spire design",
+   "openHouse": "16–30 May 1998",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "England",
    "city": "Preston",
    "region": null,
@@ -16060,6 +18314,12 @@
    "announced": "2024-10-06",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Price",
    "region": "Utah",
@@ -16105,6 +18365,14 @@
    },
    "wikidataId": "Q7252776",
    "photo": null,
+   "openHouse": "Friday, January 15, 2016-Saturday, March 5, 2016",
+   "ordinanceRooms": 3,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Provo City Center",
    "region": null,
    "elevationM": 1383.0,
@@ -16171,6 +18439,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "White cast stone with gold anodized aluminum grills, bronze glass panels and a painted spire",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Functional modern with single center spire design",
+   "openHouse": "January 10–29, 1972",
+   "ordinanceRooms": 6,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Provo",
    "region": "Utah",
@@ -16223,6 +18502,14 @@
    },
    "wikidataId": "Q105044389",
    "photo": null,
+   "openHouse": "March 29 to April 20, 2024",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Puebla",
    "region": null,
@@ -16282,6 +18569,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Chile",
    "city": "Puerto Montt",
    "region": null,
@@ -16322,6 +18615,12 @@
    "announced": "2024-10-06",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Queen Creek",
    "region": "Arizona",
@@ -16360,6 +18659,12 @@
    "groundbreaking": "2023-01-07",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Querétaro",
    "region": null,
@@ -16417,6 +18722,16 @@
     "author": "Flickr user \"Fersand\"",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "exteriorFinish": "Precast concrete panels from Mexico",
+   "architect": "Naylor Wentworth Lund Architects",
+   "openHouse": "11 — 26 November 2011",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Guatemala",
    "city": "Quetzaltenango",
@@ -16481,6 +18796,15 @@
     "author": "Juanjo Molina",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "White Turkish limestone",
+   "openHouse": "14-29 October 2022",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Ecuador",
    "city": "Quito",
@@ -16552,6 +18876,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Imperial Danby White marble quarried in Vermont with art glass windows",
+   "architect": "Dan Dills - Architect: Dills and Ainscuff. Contractor: Walbridge Aldinger.",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "December 3–11, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Raleigh",
    "region": "North Carolina",
@@ -16610,6 +18945,12 @@
     "author": "xrmap",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Rapid City",
@@ -16674,6 +19015,17 @@
     "author": "denalidog - Alan",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "exteriorFinish": "Asa branca granite from the Brazilian state of Ceara",
+   "architect": "Jerônimo da Cunha Lima (J&P Arquitetos Ltda.) and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "11 November &ndash; 2 December 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Brazil",
    "city": "Recife",
@@ -16740,6 +19092,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "30 January-2 March 2024",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Red Cliffs",
    "region": "Utah",
@@ -16805,6 +19165,17 @@
     "author": "DEGA MD",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Light gray granite",
+   "architect": "Lloyd Platt & Associates with Higginson & Cartozian",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 9 &ndash; September 6, 2003",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Redlands",
@@ -16873,6 +19244,17 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Light gray granite",
+   "architect": "Roger B. Mitchell and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "5–6 November 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Regina",
    "region": "Saskatchewan",
@@ -16940,6 +19322,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Gray granite quarried near Sharon, Vermont",
+   "architect": "Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "April 8–15, 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Reno",
    "region": "Nevada",
@@ -16998,6 +19391,12 @@
     "author": "Apoxyomenus",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Guatemala",
    "city": "Retalhuleu",
@@ -17064,6 +19463,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Concrete panels with white quartz rock",
+   "architect": "Architectural Nexus; Bob Petroff",
+   "architecturalStyle": "Classic modern, single-spire",
+   "openHouse": "December 29, 2007 – January 26, 2008",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Rexburg",
    "region": "Idaho",
@@ -17123,6 +19533,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Reynosa",
    "region": null,
@@ -17180,6 +19596,12 @@
     "author": "Antipus",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Brazil",
    "city": "Ribeirão Preto",
@@ -17244,6 +19666,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Moleanos limestone",
+   "architect": "Lanny Herron",
+   "architecturalStyle": "Jeffersonian Doric order, single-spire",
+   "openHouse": "25 March-15 April 2023",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Richmond",
    "region": "Virginia",
@@ -17297,6 +19730,14 @@
    },
    "wikidataId": "Q20716330",
    "photo": null,
+   "openHouse": "26 March-30 April 2022",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Rio de Janeiro",
    "region": null,
@@ -17352,6 +19793,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Uruguay",
    "city": "Rivera",
    "region": null,
@@ -17401,6 +19848,12 @@
     "author": "Carol M. Highsmith",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Roanoke",
@@ -17465,6 +19918,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Bianco Sardo Granite",
+   "openHouse": "28 January-16 February 2019",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Italy",
    "city": "Rome",
    "region": null,
@@ -17524,6 +19986,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Rosario",
    "region": null,
@@ -17576,6 +20044,12 @@
     "author": "Valdis Pilskalns",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Russia",
    "city": "Russia",
@@ -17634,6 +20108,17 @@
     "author": "Rick Willoughby",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "exteriorFinish": "Light gray granite",
+   "architect": "Joseph Marty Architect, Brian Everett and Maury Maher",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "July 29 &ndash; August 26, 2006",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Sacramento",
@@ -17705,6 +20190,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Quartz monzonite",
+   "architect": "Truman O. Angell",
+   "architecturalStyle": "Neo-Gothic, Neo-Romanesque, six-spire temple",
+   "openHouse": "5 April 1893",
+   "ordinanceRooms": 5,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Salt Lake City",
    "region": "Utah",
    "country": "United States",
@@ -17757,6 +20253,14 @@
    },
    "wikidataId": "Q105063202",
    "photo": null,
+   "openHouse": "May 3 to May 18, 2024",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Argentina",
    "city": "Salta",
    "region": null,
@@ -17804,6 +20308,12 @@
    "groundbreaking": "2021-08-07",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Salvador",
    "region": null,
@@ -17863,6 +20373,17 @@
     "author": "w:en:User:Rockford1963",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "Granite",
+   "architect": "Rehler, Vaughn & Koone",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "April 16 &ndash; May 7, 2005",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "San Antonio",
@@ -17934,6 +20455,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Marble chips in plaster",
+   "architect": "William S. Lewis, Jr.",
+   "architecturalStyle": "Modern, two main towers",
+   "openHouse": "20 February–3 April 1993",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "San Diego",
    "region": "California",
@@ -17993,6 +20525,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "San Jose del Monte",
    "region": null,
@@ -18047,6 +20585,17 @@
    },
    "wikidataId": "Q3846757",
    "photo": null,
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
+   "architect": "Álvaro Íñigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "20–27 May 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Costa Rica",
    "city": "San José",
    "region": null,
@@ -18100,6 +20649,15 @@
    },
    "wikidataId": "Q60776594",
    "photo": null,
+   "exteriorFinish": "Concrete",
+   "openHouse": "1-17 December 2022",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Puerto Rico",
    "city": "San Juan",
    "region": null,
@@ -18164,6 +20722,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "San Luis Potosí",
    "region": null,
@@ -18216,6 +20780,14 @@
    },
    "wikidataId": "Q106652150",
    "photo": null,
+   "openHouse": "12-28 September 2024",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Honduras",
    "city": "San Pedro Sula",
    "region": null,
@@ -18281,6 +20853,15 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Branco Sienna Granite from Brazil",
+   "openHouse": "1-23 July 2011",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "El Salvador",
    "city": "San Salvador",
    "region": null,
@@ -18336,6 +20917,12 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "El Salvador",
    "city": "Santa Ana",
    "region": null,
@@ -18389,6 +20976,12 @@
     "author": "Antipus",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Bolivia",
    "city": "Santa Cruz",
@@ -18458,6 +21051,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Stucco on concrete block",
+   "architect": "Emil B. Fetzer",
+   "openHouse": "24 August – 8 September 1983",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Chile",
    "city": "Santiago",
    "region": null,
@@ -18513,6 +21116,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Dominican Republic",
    "city": "Santiago",
    "region": null,
@@ -18546,6 +21155,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Santiago",
    "region": null,
@@ -18596,6 +21211,12 @@
     "author": "KES47",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Chile",
    "city": "Santiago West",
@@ -18661,6 +21282,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Regina white granite",
+   "architect": "Scott Partnership and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "26 August – 9 September 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Dominican Republic",
    "city": "Santo Domingo",
    "region": null,
@@ -18704,6 +21336,12 @@
    "groundbreaking": "2026-08-01",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Santos",
    "region": null,
@@ -18759,6 +21397,14 @@
     "author": "Tomoyuki Miyauchi",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "8 July 2016 – 23 July 2016",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Japan",
    "city": "Sapporo",
@@ -18824,6 +21470,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "15 April-8 July 2023",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Saratoga Springs",
    "region": "Utah",
@@ -18872,6 +21526,12 @@
    },
    "wikidataId": "Q105580779",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Samoa",
    "city": "Savai'i",
    "region": null,
@@ -18937,6 +21597,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Reinforced concrete faced with white marble aggregate and cast stone",
+   "architect": "Emil B. Fetzer",
+   "openHouse": "October 7 – November 8, 1980",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Seattle",
    "region": "Washington",
@@ -18993,6 +21663,17 @@
    },
    "wikidataId": "Q717278",
    "photo": null,
+   "exteriorFinish": "Granite exterior",
+   "architect": "Church A&E Services and Komerican Architects",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "26 November 26 – 7 December 1985",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Korea",
    "city": "Seoul",
    "region": null,
@@ -19048,6 +21729,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "China",
    "city": "Shanghai People's Republic of",
    "region": null,
@@ -19100,6 +21787,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Singapore",
    "city": "Singapore",
    "region": null,
@@ -19144,6 +21837,12 @@
    "groundbreaking": "2022-06-18",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Smithfield",
    "region": "Utah",
@@ -19204,6 +21903,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "Two tones of polished granite, Empress White and Majestic Grey, quarried in China",
+   "architect": "Trest Polina",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "February 2&ndash;16, 2002",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Snowflake",
    "region": "Arizona",
@@ -19262,6 +21972,12 @@
     "author": "Maithe38",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Spanish Fork",
@@ -19326,6 +22042,16 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
+   "exteriorFinish": "Granite",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "August 6–14, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Spokane",
    "region": "Washington",
@@ -19385,6 +22111,12 @@
     "author": "EGDJ",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Springfield",
@@ -19455,6 +22187,16 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    },
+   "exteriorFinish": "Native red sandstone quarried from a hill to the north and plastered white.",
+   "architect": "Truman O. Angell",
+   "architecturalStyle": "Castellated Neo-Gothic",
+   "ordinanceRooms": 3,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "St. George",
    "region": "Utah",
@@ -19521,6 +22263,17 @@
     "author": "Fullrabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Cast stone and Bethal white granite with thermal finish",
+   "architect": "Chiodini Associates",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "April 26 – May 24, 1997",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "St. Louis",
@@ -19589,6 +22342,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Light gray granite veneer",
+   "architect": "Ed Kodet, Jr. and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "December 18–31, 1999",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "St. Paul",
    "region": "Minnesota",
@@ -19654,6 +22418,15 @@
     "author": "Fullrabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Precast concrete panels",
+   "openHouse": "Friday, September 23, 2016-Saturday, October 8, 2016",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Star Valley",
@@ -19722,6 +22495,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Masonry exterior with copper roof",
+   "architect": "John Sjostrom and Church A&E Services",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "10–22 June 1985",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Sweden",
    "city": "Stockholm",
    "region": null,
@@ -19777,6 +22561,12 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Summit",
    "region": "New Jersey",
@@ -19829,6 +22619,12 @@
     "author": "Brian Davis",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Sunnyvale",
@@ -19898,6 +22694,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Snow white granite of Campolonghi, Italy",
+   "architect": "Conway Beg",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "7&ndash;12 June 2000; 25 January&ndash;6 February 2015 (after renovations)",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Fiji",
    "city": "Suva",
    "region": null,
@@ -19964,6 +22771,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "Precast panels; white quartz finish; terra cotta roof tiles",
+   "architect": "Emil B. Fetzer and R. Lindsay Little",
+   "architecturalStyle": "Modern, single-spire design",
+   "openHouse": "6–18 September 1984",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Australia",
    "city": "Sydney",
    "region": null,
@@ -20026,6 +22844,14 @@
     "author": "Lomrjyo",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "10-31 May 2025",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Syracuse",
@@ -20096,6 +22922,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Cast stone composed of quartz and marble aggregates set in white cement",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Spanish influenced modern, single-spire design",
+   "openHouse": "1-30 September 1978",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "São Paulo",
    "region": null,
@@ -20138,6 +22975,12 @@
    "announced": "2020-10-04",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "São Paulo East",
    "region": null,
@@ -20172,6 +23015,12 @@
    "groundbreaking": "2025-01-18",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Tacloban City",
    "region": null,
@@ -20221,6 +23070,12 @@
     "author": "Joe Mabel",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Tacoma",
@@ -20287,6 +23142,17 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "exteriorFinish": "White ceramic tile",
+   "architect": "Church A&E Services with Philip fei & Associations",
+   "architecturalStyle": "Modern adaptation of six-spire design",
+   "openHouse": "30 October – 10 November 1984",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Taiwan",
    "city": "Taipei",
    "region": null,
@@ -20351,6 +23217,14 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    },
+   "openHouse": "4-23 November 2024",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Tallahassee",
    "region": "Florida",
@@ -20398,6 +23272,12 @@
    "groundbreaking": "2025-08-23",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Tampa",
    "region": "Florida",
@@ -20455,6 +23335,17 @@
     "author": "Eddie Willers",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "29 April – 6 May 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Tampico",
@@ -20521,6 +23412,12 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Kiribati",
    "city": "Tarawa",
    "region": null,
@@ -20582,6 +23479,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "13 April-18 May 2024",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Taylorsville",
    "region": "Utah",
@@ -20637,6 +23542,15 @@
    },
    "wikidataId": "Q7694766",
    "photo": null,
+   "exteriorFinish": "Mountain gray granite from China",
+   "openHouse": "9 February – 2 March 2013",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Honduras",
    "city": "Tegucigalpa",
    "region": null,
@@ -20697,6 +23611,12 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Independence",
    "region": "Missouri",
    "country": "United States",
@@ -20734,6 +23654,12 @@
    "groundbreaking": "2026-04-18",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Teresina",
    "region": null,
@@ -20784,6 +23710,12 @@
     "author": "benmckune",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Teton River",
@@ -20850,6 +23782,17 @@
     "license": "CC BY 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
    },
+   "exteriorFinish": "Polished granite",
+   "architect": "Albert van Eerde",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "17&ndash;31 August 2002",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Netherlands",
    "city": "The Hague",
    "region": null,
@@ -20914,6 +23857,14 @@
     "author": "Antipus",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "exteriorFinish": "Precast concrete cladding",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Tijuana",
@@ -20985,6 +23936,17 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "289 panels of precast stone which resembles light gray granite",
+   "architect": "Emil B. Fetzer",
+   "architecturalStyle": "Modern, one spire",
+   "openHouse": "15 September – 18 October 1980",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Japan",
    "city": "Tokyo",
    "region": null,
@@ -21027,6 +23989,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Toluca",
    "region": null,
@@ -21088,6 +24056,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "exteriorFinish": "White cast stone",
+   "architect": "Allward-Gouinlock Inc.",
+   "architecturalStyle": "Modern, single-spire design",
+   "openHouse": "2–18 August 1990",
+   "ordinanceRooms": 4,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Toronto",
    "region": "Ontario",
@@ -21141,6 +24120,14 @@
    },
    "wikidataId": "Q141813505",
    "photo": null,
+   "openHouse": "22 October - 7 November 2026",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Torreón",
    "region": null,
@@ -21206,6 +24193,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Branco Ceara granite from Brazil",
+   "openHouse": "8–30 May 2015",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Peru",
    "city": "Trujillo",
    "region": null,
@@ -21270,6 +24266,15 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "exteriorFinish": "Precast integral colored concrete panels",
+   "openHouse": "June 3 – 24, 2017",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Tucson",
    "region": "Arizona",
@@ -21312,6 +24317,12 @@
    "announced": "2023-04-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Tuguegarao City",
    "region": null,
@@ -21345,6 +24356,12 @@
    "announced": "2022-10-02",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Tula",
    "region": null,
@@ -21395,6 +24412,12 @@
     "author": "Timothy Rollins",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Tulsa",
@@ -21460,6 +24483,17 @@
     "author": "ARTEST4ECHO",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "exteriorFinish": "White marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "29 February – 4 March 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Tuxtla Gutiérrez",
@@ -21528,6 +24562,16 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Precast concrete panels with quartz rock finish",
+   "architect": "MHTN Architects, Inc",
+   "openHouse": "July 11 &ndash; August 15, 2008",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Twin Falls",
    "region": "Idaho",
@@ -21586,6 +24630,12 @@
     "author": "GenuineMongol",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mongolia",
    "city": "Ulaanbaatar",
@@ -21648,6 +24698,14 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    },
+   "openHouse": "March 15 to 30, 2024",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Philippines",
    "city": "Urdaneta",
    "region": null,
@@ -21703,6 +24761,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "French Polynesia",
    "city": "Uturoa",
    "region": null,
@@ -21742,6 +24806,12 @@
    },
    "wikidataId": "Q7722956",
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Nigeria",
    "city": "Uyo",
    "region": null,
@@ -21807,6 +24877,16 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
+   "exteriorFinish": "Branco Siena granite from Brazil",
+   "architect": "Abbarch Architecture and GSBS",
+   "openHouse": "2–4 April 2010",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Vancouver",
    "region": "British Columbia",
@@ -21866,6 +24946,12 @@
     "author": "Tedder",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Vancouver",
@@ -21931,6 +25017,17 @@
     "author": "Sr.Patronio",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "26 June &ndash; 1 July 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Mexico",
    "city": "Veracruz",
@@ -21998,6 +25095,17 @@
     "license": "Public domain",
     "licenseUrl": null
    },
+   "exteriorFinish": "Face brick",
+   "architect": "FFKR Architects",
+   "architecturalStyle": "Adaptation of Uintah Stake Tabernacle",
+   "openHouse": "October 11–25, 1997",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Vernal",
    "region": "Utah",
@@ -22058,6 +25166,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Canada",
    "city": "Victoria",
    "region": "British Columbia",
@@ -22115,6 +25229,12 @@
     "author": "The Church of Jesus Christ of Latter-day Saints",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Austria",
    "city": "Vienna",
@@ -22181,6 +25301,17 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
+   "architect": "Alvaro Inigo and Church A&E Services",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "9–13 May 2000",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Mexico",
    "city": "Villahermosa",
    "region": null,
@@ -22227,6 +25358,12 @@
    "announced": "2021-10-03",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Brazil",
    "city": "Vitória",
    "region": null,
@@ -22277,6 +25414,12 @@
     "author": "KES47",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Chile",
    "city": "Viña del Mar",
@@ -22346,6 +25489,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    },
+   "exteriorFinish": "Reinforced concrete sheathed in Alabama white marble",
+   "architect": "Fred L. Markham, Harold K. Beecher, Henry P. Fetzer, and Keith W. Wilcox",
+   "openHouse": "September 17 – November 2, 1974",
+   "ordinanceRooms": 6,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "city": "Kensington",
    "region": "Maryland",
    "country": "United States",
@@ -22406,6 +25559,12 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "New Zealand",
    "city": "Wellington",
    "region": null,
@@ -22446,6 +25605,12 @@
    "announced": "2024-04-07",
    "location": null,
    "photo": null,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "West Jordan",
    "region": "Utah",
@@ -22500,6 +25665,14 @@
     "author": "Dmm1169",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   "openHouse": "24 September-10 October 2026",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Wichita",
@@ -22565,6 +25738,14 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    },
+   "openHouse": "23 April – 9 May 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Willamette Valley",
    "region": "Oregon",
@@ -22624,6 +25805,12 @@
     "author": "Carol M. Highsmith",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Winchester",
@@ -22686,6 +25873,14 @@
     "author": "Luigigi6475",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "openHouse": "9-23 October 2021",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "Canada",
    "city": "Winnipeg",
@@ -22754,6 +25949,17 @@
     "license": "CC BY-SA 1.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
    },
+   "exteriorFinish": "Bethel white granite",
+   "architect": "Dan Reinhardt",
+   "architecturalStyle": "Classic modern, single-spire design",
+   "openHouse": "March 30 &ndash; April 14, 2001",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Winter Quarters",
    "region": "Nebraska",
@@ -22818,6 +26024,14 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    },
+   "openHouse": "4 May-14 May 2022",
+   "ordinanceRooms": 1,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "Guam",
    "city": "Yigo",
    "region": null,
@@ -22871,6 +26085,14 @@
    },
    "wikidataId": "Q137998857",
    "photo": null,
+   "openHouse": "30 April-20 May 2026",
+   "ordinanceRooms": 2,
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
+   },
    "country": "United States",
    "city": "Yorba Linda",
    "region": "California",
@@ -22929,6 +26151,12 @@
     "author": "Robertbody (talk) (Uploads) (Website) at the English Wikipedia",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   "designNotes": {
+    "motifs": null,
+    "motifsSource": null,
+    "localTouches": null,
+    "localTouchesSource": null
    },
    "country": "United States",
    "city": "Yuma",
