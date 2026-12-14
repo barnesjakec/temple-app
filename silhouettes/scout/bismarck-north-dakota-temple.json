@@ -1,0 +1,50 @@
+[
+ {
+  "file": "BismarkTemple1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/BismarkTemple1.jpg/330px-BismarkTemple1.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 1
+ },
+ {
+  "file": "BismarckTempleChapel.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/BismarckTempleChapel.jpg/330px-BismarckTempleChapel.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 2
+ },
+ {
+  "file": "BismarkTemple7.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BismarkTemple7.jpg/330px-BismarkTemple7.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 3
+ },
+ {
+  "file": "BismarkTempleStreet.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/BismarkTempleStreet.jpg/330px-BismarkTempleStreet.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 4
+ },
+ {
+  "file": "BismarkTemple6.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BismarkTemple6.jpg/330px-BismarkTemple6.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 5
+ },
+ {
+  "file": "BismarkTemple4.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/BismarkTemple4.jpg/330px-BismarkTemple4.jpg",
+  "width": 1024,
+  "height": 768,
+  "license": "CC BY-SA 4.0",
+  "number": 6
+ }
+]

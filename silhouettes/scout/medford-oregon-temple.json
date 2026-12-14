@@ -1,0 +1,42 @@
+[
+ {
+  "file": "Templo_de_Medford_Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Templo_de_Medford_Oregon.jpg/330px-Templo_de_Medford_Oregon.jpg",
+  "width": 2137,
+  "height": 1240,
+  "license": "CC BY-SA 4.0",
+  "number": 1
+ },
+ {
+  "file": "Rainy_Medford_Oregon_Temple.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Rainy_Medford_Oregon_Temple.JPG/330px-Rainy_Medford_Oregon_Temple.JPG",
+  "width": 3584,
+  "height": 2016,
+  "license": "CC BY-SA 3.0",
+  "number": 2
+ },
+ {
+  "file": "Medford_OR_Temple.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Medford_OR_Temple.JPG/330px-Medford_OR_Temple.JPG",
+  "width": 4288,
+  "height": 3216,
+  "license": "CC BY-SA 3.0",
+  "number": 3
+ },
+ {
+  "file": "Foggy_Medford_temple.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Foggy_Medford_temple.jpeg/330px-Foggy_Medford_temple.jpeg",
+  "width": 2057,
+  "height": 1536,
+  "license": "CC BY-SA 3.0",
+  "number": 4
+ },
+ {
+  "file": "Medford_temple_sun_clouds.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Medford_temple_sun_clouds.jpeg/330px-Medford_temple_sun_clouds.jpeg",
+  "width": 2592,
+  "height": 1936,
+  "license": "CC BY-SA 3.0",
+  "number": 5
+ }
+]
