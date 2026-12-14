@@ -9,7 +9,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/build-data.yml"]
+    paths: ["scripts/**", "!scripts/scout_photos.py", ".github/workflows/build-data.yml"]
   schedule:
     - cron: "0 9 * * 1"  # Mondays, weekly refresh
 
