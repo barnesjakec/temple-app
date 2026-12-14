@@ -16,10 +16,10 @@ Comparison table headers: ['#', 'status', 'name', 'site', 'floor', 'height', 'ba
 Comparison table headers: ['#', 'status', 'name', 'announcement / date', 'announcement / by', 'groundbreaking / date', 'groundbreaking / by', 'open house', 'dedication / date', 'dedication / by', 'president']
 Comparison table headers: ['#', 'name', 'status', 'rededication / open house', 'rededication / date', 'rededication / by', '2nd rededication / open house', '2nd rededication / date', '2nd rededication / by', '']
 Comparison page: matched 824 rows, 1 unmatched
-Wikidata step skipped: 429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?format=json&formatversion=2&maxlag=5&action=wbgetentities&ids=Q7722881%7CQ7722998%7CQ7723005%7CQ7722926%7CQ7722914%7CQ7722990%7CQ107028068%7CQ5909268%7CQ7722939%7CQ7722889%7CQ9557621%7CQ7722971%7CQ7722886%7CQ7722883%7CQ7722984%7CQ7722922%7CQ7722914%7CQ7722989%7CQ7722904%7CQ9557641%7CQ7723001%7CQ7722895%7CQ7722924%7CQ5909250%7CQ7722985%7CQ106630156%7CQ7722995%7CQ7722950%7CQ7722939%7CQ7722966%7CQ7722987%7CQ7722889%7CQ3290200%7CQ7722956%7CQ7723005%7CQ108179295%7CQ7722886%7CQ7722918%7CQ7722883%7CQ7722977%7CQ7722976%7CQ7722990%7CQ7722988%7CQ137640119%7CQ7722993%7CQ7722903%7CQ3844779%7CQ3850068%7CQ3112714%7CQ3849540&props=claims
+Wikidata: 318 items, country for 322
 Photos: 302 free, 5 skipped as non-free or not on Commons
 Infoboxes: 237 temples; keys seen: [('name', 237), ('announcement', 237), ('status', 237), ('location', 237), ('temple_id', 236), ('announced_by', 235), ('groundbreaking', 235), ('site_acre', 235), ('floor_area_ft', 234), ('number', 232), ('groundbreaking_by', 230), ('dedication', 228), ('dedication_by', 227), ('baptistries', 223), ('open_house', 221), ('endowment_rooms', 221), ('sealing_rooms', 221), ('followed_by', 219), ('preceded_by', 218), ('lds_id', 218), ('president', 200), ('image', 196), ('finish', 165), ('height_ft', 165), ('endowment_style', 161), ('designer', 139), ('design', 123), ('clothing_rental', 75), ('coordinates', 57), ('notes', 56), ('image_caption', 54), ('rededication', 43), ('rededication_by', 43), ('r_open_house', 37), ('visitors_center', 28), ('official_website', 15), ('rededication2', 9), ('rededication2_by', 9), ('r2_open_house', 7), ('mapframe-zoom', 2)]
-Places: region for 175, country for 390
+Places: region for 175, country for 393
 Elevation: 331 temples (331 from terrain model)
 Status counts: announced 86, closed 2, construction 63, dedication_scheduled 7, operating 223, other 7, renovation 5
 With coordinates: 331
@@ -33,9 +33,9 @@ With sealingRooms: 253
 With endowmentRooms: 252
 With baptistries: 254
 With rededications: 43
-With country: 390
+With country: 393
 With region: 175
-With commonsCategory: 0
+With commonsCategory: 221
 With heightFt: 164
 With style: 182
 With endowmentStyle: 173

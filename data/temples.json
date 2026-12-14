@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:44:07+00:00",
+ "generatedAt": "2026-12-14T00:52:07+00:00",
  "sources": {
   "list": "https://en.wikipedia.org/wiki/List_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
   "comparison": "https://en.wikipedia.org/wiki/Comparison_of_temples_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints",
@@ -46,6 +46,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844736",
+   "commonsCategory": "Aba Nigeria Temple",
+   "country": "Nigeria",
    "photo": null,
    "exteriorFinish": "Namibian pearl granite",
    "architect": "Adeniyi Coker Consultants Limited",
@@ -58,7 +60,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Nigeria",
    "city": "Aba",
    "region": null,
    "elevationM": 62.0,
@@ -107,6 +108,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q19871402",
+   "country": "Ivory Coast",
    "photo": null,
    "openHouse": "1-17 May 2025",
    "designNotes": {
@@ -115,7 +117,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ivory Coast",
    "city": "Abidjan",
    "region": null,
    "elevationM": 57.0,
@@ -209,6 +210,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3086561",
+   "country": "Ghana",
    "photo": {
     "file": "Ghana_Mission_247.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ghana_Mission_247.jpg",
@@ -232,7 +234,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ghana",
    "city": "Accra",
    "region": null,
    "elevationM": 43.0,
@@ -280,6 +281,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3112714",
+   "commonsCategory": "Adam-ondi-Ahman",
+   "country": "United States",
    "photo": {
     "file": "Adam-ondi-Ahman-Tower.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Adam-ondi-Ahman-Tower.jpg",
@@ -300,7 +303,6 @@
    },
    "city": "Adam-ondi-Ahman",
    "region": "Missouri",
-   "country": "United States",
    "elevationM": 269.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "rededicationCount": 0,
@@ -347,6 +349,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4681675",
+   "country": "Australia",
    "photo": {
     "file": "Adelaide_Australia_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Adelaide_Australia_Temple.jpg",
@@ -370,7 +373,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Adelaide",
    "region": null,
    "elevationM": 44.0,
@@ -481,6 +483,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4712828",
+   "commonsCategory": "Albuquerque New Mexico Temple",
+   "country": "United States",
    "photo": {
     "file": "Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
@@ -504,7 +508,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Albuquerque",
    "region": "New Mexico",
    "elevationM": 1743.0,
@@ -561,6 +564,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844779",
+   "commonsCategory": "Anchorage Alaska Temple",
+   "country": "United States",
    "photo": {
     "file": "Anchorage_Alaska_Temple_by_artchase.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchorage_Alaska_Temple_by_artchase.jpg",
@@ -579,7 +584,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Anchorage",
    "region": "Alaska",
    "elevationM": 63.0,
@@ -625,6 +629,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844779",
+   "commonsCategory": "Anchorage Alaska Temple",
+   "country": "United States",
    "photo": {
     "file": "Anchorage_Alaska_Temple_by_artchase.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchorage_Alaska_Temple_by_artchase.jpg",
@@ -648,7 +654,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Anchorage",
    "region": "Alaska",
    "elevationM": 63.0,
@@ -694,6 +699,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722934",
+   "country": "Madagascar",
    "photo": {
     "file": "LDS_Church_logo_-_mlg.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_mlg.png",
@@ -712,7 +718,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Madagascar",
    "city": "Antananarivo",
    "region": null,
    "elevationM": 1252.0,
@@ -870,6 +875,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q618565",
+   "commonsCategory": "Apia Samoa Temple",
+   "country": "Samoa",
    "photo": null,
    "designNotes": {
     "motifs": null,
@@ -877,7 +884,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Samoa",
    "city": "Apia",
    "region": null,
    "elevationM": 6.0,
@@ -924,6 +930,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q24928031",
+   "country": "Peru",
    "photo": {
     "file": "Templo_de_Arequipa.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Arequipa.png",
@@ -944,7 +951,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Arequipa",
    "region": null,
    "elevationM": 2423.0,
@@ -1002,6 +1008,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q518556",
+   "commonsCategory": "Asunción Paraguay Temple",
+   "country": "Paraguay",
    "photo": {
     "file": "Asunción_temple_by_Bwood720.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n_temple_by_Bwood720.jpeg",
@@ -1025,7 +1033,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Paraguay",
    "city": "Asunción",
    "region": null,
    "elevationM": 113.0,
@@ -1084,6 +1091,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3291719",
+   "country": "United States",
    "photo": {
     "file": "Atlanta_Georgia_Temple_04.07.07.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Atlanta_Georgia_Temple_04.07.07.jpg",
@@ -1106,7 +1114,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Atlanta",
    "region": "Georgia",
    "elevationM": 341.0,
@@ -1157,6 +1164,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q104850299",
+   "commonsCategory": "Auckland New Zealand Temple",
+   "country": "New Zealand",
    "photo": {
     "file": "Auckland_New_Zealand_Temple_-_2025-03-10.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Auckland_New_Zealand_Temple_-_2025-03-10.jpg",
@@ -1177,7 +1186,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "New Zealand",
    "city": "Auckland",
    "region": null,
    "elevationM": 66.0,
@@ -1228,6 +1236,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722984",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Texas",
+   "country": "United States",
    "photo": {
     "file": "Dallas_LDS_Temple_by_David_B.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dallas_LDS_Temple_by_David_B.jpeg",
@@ -1246,7 +1256,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Austin",
    "region": "Texas",
    "elevationM": 234.0,
@@ -1368,6 +1377,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q135225039",
+   "country": "Argentina",
    "photo": null,
    "openHouse": "16 October-1 November 2025",
    "ordinanceRooms": 2,
@@ -1377,7 +1387,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Argentina",
    "city": "Bahía Blanca",
    "region": null,
    "elevationM": 39.0,
@@ -1469,6 +1478,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q19865593",
+   "commonsCategory": "Bangkok Thailand Temple",
+   "country": "Thailand",
    "photo": {
     "file": "Bangkok_Thailand_Temple_(2026)_01.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_Thailand_Temple_(2026)_01.jpg",
@@ -1489,7 +1500,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Thailand",
    "city": "Bangkok",
    "region": null,
    "elevationM": 7.0,
@@ -1540,6 +1550,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722980",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Spain",
+   "country": "Spain",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -1558,7 +1570,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Spain",
    "city": "Barcelona",
    "region": null,
    "elevationM": 172.0,
@@ -1609,6 +1620,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4863242",
+   "country": "Colombia",
    "photo": null,
    "exteriorFinish": "Limestone",
    "openHouse": "Scheduled for 3-24 November 2018",
@@ -1619,7 +1631,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Colombia",
    "city": "Barranquilla",
    "region": null,
    "elevationM": 47.0,
@@ -1677,6 +1688,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845229",
+   "commonsCategory": "Baton Rouge Louisiana Temple",
+   "country": "United States",
    "photo": {
     "file": "Baton_Rouge_Louisiana_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Baton_Rouge_Louisiana_Temple.jpg",
@@ -1700,7 +1713,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Baton Rouge",
    "region": "Louisiana",
    "elevationM": 13.0,
@@ -1747,6 +1759,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106630156",
+   "country": "Mozambique",
    "photo": {
     "file": "Flag_of_Mozambique.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
@@ -1765,7 +1778,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mozambique",
    "city": "Beira",
    "region": null,
    "elevationM": 6.0,
@@ -1861,6 +1873,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q24949686",
+   "country": "Brazil",
    "photo": null,
    "exteriorFinish": "Brazilian granite",
    "openHouse": "22 October-5 November 2022",
@@ -1871,7 +1884,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Belém",
    "region": null,
    "elevationM": 13.0,
@@ -1920,6 +1932,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105044220",
+   "country": "India",
    "photo": {
     "file": "Bangalore_Mormon_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Mormon_Temple.jpg",
@@ -1938,7 +1951,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "India",
    "city": "Bengaluru",
    "region": null,
    "elevationM": 906.0,
@@ -2031,6 +2043,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q97165522",
+   "country": "United States",
    "photo": {
     "file": "Bentonville_Arkansas_Temple_20230619_0927.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bentonville_Arkansas_Temple_20230619_0927.jpg",
@@ -2051,7 +2064,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Bentonville",
    "region": "Arkansas",
    "elevationM": 388.0,
@@ -2109,6 +2121,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q687792",
+   "commonsCategory": "Bern Switzerland Temple",
+   "country": "Switzerland",
    "photo": {
     "file": "LDS_Bern_Switzerland_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Bern_Switzerland_Temple.jpg",
@@ -2132,7 +2146,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Switzerland",
    "city": "Bern",
    "region": null,
    "elevationM": 574.0,
@@ -2187,6 +2200,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4911957",
+   "commonsCategory": "Billings Montana Temple",
+   "country": "United States",
    "photo": {
     "file": "MTempleafar.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:MTempleafar.jpg",
@@ -2210,7 +2225,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Billings",
    "region": "Montana",
    "elevationM": 1050.0,
@@ -2265,6 +2279,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2835179",
+   "commonsCategory": "Birmingham Alabama Temple",
+   "country": "United States",
    "photo": {
     "file": "Birmingham_Alabama_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Birmingham_Alabama_Temple.jpg",
@@ -2288,7 +2304,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Birmingham",
    "region": "Alabama",
    "elevationM": 211.0,
@@ -2336,6 +2351,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722905",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in England",
+   "country": "United Kingdom",
    "photo": {
     "file": "The_Preston_Temple_by_Munzerr.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Preston_Temple_by_Munzerr.jpeg",
@@ -2354,7 +2371,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "England",
    "city": "Birmingham",
    "region": null,
    "elevationM": 101.0,
@@ -2407,6 +2423,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845305",
+   "commonsCategory": "Bismarck North Dakota Temple",
+   "country": "United States",
    "photo": {
     "file": "BismarkTemple7.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:BismarkTemple7.jpg",
@@ -2430,7 +2448,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Bismarck",
    "region": "North Dakota",
    "elevationM": 564.0,
@@ -2485,6 +2502,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4937764",
+   "commonsCategory": "Templo Bogotá",
+   "country": "Colombia",
    "photo": {
     "file": "Iglesia_SUD_en_Bogotá.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_SUD_en_Bogot%C3%A1.jpg",
@@ -2508,7 +2527,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Colombia",
    "city": "Bogotá",
    "region": null,
    "elevationM": 2555.0,
@@ -2567,6 +2585,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q891076",
+   "commonsCategory": "Boise Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Boise_temple_2_rotate_crop.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Boise_temple_2_rotate_crop.jpeg",
@@ -2590,7 +2610,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Boise",
    "region": "Idaho",
    "elevationM": 840.0,
@@ -2645,6 +2664,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2659083",
+   "commonsCategory": "Boston Massachusetts Temple",
+   "country": "United States",
    "photo": {
     "file": "Bostontemple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bostontemple.JPG",
@@ -2668,7 +2689,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Boston",
    "region": "Massachusetts",
    "elevationM": 97.0,
@@ -2723,6 +2743,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q895161",
+   "commonsCategory": "Bountiful Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "047_Bountiful,_Utah-cropped.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:047_Bountiful,_Utah-cropped.jpg",
@@ -2746,7 +2768,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Bountiful",
    "region": "Utah",
    "elevationM": 1565.0,
@@ -2797,6 +2818,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105044542",
+   "commonsCategory": "Brasília Brazil Temple",
    "photo": null,
    "openHouse": "12 August-2 September 2023",
    "ordinanceRooms": 2,
@@ -2854,6 +2876,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106867467",
+   "country": "Republic of the Congo",
    "photo": null,
    "designNotes": {
     "motifs": null,
@@ -2861,7 +2884,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Republic of the Congo",
    "city": "Brazzaville",
    "region": null,
    "elevationM": 279.0,
@@ -2913,6 +2935,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4967303",
+   "commonsCategory": "Brigham City Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "LDS_temple,_Brigham_City.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_temple,_Brigham_City.jpg",
@@ -2934,7 +2958,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Brigham City",
    "region": "Utah",
    "elevationM": 1357.0,
@@ -2976,6 +2999,8 @@
    "announced": "2024-04-07",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Australia",
    "wikidataId": "Q7722886",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Australia",
+   "country": "Australia",
    "location": null,
    "photo": {
     "file": "Sydney_Australia_Temple_(Carlingford).jpg",
@@ -3040,6 +3065,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844767",
+   "commonsCategory": "Brisbane Australia Temple",
+   "country": "Australia",
    "photo": {
     "file": "Brisbane_Australia_Temple_exterior.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Brisbane_Australia_Temple_exterior.jpg",
@@ -3063,7 +3090,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Brisbane",
    "region": null,
    "elevationM": 26.0,
@@ -3111,6 +3137,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106726096",
+   "country": "Belgium",
    "photo": {
     "file": "Flag_of_Belgium.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
@@ -3129,7 +3156,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Belgium",
    "city": "Brussels",
    "region": null,
    "elevationM": 73.0,
@@ -3175,6 +3201,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105730188",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Hungary",
+   "country": "Hungary",
    "photo": {
     "file": "Meetinghouse_of_Mormons_in_Eger.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Meetinghouse_of_Mormons_in_Eger.jpg",
@@ -3193,7 +3221,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Hungary",
    "city": "Budapest",
    "region": null,
    "elevationM": 149.0,
@@ -3249,6 +3276,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2843678",
+   "commonsCategory": "Buenos Aires Argentina Temple",
+   "country": "Argentina",
    "photo": {
     "file": "Buenos_Aires_Argentina_Temple_by_nadiamercer_crop.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_Argentina_Temple_by_nadiamercer_crop.jpeg",
@@ -3272,7 +3301,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Argentina",
    "city": "Buenos Aires",
    "region": null,
    "elevationM": 14.0,
@@ -3363,6 +3391,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q136439574",
+   "commonsCategory": "Burley Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Burley_Idaho_Temple_at_front_view.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Burley_Idaho_Temple_at_front_view.jpg",
@@ -3383,7 +3413,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Burley",
    "region": "Idaho",
    "elevationM": 1277.0,
@@ -3430,6 +3459,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722979",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in South Korea",
+   "country": "South Korea",
    "photo": {
     "file": "Flag_of_South_Korea.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
@@ -3448,8 +3479,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Korea",
-   "city": "Busan",
+   "city": "Busan Korea",
    "region": null,
    "elevationM": 47.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
@@ -3534,6 +3564,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722956",
+   "country": "Nigeria",
    "photo": null,
    "designNotes": {
     "motifs": null,
@@ -3541,7 +3572,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Nigeria",
    "city": "Calabar",
    "region": null,
    "elevationM": 3.0,
@@ -3586,6 +3616,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722918",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Idaho",
+   "country": "United States",
    "photo": {
     "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Idaho_Falls_Idaho_Temple_2.jpeg",
@@ -3604,7 +3636,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Caldwell",
    "region": "Idaho",
    "elevationM": 1486.0,
@@ -3656,6 +3687,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5019635",
+   "commonsCategory": "Calgary Alberta Temple",
+   "country": "Canada",
    "photo": {
     "file": "Calgary_alberta_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Calgary_alberta_temple.jpg",
@@ -3677,7 +3710,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Calgary",
    "region": "Alberta",
    "elevationM": 1256.0,
@@ -3730,6 +3762,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557641",
+   "country": "Colombia",
    "photo": {
     "file": "LDS_Bogota_Temple_by_Matt_Lemmon.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Bogota_Temple_by_Matt_Lemmon.jpeg",
@@ -3748,7 +3781,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Colombia",
    "city": "Cali",
    "region": null,
    "elevationM": 966.0,
@@ -3800,6 +3832,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845311",
+   "commonsCategory": "Campinas Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Campinas_Brazil_Temple_by_Andres_Segal.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Campinas_Brazil_Temple_by_Andres_Segal.jpeg",
@@ -3823,7 +3857,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Campinas",
    "region": null,
    "elevationM": 733.0,
@@ -3870,6 +3903,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722889",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Brazil",
+   "country": "Brazil",
    "photo": {
     "file": "Sao_Paulo_Brazil_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Brazil_Temple.jpg",
@@ -3888,7 +3923,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Campo Grande",
    "region": null,
    "elevationM": 783.0,
@@ -3972,6 +4006,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722912",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Ghana",
+   "country": "Ghana",
    "photo": {
     "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
@@ -3990,7 +4026,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ghana",
    "city": "Cape Coast",
    "region": null,
    "elevationM": 288.0,
@@ -4041,6 +4076,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722975",
+   "country": "South Africa",
    "photo": {
     "file": "Johannesburg_Temple_from_skyline.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg_Temple_from_skyline.jpeg",
@@ -4059,7 +4095,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "South Africa",
    "city": "Cape Town",
    "region": null,
    "elevationM": 5.0,
@@ -4112,6 +4147,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5037576",
+   "commonsCategory": "Caracas Venezuela Temple",
+   "country": "Venezuela",
    "photo": {
     "file": "Caracas_Venezuela_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Caracas_Venezuela_Temple.jpg",
@@ -4135,7 +4172,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Venezuela",
    "city": "Caracas",
    "region": null,
    "elevationM": 874.0,
@@ -4193,6 +4229,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q519746",
+   "commonsCategory": "Cardston Alberta Temple",
+   "country": "Canada",
    "photo": {
     "file": "Cardston_Alberta_Canada_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cardston_Alberta_Canada_Temple.jpg",
@@ -4215,7 +4253,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Cardston",
    "region": "Alberta",
    "elevationM": 1161.0,
@@ -4267,6 +4304,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q130192114",
+   "country": "United States",
    "photo": null,
    "openHouse": "29 August-14 September 2024",
    "ordinanceRooms": 1,
@@ -4276,7 +4314,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Casper",
    "region": "Wyoming",
    "elevationM": 1622.0,
@@ -4331,6 +4368,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5055803",
+   "commonsCategory": "Cebu City Philippines Temple",
+   "country": "Philippines",
    "photo": {
     "file": "Cebu_City_after_dark.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cebu_City_after_dark.jpg",
@@ -4353,7 +4392,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Cebu City",
    "region": null,
    "elevationM": 58.0,
@@ -4406,6 +4444,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q19877742",
+   "commonsCategory": "Cedar City Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Cedar_City_Utah_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cedar_City_Utah_Temple.jpg",
@@ -4428,7 +4468,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Cedar City",
    "region": "Utah",
    "elevationM": 1809.0,
@@ -4475,6 +4514,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722957",
+   "country": "United States",
    "photo": {
     "file": "Raleigh_North_Carolina_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Raleigh_North_Carolina_Temple.jpg",
@@ -4493,7 +4533,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Charlotte",
    "region": "North Carolina",
    "elevationM": 235.0,
@@ -4549,6 +4588,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844869",
+   "commonsCategory": "Chicago Illinois Temple",
+   "country": "United States",
    "photo": {
     "file": "Chicago_Illinois_Temple3.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Illinois_Temple3.jpg",
@@ -4572,7 +4613,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Chicago",
    "region": "Illinois",
    "elevationM": 209.0,
@@ -4658,6 +4698,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722939",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Mexico",
+   "country": "Mexico",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -4676,7 +4718,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Chihuahua",
    "region": null,
    "elevationM": 1134.0,
@@ -4721,6 +4762,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722966",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Peru",
+   "country": "Peru",
    "photo": {
     "file": "Lima_Temple_1987.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lima_Temple_1987.jpg",
@@ -4739,7 +4782,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Chorrillos",
    "region": null,
    "elevationM": 3460.0,
@@ -4785,6 +4827,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722959",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Ohio",
+   "country": "United States",
    "photo": {
     "file": "Kirtland_Temple_2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kirtland_Temple_2.jpg",
@@ -4803,7 +4847,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Cincinnati",
    "region": "Ohio",
    "elevationM": 267.0,
@@ -4856,6 +4899,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5124154",
+   "commonsCategory": "Ciudad Juárez México Temple",
+   "country": "Mexico",
    "photo": {
     "file": "Ciudad_Juarez_Temple_by_Christine_Asay.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_Juarez_Temple_by_Christine_Asay.jpg",
@@ -4879,7 +4924,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Ciudad Juárez",
    "region": null,
    "elevationM": 1130.0,
@@ -5067,6 +5111,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5139279",
+   "country": "Bolivia",
    "photo": {
     "file": "Cochabamba_Bolivia_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cochabamba_Bolivia_Temple.jpg",
@@ -5090,7 +5135,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Bolivia",
    "city": "Cochabamba",
    "region": null,
    "elevationM": 2653.0,
@@ -5143,6 +5187,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722996",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Wyoming",
+   "country": "United States",
    "photo": {
     "file": "Star_Valley_Wyoming_Temple_2016-11-28.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Star_Valley_Wyoming_Temple_2016-11-28.jpg",
@@ -5161,7 +5207,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Cody",
    "region": "Wyoming",
    "elevationM": 1622.0,
@@ -5209,6 +5254,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722918",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Idaho",
+   "country": "United States",
    "photo": {
     "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Idaho_Falls_Idaho_Temple_2.jpeg",
@@ -5227,7 +5274,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Coeur d'Alene",
    "region": "Idaho",
    "elevationM": 1486.0,
@@ -5280,6 +5326,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845298",
+   "country": "Mexico",
    "photo": {
     "file": "Colonial_Juarez_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Colonial_Juarez_Temple.jpg",
@@ -5303,7 +5350,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Colonia Juárez Chihuahua",
    "region": null,
    "elevationM": 1560.0,
@@ -5351,6 +5397,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722898",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Colorado",
+   "country": "United States",
    "photo": {
     "file": "040_Denver,_Colorado.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:040_Denver,_Colorado.JPG",
@@ -5369,7 +5417,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Colorado Springs",
    "region": "Colorado",
    "elevationM": 1427.0,
@@ -5420,6 +5467,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844795",
+   "commonsCategory": "Columbia River Washington Temple",
+   "country": "United States",
    "photo": {
     "file": "Columbia_river_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Columbia_river_temple.jpg",
@@ -5443,7 +5492,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Columbia River",
    "region": "Washington",
    "elevationM": 162.0,
@@ -5498,6 +5546,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5149839",
+   "commonsCategory": "Columbia South Carolina Temple",
+   "country": "United States",
    "photo": null,
    "exteriorFinish": "Imperial Danby White variegated marble quarried from Vermont",
    "architect": "Mike Watson",
@@ -5510,7 +5560,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Columbia",
    "region": "South Carolina",
    "elevationM": 98.0,
@@ -5568,6 +5617,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q938186",
+   "commonsCategory": "Columbus Ohio Temple",
+   "country": "United States",
    "photo": {
     "file": "Columbus_Ohio_Temple_2017.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Columbus_Ohio_Temple_2017.jpg",
@@ -5591,7 +5642,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Columbus",
    "region": "Ohio",
    "elevationM": 262.0,
@@ -5644,6 +5694,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5158363",
+   "country": "Chile",
    "photo": null,
    "exteriorFinish": "Precast concrete",
    "openHouse": "15 September-13 October 2018",
@@ -5654,7 +5705,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Chile",
    "city": "Concepción",
    "region": null,
    "elevationM": 17.0,
@@ -5708,6 +5758,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1783903",
+   "commonsCategory": "Copenhagen Denmark Temple",
+   "country": "Denmark",
    "photo": {
     "file": "Mormon_Tempel_Copenhagen.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Tempel_Copenhagen.jpg",
@@ -5731,7 +5783,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Denmark",
    "city": "Copenhagen",
    "region": null,
    "elevationM": 13.0,
@@ -5779,6 +5830,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722939",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Mexico",
+   "country": "Mexico",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -5797,7 +5850,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Cuernavaca",
    "region": null,
    "elevationM": 1134.0,
@@ -5889,6 +5941,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1144601",
+   "commonsCategory": "Curitiba Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Templo_de_curitiba.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_curitiba.jpg",
@@ -5912,7 +5966,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Curitiba",
    "region": null,
    "elevationM": 953.0,
@@ -6003,6 +6056,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5202719",
+   "country": "Argentina",
    "photo": null,
    "exteriorFinish": "Light grey granite quarried in Córdoba and milled in Buenos Aires, Argentina",
    "openHouse": "17 April-2 May 2015",
@@ -6013,7 +6067,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Argentina",
    "city": "Córdoba",
    "region": null,
    "elevationM": 442.0,
@@ -6071,6 +6124,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q303606",
+   "commonsCategory": "Dallas Texas Temple",
+   "country": "United States",
    "photo": {
     "file": "Dallas_LDS_Temple_by_David_B.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dallas_LDS_Temple_by_David_B.jpeg",
@@ -6094,7 +6149,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Dallas",
    "region": "Texas",
    "elevationM": 190.0,
@@ -6142,6 +6196,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105043906",
+   "country": "Philippines",
    "photo": null,
    "openHouse": "26 March–10 April 2026",
    "designNotes": {
@@ -6150,7 +6205,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Davao",
    "region": null,
    "elevationM": 22.0,
@@ -6205,6 +6259,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844875",
+   "commonsCategory": "Denver Colorado Temple",
+   "country": "United States",
    "photo": {
     "file": "Denver_LDSTemple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Denver_LDSTemple.JPG",
@@ -6228,7 +6284,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Denver",
    "region": "Colorado",
    "elevationM": 1746.0,
@@ -6275,6 +6330,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722922",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Iowa",
+   "country": "United States",
    "photo": {
     "file": "Latter-Day_Saints_-_Davenport,_Iowa.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Latter-Day_Saints_-_Davenport,_Iowa.JPG",
@@ -6293,7 +6350,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Des Moines",
    "region": "Iowa",
    "elevationM": 282.0,
@@ -6343,6 +6399,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q110761523",
+   "commonsCategory": "Deseret Peak Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Deseret_Peak_Utah_Temple_outside_-_2024.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Deseret_Peak_Utah_Temple_outside_-_2024.jpg",
@@ -6364,7 +6422,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Deseret Peak",
    "region": "Utah",
    "elevationM": 1401.0,
@@ -6419,6 +6476,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q385526",
+   "country": "United States",
    "photo": {
     "file": "Detroit_Michigan_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Detroit_Michigan_Temple.jpg",
@@ -6442,7 +6500,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Detroit",
    "region": "Michigan",
    "elevationM": 245.0,
@@ -6497,6 +6554,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845245",
+   "commonsCategory": "Draper Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Draper_LDS_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Draper_LDS_Temple.jpg",
@@ -6519,7 +6578,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Draper",
    "region": "Utah",
    "elevationM": 1570.0,
@@ -6561,6 +6619,7 @@
    "announced": "2020-04-05",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_the_United_Arab_Emirates",
    "wikidataId": "Q106856381",
+   "country": "United Arab Emirates",
    "location": null,
    "photo": {
     "file": "Flag_of_the_United_Arab_Emirates.svg",
@@ -6580,7 +6639,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United Arab Emirates",
    "city": "Dubai",
    "region": null,
    "rededicationCount": 0,
@@ -6675,6 +6733,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5316296",
+   "country": "South Africa",
    "photo": {
     "file": "Front_view_of_the_Durban_Temple_of_the_Church_of_Jesus_Christ_of_Latter_day_Saints.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Durban_Temple_of_the_Church_of_Jesus_Christ_of_Latter_day_Saints.jpg",
@@ -6695,7 +6754,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "South Africa",
    "city": "Durban",
    "region": null,
    "elevationM": 97.0,
@@ -6737,6 +6795,8 @@
    "announced": "2024-04-07",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Scotland",
    "wikidataId": "Q7722971",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Scotland",
+   "country": "United Kingdom",
    "location": null,
    "photo": {
     "file": "The_Church_of_Latter_Day_Saints_-_geograph.org.uk_-_1313230.jpg",
@@ -6756,7 +6816,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Scotland",
    "city": "Edinburgh",
    "region": null,
    "rededicationCount": 0,
@@ -6802,6 +6861,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5339016",
+   "commonsCategory": "Edmonton Alberta Temple",
+   "country": "Canada",
    "photo": {
     "file": "Mormon_Temple_Edmonton_Alberta_Canada_01.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Temple_Edmonton_Alberta_Canada_01.jpg",
@@ -6825,7 +6886,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Edmonton",
    "region": "Alberta",
    "elevationM": 669.0,
@@ -6956,6 +7016,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q135191353",
+   "country": "United States",
    "photo": {
     "file": "Elkotemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Elkotemple.jpg",
@@ -6976,7 +7037,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Elko",
    "region": "Nevada",
    "elevationM": 1568.0,
@@ -7085,6 +7145,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722880",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Alaska",
+   "country": "United States",
    "photo": {
     "file": "Anchorage_Alaska_Temple_by_artchase.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchorage_Alaska_Temple_by_artchase.jpg",
@@ -7103,7 +7165,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Fairbanks",
    "region": "Alaska",
    "elevationM": 59.0,
@@ -7208,6 +7269,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3849540",
+   "commonsCategory": "Far West, Missouri",
+   "country": "United States",
    "photo": {
     "file": "FarWestChurch.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:FarWestChurch.jpg",
@@ -7228,7 +7291,6 @@
    },
    "city": "Far West",
    "region": "Missouri",
-   "country": "United States",
    "elevationM": 285.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "rededicationCount": 0,
@@ -7333,6 +7395,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105044408",
+   "country": "United States",
    "photo": null,
    "openHouse": "19 August-9 September 2023",
    "ordinanceRooms": 4,
@@ -7342,7 +7405,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Feather River",
    "region": "California",
    "elevationM": 20.0,
@@ -7389,6 +7451,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722883",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Arizona",
+   "country": "United States",
    "photo": {
     "file": "Mesa_Arizona_Temple_—_The_Church_of_Jesus_Christ_of_Latter-day_Saints_(christmas_lights)_—_2008-12-26at_night.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mesa_Arizona_Temple_%E2%80%94_The_Church_of_Jesus_Christ_of_Latter-day_Saints_(christmas_lights)_%E2%80%94_2008-12-26at_night.jpg",
@@ -7407,7 +7471,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Flagstaff",
    "region": "Arizona",
    "elevationM": 65.0,
@@ -7452,6 +7515,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722889",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Brazil",
+   "country": "Brazil",
    "photo": {
     "file": "Sao_Paulo_Brazil_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Brazil_Temple.jpg",
@@ -7470,7 +7535,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Florianópolis",
    "region": null,
    "elevationM": 783.0,
@@ -7515,6 +7579,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722984",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Texas",
+   "country": "United States",
    "photo": {
     "file": "Dallas_LDS_Temple_by_David_B.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dallas_LDS_Temple_by_David_B.jpeg",
@@ -7533,7 +7599,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Fort Bend",
    "region": "Texas",
    "elevationM": 234.0,
@@ -7584,6 +7649,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5470948",
+   "commonsCategory": "Fort Collins Colorado Temple",
+   "country": "United States",
    "photo": {
     "file": "Fort_Collins_LDS_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fort_Collins_LDS_Temple.jpg",
@@ -7604,7 +7671,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Fort Collins",
    "region": "Colorado",
    "elevationM": 1499.0,
@@ -7658,6 +7724,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5471467",
+   "country": "United States",
    "photo": {
     "file": "Fort_Lauderdale_Florida_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fort_Lauderdale_Florida_Temple.jpg",
@@ -7680,7 +7747,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Fort Lauderdale",
    "region": "Florida",
    "elevationM": 2.0,
@@ -7791,6 +7857,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5472512",
+   "commonsCategory": "Fortaleza Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Fortaleza_Brazil_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fortaleza_Brazil_Temple.jpg",
@@ -7812,7 +7880,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Fortaleza",
    "region": null,
    "elevationM": 60.0,
@@ -7870,6 +7937,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q685591",
+   "commonsCategory": "Frankfurt Germany Temple",
+   "country": "Germany",
    "photo": {
     "file": "Eingang_Frankfurt_Tempel_2005_08_26.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Eingang_Frankfurt_Tempel_2005_08_26.JPG",
@@ -7893,7 +7962,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Germany",
    "city": "Frankfurt",
    "region": null,
    "elevationM": 207.0,
@@ -7945,6 +8013,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722972",
+   "country": "Sierra Leone",
    "photo": {
     "file": "Flag_of_Sierra_Leone.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg",
@@ -7963,7 +8032,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Sierra Leone",
    "city": "Freetown",
    "region": null,
    "elevationM": 30.0,
@@ -8019,6 +8087,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q572857",
+   "commonsCategory": "Freiberg Germany Temple",
+   "country": "Germany",
    "photo": {
     "file": "Freiberg_Tempel.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Freiberg_Tempel.JPG",
@@ -8042,7 +8112,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Germany",
    "city": "Freiberg",
    "region": null,
    "elevationM": 426.0,
@@ -8097,6 +8166,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844776",
+   "commonsCategory": "Fresno California Temple",
+   "country": "United States",
    "photo": {
     "file": "Fresno_Temple_rear.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fresno_Temple_rear.JPG",
@@ -8120,7 +8191,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Fresno",
    "region": "California",
    "elevationM": 97.0,
@@ -8175,6 +8245,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3235448",
+   "commonsCategory": "Fukuoka Japan Temple",
+   "country": "Japan",
    "photo": {
     "file": "Fukuoka_Japan_Temple_by_tylermhawkins.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Japan_Temple_by_tylermhawkins.jpeg",
@@ -8198,7 +8270,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Japan",
    "city": "Fukuoka",
    "region": null,
    "elevationM": 32.0,
@@ -8253,6 +8324,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5560680",
+   "commonsCategory": "Gila Valley Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "Gila_Valley_Temple_at_Sunset.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gila_Valley_Temple_at_Sunset.jpg",
@@ -8275,7 +8348,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Gila Valley",
    "region": "Arizona",
    "elevationM": 881.0,
@@ -8329,6 +8401,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5560766",
+   "commonsCategory": "Gilbert Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "GILBERT_ARIZONA_TEMPLE_crop.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:GILBERT_ARIZONA_TEMPLE_crop.jpg",
@@ -8350,7 +8424,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Gilbert",
    "region": "Arizona",
    "elevationM": 395.0,
@@ -8512,6 +8585,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722940",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Michigan",
+   "country": "United States",
    "photo": {
     "file": "Detroit_Michigan_Temple_(4).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Detroit_Michigan_Temple_(4).jpg",
@@ -8530,7 +8605,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Grand Rapids",
    "region": "Michigan",
    "elevationM": 245.0,
@@ -8575,6 +8649,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722976",
+   "country": "United States",
    "photo": {
     "file": "Columbia_South_Carolina.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Columbia_South_Carolina.jpg",
@@ -8593,7 +8668,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Greenville",
    "region": "South Carolina",
    "elevationM": 292.0,
@@ -8646,6 +8720,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5613189",
+   "commonsCategory": "Guadalajara México Temple",
+   "country": "Mexico",
    "photo": {
     "file": "Guadalajara_México_Temple_2.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Guadalajara_M%C3%A9xico_Temple_2.jpeg",
@@ -8669,7 +8745,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Guadalajara",
    "region": null,
    "elevationM": 1632.0,
@@ -8724,6 +8799,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q964934",
+   "country": "Guatemala",
    "photo": {
     "file": "Guatemala_City_Temple_by_rkuhnau.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Guatemala_City_Temple_by_rkuhnau.jpg",
@@ -8747,7 +8823,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Guatemala",
    "city": "Guatemala City",
    "region": null,
    "elevationM": 1569.0,
@@ -8801,6 +8876,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3313045",
+   "commonsCategory": "Guayaquil Ecuador Temple",
+   "country": "Ecuador",
    "photo": {
     "file": "LDS_Temple_Ecuador.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Temple_Ecuador.jpg",
@@ -8824,7 +8901,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ecuador",
    "city": "Guayaquil",
    "region": null,
    "elevationM": 19.0,
@@ -8879,6 +8955,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9085738",
+   "commonsCategory": "Halifax Nova Scotia Temple",
+   "country": "Canada",
    "photo": {
     "file": "Halifax_Temple_Dedication_trip_017.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Halifax_Temple_Dedication_trip_017.jpg",
@@ -8902,7 +8980,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Halifax",
    "region": "Nova Scotia",
    "elevationM": 59.0,
@@ -8949,6 +9026,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722911",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Germany",
+   "country": "Germany",
    "photo": {
     "file": "LDS_Church_logo_-_deu.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_deu.png",
@@ -8967,7 +9046,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Germany",
    "city": "Hamburg",
    "region": null,
    "elevationM": 8.0,
@@ -9023,6 +9101,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1573455",
+   "commonsCategory": "Hamilton New Zealand Temple",
+   "country": "New Zealand",
    "photo": {
     "file": "LDSTempleHamiltonNewZealand.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDSTempleHamiltonNewZealand.JPG",
@@ -9046,7 +9126,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "New Zealand",
    "city": "Hamilton",
    "region": null,
    "elevationM": 50.0,
@@ -9098,6 +9177,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q24235953",
+   "country": "Zimbabwe",
    "photo": null,
    "openHouse": "22 January-7 February 2025",
    "ordinanceRooms": 2,
@@ -9107,7 +9187,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Zimbabwe",
    "city": "Harare",
    "region": null,
    "elevationM": 1513.0,
@@ -9154,6 +9233,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722965",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Pennsylvania",
+   "country": "United States",
    "photo": {
     "file": "Susquahanna_CO_PA_LDS_Priesthood_Restoration_Site.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Susquahanna_CO_PA_LDS_Priesthood_Restoration_Site.jpg",
@@ -9172,7 +9253,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Harrisburg",
    "region": "Pennsylvania",
    "elevationM": 153.0,
@@ -9217,6 +9297,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q14706324",
+   "country": "United States",
    "photo": {
     "file": "Harrison_New_York_Temple_map.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Harrison_New_York_Temple_map.JPG",
@@ -9235,7 +9316,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Harrison",
    "region": "New York",
    "elevationM": 55.0,
@@ -9282,6 +9362,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5674448",
+   "country": "United States",
    "photo": {
     "file": "Hartford_Connecticut_Temple_2019.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Hartford_Connecticut_Temple_2019.jpg",
@@ -9302,7 +9383,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Hartford",
    "region": "Connecticut",
    "elevationM": 53.0,
@@ -9354,6 +9434,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722988",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Utah",
+   "country": "United States",
    "photo": {
     "file": "Centre_conférence.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Centre_conf%C3%A9rence.jpg",
@@ -9372,7 +9454,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Heber Valley",
    "region": "Utah",
    "elevationM": 1733.0,
@@ -9422,6 +9503,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q110732427",
+   "commonsCategory": "Helena Montana Temple",
+   "country": "United States",
    "photo": {
     "file": "Helena_Montana_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Helena_Montana_Temple.jpg",
@@ -9442,7 +9525,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Helena",
    "region": "Montana",
    "elevationM": 1150.0,
@@ -9497,6 +9579,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2603891",
+   "commonsCategory": "Helsinki Finland Temple",
+   "country": "Finland",
    "photo": {
     "file": "Helsinki_Finland_Temple-cropped.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Helsinki_Finland_Temple-cropped.JPG",
@@ -9520,7 +9604,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Finland",
    "city": "Helsinki",
    "region": null,
    "elevationM": 22.0,
@@ -9575,6 +9658,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844890",
+   "country": "Mexico",
    "photo": {
     "file": "Hermosillo_Temple_by_Miguel_Robles.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Hermosillo_Temple_by_Miguel_Robles.jpg",
@@ -9598,7 +9682,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Hermosillo Sonora",
    "region": null,
    "elevationM": 233.0,
@@ -9656,6 +9739,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3235464",
+   "commonsCategory": "Hong Kong China Temple",
+   "country": "People's Republic of China",
    "photo": {
     "file": "Hong_Kong_China_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Temple.jpg",
@@ -9679,8 +9764,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "China",
-   "city": "Hong Kong",
+   "city": "Hong Kong China",
    "region": null,
    "elevationM": 52.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
@@ -9726,6 +9810,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722914",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Hawaii",
+   "country": "United States",
    "photo": {
     "file": "LDS_Laie_Hawaii_Temple_front_view.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Laie_Hawaii_Temple_front_view.jpg",
@@ -9744,7 +9830,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Honolulu",
    "region": "Hawaii",
    "elevationM": 68.0,
@@ -9800,6 +9885,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3846766",
+   "commonsCategory": "Houston Texas Temple",
+   "country": "United States",
    "photo": {
     "file": "Houston_Temple-a.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Houston_Temple-a.png",
@@ -9823,7 +9910,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Houston",
    "region": "Texas",
    "elevationM": 41.0,
@@ -9870,6 +9956,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722966",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Peru",
+   "country": "Peru",
    "photo": {
     "file": "Lima_Temple_1987.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lima_Temple_1987.jpg",
@@ -9888,7 +9976,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Huancayo",
    "region": null,
    "elevationM": 3460.0,
@@ -9938,6 +10025,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557638",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Guatemala",
+   "country": "Guatemala",
    "photo": {
     "file": "Mormon_Church_To_Color_La_Esperanza.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Church_To_Color_La_Esperanza.JPG",
@@ -9956,7 +10045,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Guatemala",
    "city": "Huehuetenango",
    "region": null,
    "elevationM": 1513.0,
@@ -10002,6 +10090,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722879",
+   "country": "United States",
    "photo": {
     "file": "Birmingham_Alabama_Temple_by_nateOne,_cropped.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Birmingham_Alabama_Temple_by_nateOne,_cropped.jpeg",
@@ -10020,7 +10109,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Huntsville",
    "region": "Alabama",
    "elevationM": 219.0,
@@ -10076,6 +10164,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q845150",
+   "commonsCategory": "Idaho Falls Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_-_Idaho_Falls.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_Jesus_Christ_of_Latter-day_Saints_-_Idaho_Falls.jpg",
@@ -10099,7 +10189,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Idaho Falls",
    "region": "Idaho",
    "elevationM": 1440.0,
@@ -10191,6 +10280,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6023869",
+   "commonsCategory": "Indianapolis Indiana Temple",
+   "country": "United States",
    "photo": {
     "file": "Indianapolis_Indiana_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Indianapolis_Indiana_Temple.jpg",
@@ -10212,7 +10303,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Indianapolis",
    "region": "Indiana",
    "elevationM": 259.0,
@@ -10300,6 +10390,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722907",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Florida",
+   "country": "United States",
    "photo": null,
    "designNotes": {
     "motifs": null,
@@ -10307,7 +10399,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Jacksonville",
    "region": "Florida",
    "elevationM": 18.0,
@@ -10352,6 +10443,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q107028041",
+   "country": "Indonesia",
    "photo": {
     "file": "LDS_Church_logo_-_ind.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_ind.jpg",
@@ -10370,7 +10462,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Indonesia",
    "city": "Jakarta",
    "region": null,
    "elevationM": 25.0,
@@ -10423,6 +10514,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845280",
+   "country": "South Africa",
    "photo": {
     "file": "Johannesburg_Temple_from_skyline.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg_Temple_from_skyline.jpeg",
@@ -10446,7 +10538,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "South Africa",
    "city": "Johannesburg",
    "region": null,
    "elevationM": 1758.0,
@@ -10504,6 +10595,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1001098",
+   "commonsCategory": "Jordan River Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Jordan_River_Temple_2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jordan_River_Temple_2.jpg",
@@ -10526,7 +10619,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Jordan River",
    "region": "Utah",
    "elevationM": 1357.0,
@@ -10574,6 +10666,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722889",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Brazil",
+   "country": "Brazil",
    "photo": {
     "file": "Sao_Paulo_Brazil_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Brazil_Temple.jpg",
@@ -10592,7 +10686,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "João Pessoa",
    "region": null,
    "elevationM": 783.0,
@@ -10676,6 +10769,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722914",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Hawaii",
+   "country": "United States",
    "photo": {
     "file": "LDS_Laie_Hawaii_Temple_front_view.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Laie_Hawaii_Temple_front_view.jpg",
@@ -10694,7 +10789,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Kahului",
    "region": "Hawaii",
    "elevationM": 68.0,
@@ -10734,6 +10828,7 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Uganda",
    "wikidataId": "Q7722985",
+   "country": "Uganda",
    "location": null,
    "photo": {
     "file": "Flag_of_Uganda.svg",
@@ -10753,7 +10848,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Uganda",
    "city": "Kampala",
    "region": null,
    "rededicationCount": 0,
@@ -10837,6 +10931,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q14704416",
+   "commonsCategory": "Kansas City Missouri Temple",
+   "country": "United States",
    "photo": {
     "file": "Kansas_City_Missouri_Temple_11.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kansas_City_Missouri_Temple_11.jpg",
@@ -10858,7 +10954,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Kansas City",
    "region": "Missouri",
    "elevationM": 264.0,
@@ -10911,6 +11006,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q16954112",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Taiwan",
+   "country": "Taiwan",
    "photo": {
     "file": "Meetinghouse_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Shalu.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Meetinghouse_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Shalu.jpg",
@@ -10929,7 +11026,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Taiwan",
    "city": "Kaohsiung",
    "region": null,
    "elevationM": 14.0,
@@ -10978,6 +11074,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q60775556",
+   "country": "Democratic Republic of the Congo",
    "photo": null,
    "exteriorFinish": "White plaster",
    "openHouse": "12–30 March 2019",
@@ -10988,7 +11085,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Democratic Republic of the Congo",
    "city": "Kinshasa",
    "region": null,
    "elevationM": 282.0,
@@ -11036,6 +11132,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q788604",
+   "commonsCategory": "Kirtland Temple",
+   "country": "United States",
    "photo": {
     "file": "Kirtland_Temple_ext_(7-25-18).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kirtland_Temple_ext_(7-25-18).jpg",
@@ -11058,7 +11156,6 @@
    },
    "city": "Kirtland",
    "region": "Ohio",
-   "country": "United States",
    "elevationM": 232.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "daysAnnouncedToDedicated": 1186,
@@ -11104,6 +11201,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722983",
+   "country": "United States",
    "photo": {
     "file": "Memphis_Tennessee_Temple_01.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Memphis_Tennessee_Temple_01.jpg",
@@ -11122,7 +11220,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Knoxville",
    "region": "Tennessee",
    "elevationM": 302.0,
@@ -11177,6 +11274,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3878242",
+   "commonsCategory": "Kona Hawaii Temple",
+   "country": "United States",
    "photo": {
     "file": "Kona_Hawaii_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kona_Hawaii_Temple.jpg",
@@ -11200,7 +11299,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Kona",
    "region": "Hawaii",
    "elevationM": 62.0,
@@ -11248,6 +11346,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722912",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Ghana",
+   "country": "Ghana",
    "photo": {
     "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
@@ -11266,7 +11366,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ghana",
    "city": "Kumasi",
    "region": null,
    "elevationM": 288.0,
@@ -11319,6 +11418,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3044330",
+   "commonsCategory": "Kyiv Ukraine Temple",
+   "country": "Ukraine",
    "photo": {
     "file": "Kyiv_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kyiv_Temple.jpg",
@@ -11341,7 +11442,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ukraine",
    "city": "Kyiv",
    "region": null,
    "elevationM": 170.0,
@@ -11389,6 +11489,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722887",
+   "country": "Bolivia",
    "photo": {
     "file": "Cochabamba_Bolivia_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cochabamba_Bolivia_Temple.jpg",
@@ -11407,7 +11508,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Bolivia",
    "city": "La Paz",
    "region": null,
    "elevationM": 404.0,
@@ -11506,6 +11606,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1752316",
+   "commonsCategory": "Laie Hawaii Temple",
+   "country": "United States",
    "photo": {
     "file": "LDS_Laie_Hawaii_Temple_front_view.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Laie_Hawaii_Temple_front_view.jpg",
@@ -11529,7 +11631,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Laie",
    "region": "Hawaii",
    "elevationM": 10.0,
@@ -11576,6 +11677,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7723005",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in the Philippines",
+   "country": "Philippines",
    "photo": {
     "file": "09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
@@ -11594,7 +11697,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Laoag",
    "region": null,
    "elevationM": 18.0,
@@ -11647,6 +11749,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6492606",
+   "commonsCategory": "Las Vegas Nevada Temple",
+   "country": "United States",
    "photo": {
     "file": "Las_Vegas_Temple_1.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Temple_1.jpg",
@@ -11670,7 +11774,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Las Vegas",
    "region": "Nevada",
    "elevationM": 588.0,
@@ -11718,6 +11821,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q54953409",
+   "commonsCategory": "Layton Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "11172022LaytonUtahTempleDroneDay-03.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:11172022LaytonUtahTempleDroneDay-03.jpg",
@@ -11737,7 +11842,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Layton",
    "region": "Utah",
    "elevationM": 1357.0,
@@ -11785,6 +11889,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722988",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Utah",
+   "country": "United States",
    "photo": {
     "file": "Centre_conférence.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Centre_conf%C3%A9rence.jpg",
@@ -11803,7 +11909,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Lehi",
    "region": "Utah",
    "elevationM": 1733.0,
@@ -11891,6 +11996,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q24950568",
+   "country": "Peru",
    "photo": {
     "file": "Lima_Peru_Los_Olivos_Temple_Open_House_Picture.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lima_Peru_Los_Olivos_Temple_Open_House_Picture.jpg",
@@ -11964,6 +12070,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6548828",
+   "commonsCategory": "Lima Peru Temple",
+   "country": "Peru",
    "photo": {
     "file": "Lima_Peru_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lima_Peru_Temple.jpg",
@@ -11987,7 +12095,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Lima",
    "region": null,
    "elevationM": 250.0,
@@ -12038,6 +12145,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q135298768",
+   "country": "United States",
    "photo": {
     "file": "11172022LindonUtahTempleDroneDay-04.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:11172022LindonUtahTempleDroneDay-04.jpg",
@@ -12058,7 +12166,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Lindon",
    "region": "Utah",
    "elevationM": 1470.0,
@@ -12111,6 +12218,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6558640",
+   "country": "Portugal",
    "photo": {
     "file": "Lisbon_Portugal_Temple_2025_by_xordamasio.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lisbon_Portugal_Temple_2025_by_xordamasio.png",
@@ -12132,7 +12240,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Portugal",
    "city": "Lisbon",
    "region": null,
    "elevationM": 17.0,
@@ -12174,6 +12281,8 @@
    "announced": "2025-04-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Australia",
    "wikidataId": "Q7722886",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Australia",
+   "country": "Australia",
    "location": null,
    "photo": {
     "file": "Sydney_Australia_Temple_(Carlingford).jpg",
@@ -12193,7 +12302,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Liverpool",
    "region": null,
    "rededicationCount": 0,
@@ -12242,6 +12350,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1752321",
+   "commonsCategory": "Logan Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Logan_Utah_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logan_Utah_Temple.jpg",
@@ -12264,7 +12374,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Logan",
    "region": "Utah",
    "elevationM": 1405.0,
@@ -12322,6 +12431,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3044323",
+   "commonsCategory": "London England Temple",
+   "country": "United Kingdom",
    "photo": {
     "file": "TEMPLE_DE_LONDRES_3.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:TEMPLE_DE_LONDRES_3.JPG",
@@ -12345,7 +12456,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "England",
    "city": "London",
    "region": null,
    "elevationM": 62.0,
@@ -12493,6 +12603,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1870450",
+   "commonsCategory": "Los Angeles California Temple",
+   "country": "United States",
    "photo": {
     "file": "Los_Angeles_Temple_2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Temple_2.jpg",
@@ -12516,7 +12628,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Los Angeles",
    "region": "California",
    "elevationM": 88.0,
@@ -12571,6 +12682,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6689499",
+   "country": "United States",
    "photo": {
     "file": "Louisville_Kentucky_Temple_by_Foto71.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Louisville_Kentucky_Temple_by_Foto71.jpeg",
@@ -12594,7 +12706,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Louisville",
    "region": "Kentucky",
    "elevationM": 240.0,
@@ -12636,6 +12747,7 @@
    "announced": "2023-10-01",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Angola",
    "wikidataId": "Q7722881",
+   "country": "Angola",
    "location": null,
    "photo": {
     "file": "Flag_of_Angola.svg",
@@ -12655,7 +12767,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Angola",
    "city": "Luanda",
    "region": null,
    "rededicationCount": 0,
@@ -12700,6 +12811,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6695133",
+   "country": "United States",
    "photo": {
     "file": "LubbockTexasTemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LubbockTexasTemple.jpg",
@@ -12723,7 +12835,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Lubbock",
    "region": "Texas",
    "elevationM": 1003.0,
@@ -12775,6 +12886,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722998",
+   "country": "Democratic Republic of the Congo",
    "photo": {
     "file": "Flag_of_the_Democratic_Republic_of_the_Congo.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
@@ -12793,7 +12905,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Democratic Republic of the Congo",
    "city": "Lubumbashi",
    "region": null,
    "elevationM": 1240.0,
@@ -12885,6 +12996,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2735873",
+   "commonsCategory": "Madrid Spain Temple",
+   "country": "Spain",
    "photo": {
     "file": "Madrid_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Madrid_temple.jpg",
@@ -12908,7 +13021,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Spain",
    "city": "Madrid",
    "region": null,
    "elevationM": 686.0,
@@ -13022,6 +13134,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844726",
+   "commonsCategory": "Manaus Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Templo_SUD_de_Manaus_3.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_SUD_de_Manaus_3.JPG",
@@ -13043,7 +13157,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Manaus",
    "region": null,
    "elevationM": 29.0,
@@ -13098,6 +13211,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844902",
+   "commonsCategory": "Manhattan New York Temple",
+   "country": "United States",
    "photo": {
     "file": "Mormon_Temple_Lincoln_Square.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Temple_Lincoln_Square.jpg",
@@ -13120,7 +13235,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Manhattan",
    "region": "New York",
    "elevationM": 23.0,
@@ -13175,6 +13289,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3235452",
+   "commonsCategory": "Manila Philippines Temple",
+   "country": "Philippines",
    "photo": {
     "file": "Manila_Philippines_Temple_-_Whiting.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Manila_Philippines_Temple_-_Whiting.jpg",
@@ -13198,7 +13314,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Manila",
    "region": null,
    "elevationM": 52.0,
@@ -13256,6 +13371,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1549220",
+   "commonsCategory": "Manti Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Manti_Utah_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Manti_Utah_Temple.jpg",
@@ -13278,7 +13395,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Manti",
    "region": "Utah",
    "elevationM": 1718.0,
@@ -13325,6 +13441,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106630156",
+   "country": "Mozambique",
    "photo": {
     "file": "Flag_of_Mozambique.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
@@ -13343,7 +13460,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mozambique",
    "city": "Maputo",
    "region": null,
    "elevationM": 6.0,
@@ -13383,6 +13499,7 @@
    "announced": "2024-04-07",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Venezuela",
    "wikidataId": "Q7722989",
+   "country": "Venezuela",
    "location": null,
    "photo": {
     "file": "Caracas_Venezuela_Temple.jpg",
@@ -13402,7 +13519,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Venezuela",
    "city": "Maracaibo",
    "region": null,
    "rededicationCount": 0,
@@ -13440,6 +13556,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722993",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Washington (state)",
+   "country": "United States",
    "photo": {
     "file": "Seattle_Mormon_Temple_02.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Seattle_Mormon_Temple_02.jpg",
@@ -13458,7 +13576,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Marysville",
    "region": "Washington",
    "elevationM": 68.0,
@@ -13503,6 +13620,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722998",
+   "country": "Democratic Republic of the Congo",
    "photo": {
     "file": "Flag_of_the_Democratic_Republic_of_the_Congo.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
@@ -13521,7 +13639,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Democratic Republic of the Congo",
    "city": "Mbuji-Mayi",
    "region": null,
    "elevationM": 1240.0,
@@ -13627,6 +13744,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557641",
+   "country": "Colombia",
    "photo": {
     "file": "LDS_Bogota_Temple_by_Matt_Lemmon.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Bogota_Temple_by_Matt_Lemmon.jpeg",
@@ -13645,7 +13763,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Colombia",
    "city": "Medellín",
    "region": null,
    "elevationM": 966.0,
@@ -13698,6 +13815,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6805321",
+   "commonsCategory": "Medford Oregon Temple",
+   "country": "United States",
    "photo": {
     "file": "Templo_de_Medford_Oregon.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Medford_Oregon.jpg",
@@ -13721,7 +13840,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Medford",
    "region": "Oregon",
    "elevationM": 386.0,
@@ -13776,6 +13894,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845267",
+   "country": "Australia",
    "photo": {
     "file": "Melbourne_australia_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_australia_temple.jpg",
@@ -13799,7 +13918,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Melbourne",
    "region": null,
    "elevationM": 97.0,
@@ -13857,6 +13975,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845321",
+   "country": "United States",
    "photo": {
     "file": "Memphis_Tennessee_Temple_2023.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Memphis_Tennessee_Temple_2023.jpg",
@@ -13880,7 +13999,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Memphis",
    "region": "Tennessee",
    "elevationM": 100.0,
@@ -13932,6 +14050,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557621",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Argentina",
+   "country": "Argentina",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -13950,7 +14070,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Argentina",
    "city": "Mendoza",
    "region": null,
    "elevationM": 1211.0,
@@ -14003,6 +14122,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q14687229",
+   "commonsCategory": "Meridian Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Meridian_Idaho_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Meridian_Idaho_Temple.jpg",
@@ -14024,7 +14145,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Meridian",
    "region": "Idaho",
    "elevationM": 768.0,
@@ -14083,6 +14203,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1518820",
+   "commonsCategory": "Mesa Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "Mesa_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mesa_Temple.jpg",
@@ -14106,7 +14228,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Mesa",
    "region": "Arizona",
    "elevationM": 378.0,
@@ -14204,6 +14325,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3289708",
+   "commonsCategory": "Mexico City Mexico Temple",
+   "country": "Mexico",
    "photo": {
     "file": "Mexico_city_temple_night.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mexico_city_temple_night.jpg",
@@ -14227,7 +14350,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Mexico City",
    "region": null,
    "elevationM": 2229.0,
@@ -14269,6 +14391,8 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Italy",
    "wikidataId": "Q5909250",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Italy",
+   "country": "Italy",
    "location": null,
    "photo": {
     "file": "RomeTempleatNight.jpg",
@@ -14288,7 +14412,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Italy",
    "city": "Milan",
    "region": null,
    "rededicationCount": 0,
@@ -14321,6 +14444,8 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Wisconsin",
    "wikidataId": "Q7722995",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Wisconsin",
+   "country": "United States",
    "location": null,
    "photo": {
     "file": "Far_West_Madison_LDS_Church_-_panoramio.jpg",
@@ -14340,7 +14465,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Milwaukee",
    "region": "Wisconsin",
    "rededicationCount": 0,
@@ -14382,6 +14506,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557638",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Guatemala",
+   "country": "Guatemala",
    "photo": {
     "file": "Mormon_Church_To_Color_La_Esperanza.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Church_To_Color_La_Esperanza.JPG",
@@ -14400,7 +14526,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Guatemala",
    "city": "Miraflores Guatemala City",
    "region": null,
    "elevationM": 1513.0,
@@ -14448,6 +14573,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722945",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Montana",
+   "country": "United States",
    "photo": {
     "file": "MTempleFront.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:MTempleFront.jpg",
@@ -14466,7 +14593,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Missoula",
    "region": "Montana",
    "elevationM": 955.0,
@@ -14577,6 +14703,8 @@
    "announced": "2021-10-03",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Liberia",
    "wikidataId": "Q7722931",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Liberia",
+   "country": "Liberia",
    "location": null,
    "photo": {
     "file": "LiberiaLDS1.jpg",
@@ -14596,7 +14724,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Liberia",
    "city": "Monrovia",
    "region": null,
    "rededicationCount": 0,
@@ -14641,6 +14768,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9288223",
+   "country": "Mexico",
    "photo": {
     "file": "TempleMonterrey.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:TempleMonterrey.jpg",
@@ -14664,7 +14792,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Monterrey",
    "region": null,
    "elevationM": 593.0,
@@ -14719,6 +14846,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q10380042",
+   "commonsCategory": "Temple of the Church of Jesus Christ of Latter-day Saints in Uruguay",
+   "country": "Uruguay",
    "photo": {
     "file": "El_templo_de_Uruguay_por_sonarbison.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:El_templo_de_Uruguay_por_sonarbison.jpg",
@@ -14742,7 +14871,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Uruguay",
    "city": "Montevideo",
    "region": null,
    "elevationM": 15.0,
@@ -14800,6 +14928,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3293266",
+   "commonsCategory": "Monticello Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Monticellotemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Monticellotemple.jpg",
@@ -14823,7 +14953,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Monticello",
    "region": "Utah",
    "elevationM": 2164.0,
@@ -14942,6 +15071,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6906543",
+   "commonsCategory": "Montréal Québec Temple",
+   "country": "Canada",
    "photo": {
     "file": "Montreal_Quebec_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Montreal_Quebec_Temple.jpg",
@@ -14965,7 +15096,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Montreal",
    "region": "Quebec",
    "elevationM": 12.0,
@@ -15017,6 +15147,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q96393961",
+   "commonsCategory": "Moses Lake Washington Temple",
+   "country": "United States",
    "photo": {
     "file": "Moses_Lake_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Moses_Lake_Temple.jpg",
@@ -15037,7 +15169,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Moses Lake",
    "region": "Washington",
    "elevationM": 348.0,
@@ -15092,6 +15223,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3293262",
+   "commonsCategory": "Mount Timpanogos Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Mount_Timpanogos_Temple_1a.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Timpanogos_Temple_1a.png",
@@ -15115,7 +15248,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Mount Timpanogos",
    "region": "Utah",
    "elevationM": 1456.0,
@@ -15170,6 +15302,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844745",
+   "commonsCategory": "Mérida México Temple",
+   "country": "Mexico",
    "photo": {
     "file": "Merida_Mexico_Temple_2_by_Renegade_of_Funk_-_Andy_Funk_cropped.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Merida_Mexico_Temple_2_by_Renegade_of_Funk_-_Andy_Funk_cropped.jpg",
@@ -15193,7 +15327,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Mérida",
    "region": null,
    "elevationM": 11.0,
@@ -15241,6 +15374,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7723005",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in the Philippines",
+   "country": "Philippines",
    "photo": {
     "file": "09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
@@ -15259,7 +15394,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Naga",
    "region": null,
    "elevationM": 18.0,
@@ -15309,6 +15443,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q109312915",
+   "country": "Kenya",
    "photo": null,
    "openHouse": "17 April-3 May 2025",
    "ordinanceRooms": 2,
@@ -15318,7 +15453,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Kenya",
    "city": "Nairobi",
    "region": null,
    "elevationM": 1628.0,
@@ -15373,6 +15507,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845273",
+   "commonsCategory": "Nashville Tennessee Temple",
+   "country": "United States",
    "photo": {
     "file": "Nashville_Tennessee_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Nashville_Tennessee_Temple.jpg",
@@ -15396,7 +15532,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Nashville",
    "region": "Tennessee",
    "elevationM": 200.0,
@@ -15491,6 +15626,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2835603",
+   "commonsCategory": "Nauvoo Illinois Temple",
+   "country": "United States",
    "photo": {
     "file": "Front_of_the_Nauvoo,_Illinois_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Front_of_the_Nauvoo,_Illinois_Temple.jpg",
@@ -15514,7 +15651,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Nauvoo",
    "region": "Illinois",
    "elevationM": 199.0,
@@ -15562,6 +15698,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6829432",
+   "commonsCategory": "Nauvoo Temple",
+   "country": "United States",
    "photo": {
     "file": "Nauvoo_Temple_daguerreotype.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Nauvoo_Temple_daguerreotype.jpg",
@@ -15584,7 +15722,6 @@
    },
    "city": "Nauvoo",
    "region": "Illinois",
-   "country": "United States",
    "elevationM": 199.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "daysGroundbreakingToDedicated": 1898,
@@ -15691,6 +15828,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q944182",
+   "commonsCategory": "Newport Beach California Temple",
+   "country": "United States",
    "photo": {
     "file": "Newport_Beach_LDSTemple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Newport_Beach_LDSTemple.JPG",
@@ -15714,7 +15853,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Newport Beach",
    "region": "California",
    "elevationM": 57.0,
@@ -15761,6 +15899,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722990",
+   "country": "United States",
    "photo": {
     "file": "Southern_Virginia_University.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Southern_Virginia_University.jpg",
@@ -15779,7 +15918,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Norfolk",
    "region": "Virginia",
    "elevationM": 250.0,
@@ -15819,6 +15957,7 @@
    "announced": "2025-04-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_New_Caledonia",
    "wikidataId": "Q108179295",
+   "country": "France",
    "location": null,
    "photo": null,
    "designNotes": {
@@ -15827,8 +15966,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "New Caledonia",
-   "city": "Nouméa",
+   "city": "Nouméa New Caledonia",
    "region": null,
    "rededicationCount": 0,
    "handTagged": {
@@ -15875,6 +16013,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845259",
+   "commonsCategory": "Nuku alofa Tonga Temple",
+   "country": "Tonga",
    "photo": null,
    "exteriorFinish": "\"R-wall\" exterior finish and insulation system on concrete block; roof covered by split cedar shake shingles.",
    "architect": "Emil B. Fetzer",
@@ -15886,7 +16026,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Tonga",
    "city": "Nuku'alofa",
    "region": null,
    "elevationM": 12.0,
@@ -15944,6 +16083,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1541513",
+   "commonsCategory": "Oakland California Temple",
+   "country": "United States",
    "photo": {
     "file": "Oakland_Mormon_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oakland_Mormon_Temple.jpg",
@@ -15967,7 +16108,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Oakland",
    "region": "California",
    "elevationM": 203.0,
@@ -16022,6 +16162,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5552229",
+   "country": "Mexico",
    "photo": {
     "file": "Oaxaca_Temple_by_Henok_Montoya.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oaxaca_Temple_by_Henok_Montoya.jpg",
@@ -16045,7 +16186,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Oaxaca",
    "region": null,
    "elevationM": 1530.0,
@@ -16102,6 +16242,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3291448",
+   "commonsCategory": "Ogden Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Ogden_Temple_(2015).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Temple_(2015).jpg",
@@ -16125,7 +16267,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Ogden",
    "region": "Utah",
    "elevationM": 1313.0,
@@ -16178,6 +16319,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105044039",
+   "commonsCategory": "Okinawa Japan Temple",
+   "country": "Japan",
    "photo": {
     "file": "Okinawa_Temple_Front.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Okinawa_Temple_Front.jpg",
@@ -16199,7 +16342,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Japan",
    "city": "Okinawa",
    "region": null,
    "elevationM": 45.0,
@@ -16257,6 +16399,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q5398320",
+   "commonsCategory": "Oklahoma City Oklahoma Temple",
+   "country": "United States",
    "photo": {
     "file": "Oklahoma_city_lds_mormon_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oklahoma_city_lds_mormon_temple.jpg",
@@ -16280,7 +16424,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Oklahoma City",
    "region": "Oklahoma",
    "elevationM": 365.0,
@@ -16335,6 +16478,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844755",
+   "commonsCategory": "Oquirrh Mountain Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Oquirrh_Mountain_front_view.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oquirrh_Mountain_front_view.jpg",
@@ -16357,7 +16502,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Oquirrh Mountain",
    "region": "Utah",
    "elevationM": 1459.0,
@@ -16408,6 +16552,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q97574247",
+   "commonsCategory": "Orem Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Orem_Utah_Temple_Picture_from_Open_House.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Orem_Utah_Temple_Picture_from_Open_House.jpg",
@@ -16428,7 +16574,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Orem",
    "region": "Utah",
    "elevationM": 1384.0,
@@ -16483,6 +16628,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7103092",
+   "commonsCategory": "Orlando Florida Temple",
+   "country": "United States",
    "photo": {
     "file": "Orlando_Florida_Temple,_With_Nametag.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Florida_Temple,_With_Nametag.jpg",
@@ -16506,7 +16653,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Orlando",
    "region": "Florida",
    "elevationM": 57.0,
@@ -16553,6 +16699,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722926",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Japan",
+   "country": "Japan",
    "photo": {
     "file": "Tokyo_LDS_Temple_by_opencontent.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_LDS_Temple_by_opencontent.jpeg",
@@ -16571,7 +16719,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Japan",
    "city": "Osaka",
    "region": null,
    "elevationM": 92.0,
@@ -16621,6 +16768,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6912700",
+   "country": "Norway",
    "photo": {
     "file": "Jesu_Kristi_Kirke_av_siste_dagers_hellige_(Norwegian_LDS_Church_logo).svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jesu_Kristi_Kirke_av_siste_dagers_hellige_(Norwegian_LDS_Church_logo).svg",
@@ -16639,7 +16787,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Norway",
    "city": "Oslo",
    "region": null,
    "elevationM": 36.0,
@@ -16684,6 +16831,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722903",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Ecuador",
+   "country": "Ecuador",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -16702,7 +16851,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ecuador",
    "city": "Otavalo",
    "region": null,
    "elevationM": 2603.0,
@@ -16853,6 +17001,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7128466",
+   "commonsCategory": "Palmyra New York Temple",
+   "country": "United States",
    "photo": {
     "file": "PalmyraNewYorkTemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:PalmyraNewYorkTemple.jpg",
@@ -16876,7 +17026,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Palmyra",
    "region": "New York",
    "elevationM": 174.0,
@@ -16931,6 +17080,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844760",
+   "country": "Panama",
    "photo": {
     "file": "Templo_Mormon_en_Panama_por_Dott.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_Mormon_en_Panama_por_Dott.jpeg",
@@ -16954,7 +17104,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Panama",
    "city": "Panama City",
    "region": null,
    "elevationM": 40.0,
@@ -17012,6 +17161,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q925963",
+   "commonsCategory": "Temple mormon de Tahiti",
+   "country": "France",
    "photo": {
     "file": "Temple_mormon_Tahiti.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Temple_mormon_Tahiti.jpg",
@@ -17035,8 +17186,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Tahiti",
-   "city": "Papeete",
+   "city": "Papeete Tahiti",
    "region": null,
    "elevationM": 16.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
@@ -17087,6 +17237,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7137286",
+   "commonsCategory": "Paris France Temple",
+   "country": "France",
    "photo": null,
    "exteriorFinish": "Warm-toned limestone with character reflective of limestone used in the Le Chesnay and Versailles regions",
    "openHouse": "22 April - 13 May 2017",
@@ -17097,7 +17249,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "France",
    "city": "Paris",
    "region": null,
    "elevationM": 122.0,
@@ -17147,6 +17298,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7156911",
+   "commonsCategory": "Payson Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Payson_Utah_Temple_2014-11-28.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Payson_Utah_Temple_2014-11-28.jpg",
@@ -17167,7 +17320,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Payson",
    "region": "Utah",
    "elevationM": 1431.0,
@@ -17222,6 +17374,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844879",
+   "country": "Australia",
    "photo": {
     "file": "Lds_temple_Perth,_Western_Australia.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lds_temple_Perth,_Western_Australia.jpg",
@@ -17245,7 +17398,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Perth",
    "region": null,
    "elevationM": 33.0,
@@ -17298,6 +17450,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7182764",
+   "commonsCategory": "Philadelphia Pennsylvania Temple",
+   "country": "United States",
    "photo": {
     "file": "Philadelphia_LDS_temple_2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Philadelphia_LDS_temple_2.jpg",
@@ -17319,7 +17473,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Philadelphia",
    "region": "Pennsylvania",
    "elevationM": 9.0,
@@ -17371,6 +17524,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q11978542",
+   "country": "Cambodia",
    "photo": {
     "file": "LDS_Church_logo_-_khm.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_khm.png",
@@ -17389,7 +17543,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Cambodia",
    "city": "Phnom Penh",
    "region": null,
    "elevationM": 12.0,
@@ -17443,6 +17596,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7186791",
+   "commonsCategory": "Phoenix Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "Phoenix,_AZ_Temple_-_Completed.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Phoenix,_AZ_Temple_-_Completed.JPG",
@@ -17464,7 +17619,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Phoenix",
    "region": "Arizona",
    "elevationM": 423.0,
@@ -17516,6 +17670,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q114000219",
+   "country": "United States",
    "photo": {
     "file": "Pittsburgh_Pennsylvania_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Pennsylvania_Temple.jpg",
@@ -17536,7 +17691,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Pittsburgh",
    "region": "Pennsylvania",
    "elevationM": 329.0,
@@ -17584,6 +17738,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722966",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Peru",
+   "country": "Peru",
    "photo": {
     "file": "Lima_Temple_1987.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lima_Temple_1987.jpg",
@@ -17602,7 +17758,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Piura",
    "region": null,
    "elevationM": 3460.0,
@@ -17653,6 +17808,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q104862541",
+   "commonsCategory": "Pocatello Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Pocatello_Idaho_Temple_under_construction.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pocatello_Idaho_Temple_under_construction.jpg",
@@ -17673,7 +17830,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Pocatello",
    "region": "Idaho",
    "elevationM": 1517.0,
@@ -17726,6 +17882,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106616339",
+   "country": "Papua New Guinea",
    "photo": {
     "file": "Flag_of_Papua_New_Guinea.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
@@ -17744,7 +17901,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Papua New Guinea",
    "city": "Port Moresby",
    "region": null,
    "elevationM": 21.0,
@@ -17797,6 +17953,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q106623492",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Vanuatu",
+   "country": "Vanuatu",
    "photo": {
     "file": "Jesus_Christ_Church_(Tagabe)_-_panoramio.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jesus_Christ_Church_(Tagabe)_-_panoramio.jpg",
@@ -17815,7 +17973,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Vanuatu",
    "city": "Port Vila",
    "region": null,
    "elevationM": 13.0,
@@ -17864,6 +18021,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q20714931",
+   "country": "Haiti",
    "photo": {
     "file": "Port-au-Prince_Haiti_Temple_-_Pierre.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Port-au-Prince_Haiti_Temple_-_Pierre.jpg",
@@ -17884,7 +18042,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Haiti",
    "city": "Port-au-Prince",
    "region": null,
    "elevationM": 211.0,
@@ -17926,6 +18083,7 @@
    "announced": "2025-12-14",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/Portland_Maine_Temple",
    "wikidataId": "Q137640119",
+   "country": "United States",
    "location": null,
    "photo": null,
    "designNotes": {
@@ -17934,7 +18092,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Portland",
    "region": "Maine",
    "rededicationCount": 0,
@@ -17980,6 +18137,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845292",
+   "commonsCategory": "Portland Oregon Temple",
+   "country": "United States",
    "photo": {
     "file": "Portland_Oregon_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Portland_Oregon_Temple.jpg",
@@ -18003,7 +18162,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Portland",
    "region": "Oregon",
    "elevationM": 79.0,
@@ -18058,6 +18216,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1813940",
+   "commonsCategory": "Porto Alegre Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Templo_de_Porto_Alegre_(16_November_2008).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Porto_Alegre_(16_November_2008).jpg",
@@ -18081,7 +18241,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Porto Alegre",
    "region": null,
    "elevationM": 89.0,
@@ -18123,6 +18282,8 @@
    "announced": "2025-04-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Portugal",
    "wikidataId": "Q3290200",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Portugal",
+   "country": "Portugal",
    "location": null,
    "photo": {
     "file": "Igreja_Mormon_Povoa_Varzim.JPG",
@@ -18142,7 +18303,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Portugal",
    "city": "Porto",
    "region": null,
    "rededicationCount": 0,
@@ -18249,6 +18409,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3235442",
+   "commonsCategory": "Preston England Temple",
+   "country": "United Kingdom",
    "photo": {
     "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Preston_England_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Church_of_Jesus_Christ_of_Latter-day_Saints_Preston_England_Temple.jpg",
@@ -18272,7 +18434,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "England",
    "city": "Preston",
    "region": null,
    "elevationM": 112.0,
@@ -18364,6 +18525,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7252776",
+   "commonsCategory": "Provo City Center Temple",
+   "country": "United States",
    "photo": null,
    "openHouse": "Friday, January 15, 2016-Saturday, March 5, 2016",
    "ordinanceRooms": 3,
@@ -18427,6 +18590,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1507167",
+   "commonsCategory": "Provo Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Provo_Utah_Temple_(36017223143).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Provo_Utah_Temple_(36017223143).jpg",
@@ -18450,7 +18615,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Provo",
    "region": "Utah",
    "elevationM": 1490.0,
@@ -18557,6 +18721,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722895",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Chile",
+   "country": "Chile",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -18575,7 +18741,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Chile",
    "city": "Puerto Montt",
    "region": null,
    "elevationM": 482.0,
@@ -18711,6 +18876,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q6141041",
+   "country": "Guatemala",
    "photo": {
     "file": "Quetzaltenango_Guatemala_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Quetzaltenango_Guatemala_Temple.jpg",
@@ -18733,7 +18899,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Guatemala",
    "city": "Quetzaltenango",
    "region": null,
    "elevationM": 2396.0,
@@ -18785,6 +18950,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q24949684",
+   "country": "Ecuador",
    "photo": {
     "file": "Templo_de_Quito_(Ecuador).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Quito_(Ecuador).jpg",
@@ -18806,7 +18972,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Ecuador",
    "city": "Quito",
    "region": null,
    "elevationM": 2399.0,
@@ -18864,6 +19029,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7286932",
+   "commonsCategory": "Raleigh North Carolina Temple",
+   "country": "United States",
    "photo": {
     "file": "Raleigh_North_Carolina_Latter-day_Saint_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Raleigh_North_Carolina_Latter-day_Saint_Temple.jpg",
@@ -18887,7 +19054,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Raleigh",
    "region": "North Carolina",
    "elevationM": 138.0,
@@ -18934,6 +19100,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722977",
+   "country": "United States",
    "photo": {
     "file": "Flag_of_South_Dakota.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Dakota.svg",
@@ -18952,7 +19119,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Rapid City",
    "region": "South Dakota",
    "elevationM": 1162.0,
@@ -19004,6 +19170,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2877286",
+   "commonsCategory": "Recife Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Recife_Brazile_Temple_by_denalidog_-_Alan.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Recife_Brazile_Temple_by_denalidog_-_Alan.jpg",
@@ -19027,7 +19195,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Recife",
    "region": null,
    "elevationM": 9.0,
@@ -19080,6 +19247,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q110811289",
+   "commonsCategory": "Red Cliffs Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Red_Cliffs_DXY9491.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_Cliffs_DXY9491.jpg",
@@ -19100,7 +19269,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Red Cliffs",
    "region": "Utah",
    "elevationM": 798.0,
@@ -19154,6 +19322,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4247693",
+   "commonsCategory": "Redlands California Temple",
+   "country": "United States",
    "photo": {
     "file": "Redlands_California_Temple_2024-2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Redlands_California_Temple_2024-2.jpg",
@@ -19177,7 +19347,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Redlands",
    "region": "California",
    "elevationM": 526.0,
@@ -19232,6 +19401,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7308537",
+   "country": "Canada",
    "photo": {
     "file": "Regina_temple_by_Kim_Siever.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Regina_temple_by_Kim_Siever.jpeg",
@@ -19255,7 +19425,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Regina",
    "region": "Saskatchewan",
    "elevationM": 578.0,
@@ -19310,6 +19479,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844887",
+   "commonsCategory": "Reno Nevada Temple",
+   "country": "United States",
    "photo": {
     "file": "RenoNVTemple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:RenoNVTemple.JPG",
@@ -19333,7 +19504,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Reno",
    "region": "Nevada",
    "elevationM": 1584.0,
@@ -19380,6 +19550,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557638",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Guatemala",
+   "country": "Guatemala",
    "photo": {
     "file": "Mormon_Church_To_Color_La_Esperanza.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Church_To_Color_La_Esperanza.JPG",
@@ -19398,7 +19570,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Guatemala",
    "city": "Retalhuleu",
    "region": null,
    "elevationM": 1513.0,
@@ -19451,6 +19622,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7319370",
+   "commonsCategory": "Rexburg Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Rexburg_Idaho_Temple_at_Sunset_2009.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rexburg_Idaho_Temple_at_Sunset_2009.jpg",
@@ -19474,7 +19647,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Rexburg",
    "region": "Idaho",
    "elevationM": 1549.0,
@@ -19521,6 +19693,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722939",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Mexico",
+   "country": "Mexico",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -19539,7 +19713,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Reynosa",
    "region": null,
    "elevationM": 1134.0,
@@ -19585,6 +19758,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722889",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Brazil",
+   "country": "Brazil",
    "photo": {
     "file": "Sao_Paulo_Brazil_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Brazil_Temple.jpg",
@@ -19603,7 +19778,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Ribeirão Preto",
    "region": null,
    "elevationM": 783.0,
@@ -19654,6 +19828,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q105063129",
+   "country": "United States",
    "photo": {
     "file": "LDS_Temple_Richmond_Virginia.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Temple_Richmond_Virginia.jpg",
@@ -19677,7 +19852,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Richmond",
    "region": "Virginia",
    "elevationM": 93.0,
@@ -19729,6 +19903,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q20716330",
+   "country": "Brazil",
    "photo": null,
    "openHouse": "26 March-30 April 2022",
    "ordinanceRooms": 2,
@@ -19738,7 +19913,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "Rio de Janeiro",
    "region": null,
    "elevationM": 4.0,
@@ -19780,6 +19954,8 @@
    "announced": "2025-04-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Uruguay",
    "wikidataId": "Q7722987",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Uruguay",
+   "country": "Uruguay",
    "location": null,
    "photo": {
     "file": "Calle_Paralela_a_Ruta_interbalnearia_M8_S11_-_panoramio.jpg",
@@ -19799,7 +19975,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Uruguay",
    "city": "Rivera",
    "region": null,
    "rededicationCount": 0,
@@ -19837,6 +20012,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722990",
+   "country": "United States",
    "photo": {
     "file": "Southern_Virginia_University.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Southern_Virginia_University.jpg",
@@ -19855,7 +20031,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Roanoke",
    "region": "Virginia",
    "elevationM": 250.0,
@@ -19906,6 +20081,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3517684",
+   "commonsCategory": "Rome Italy Temple",
+   "country": "Italy",
    "photo": {
     "file": "RomeTempleatSunset.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:RomeTempleatSunset.jpg",
@@ -19927,7 +20104,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Italy",
    "city": "Rome",
    "region": null,
    "elevationM": 51.0,
@@ -19974,6 +20150,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557621",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Argentina",
+   "country": "Argentina",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -19992,7 +20170,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Argentina",
    "city": "Rosario",
    "region": null,
    "elevationM": 1211.0,
@@ -20032,6 +20209,8 @@
    "announced": "2018-04-01",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_Russia",
    "wikidataId": "Q5909263",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Russia",
+   "country": "Russia",
    "location": null,
    "photo": {
     "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_-_panoramio.jpg",
@@ -20051,7 +20230,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Russia",
    "city": "Russia",
    "region": null,
    "rededicationCount": 0,
@@ -20097,6 +20275,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7396964",
+   "commonsCategory": "Sacramento California Temple",
+   "country": "United States",
    "photo": {
     "file": "Sacramento_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sacramento_Temple.jpg",
@@ -20120,7 +20300,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Sacramento",
    "region": "California",
    "elevationM": 78.0,
@@ -20178,6 +20357,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1122206",
+   "commonsCategory": "Salt Lake Temple",
+   "country": "United States",
    "photo": {
     "file": "Salt_Lake_Temple_UT2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Salt_Lake_Temple_UT2.jpg",
@@ -20203,7 +20384,6 @@
    },
    "city": "Salt Lake City",
    "region": "Utah",
-   "country": "United States",
    "elevationM": 1323.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "nearestTemple": {
@@ -20362,6 +20542,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q4248086",
+   "commonsCategory": "San Antonio Texas Temple",
+   "country": "United States",
    "photo": {
     "file": "San_Antonio_Texas_Temple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:San_Antonio_Texas_Temple.JPG",
@@ -20385,7 +20567,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "San Antonio",
    "region": "Texas",
    "elevationM": 374.0,
@@ -20443,6 +20624,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3132715",
+   "commonsCategory": "San Diego California Temple",
+   "country": "United States",
    "photo": {
     "file": "2019_San_Diego_LDS_Temple_1.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2019_San_Diego_LDS_Temple_1.jpg",
@@ -20466,7 +20649,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "San Diego",
    "region": "California",
    "elevationM": 98.0,
@@ -20513,6 +20695,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7723005",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in the Philippines",
+   "country": "Philippines",
    "photo": {
     "file": "09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:09838jfBarangays_Landmarks_Buildings_Churches_Quezon_Cityfvf_06.jpg",
@@ -20531,7 +20715,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "San Jose del Monte",
    "region": null,
    "elevationM": 18.0,
@@ -20584,6 +20767,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3846757",
+   "country": "Costa Rica",
    "photo": null,
    "exteriorFinish": "Blanco Guardiano white marble from Torreón, Mexico",
    "architect": "Álvaro Íñigo and Church A&E Services",
@@ -20596,7 +20780,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Costa Rica",
    "city": "San José",
    "region": null,
    "elevationM": 948.0,
@@ -20648,6 +20831,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q60776594",
+   "country": "United States",
    "photo": null,
    "exteriorFinish": "Concrete",
    "openHouse": "1-17 December 2022",
@@ -20658,8 +20842,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Puerto Rico",
-   "city": "San Juan",
+   "city": "San Juan Puerto Rico",
    "region": null,
    "elevationM": 67.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
@@ -20710,6 +20893,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722939",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Mexico",
+   "country": "Mexico",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -20728,7 +20913,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "San Luis Potosí",
    "region": null,
    "elevationM": 1134.0,
@@ -20841,6 +21025,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7415282",
+   "commonsCategory": "San Salvador El Salvador Temple",
+   "country": "El Salvador",
    "photo": {
     "file": "San_Salvador_El_Salvador_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:San_Salvador_El_Salvador_Temple.jpg",
@@ -20862,7 +21048,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "El Salvador",
    "city": "San Salvador",
    "region": null,
    "elevationM": 825.0,
@@ -20904,6 +21089,7 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_El_Salvador",
    "wikidataId": "Q7722904",
+   "country": "El Salvador",
    "location": null,
    "photo": {
     "file": "San_Salvador_El_Salvador_Temple.jpg",
@@ -20923,7 +21109,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "El Salvador",
    "city": "Santa Ana",
    "region": null,
    "rededicationCount": 0,
@@ -20965,6 +21150,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722887",
+   "country": "Bolivia",
    "photo": {
     "file": "Cochabamba_Bolivia_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cochabamba_Bolivia_Temple.jpg",
@@ -20983,7 +21169,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Bolivia",
    "city": "Santa Cruz",
    "region": null,
    "elevationM": 404.0,
@@ -21039,6 +21224,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7420251",
+   "commonsCategory": "Templo de Santiago, Chile",
+   "country": "Chile",
    "photo": {
     "file": "Santiago_Chile_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Santiago_Chile_Temple.jpg",
@@ -21061,7 +21248,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Chile",
    "city": "Santiago",
    "region": null,
    "elevationM": 596.0,
@@ -21103,6 +21289,8 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_the_Dominican_Republic",
    "wikidataId": "Q7723001",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in the Dominican Republic",
+   "country": "Dominican Republic",
    "location": null,
    "photo": {
     "file": "Santo_Domingo_Dominican_Republic_Temple,_street_entrance.jpg",
@@ -21122,7 +21310,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Dominican Republic",
    "city": "Santiago",
    "region": null,
    "rededicationCount": 0,
@@ -21200,6 +21387,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722895",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Chile",
+   "country": "Chile",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -21218,7 +21407,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Chile",
    "city": "Santiago West",
    "region": null,
    "elevationM": 482.0,
@@ -21270,6 +21458,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844709",
+   "commonsCategory": "Santo Domingo Dominican Republic Temple",
+   "country": "Dominican Republic",
    "photo": {
     "file": "Santo_Domingo_Temple_by_Jairo_Hernández.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_Temple_by_Jairo_Hern%C3%A1ndez.jpg",
@@ -21293,7 +21483,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Dominican Republic",
    "city": "Santo Domingo",
    "region": null,
    "elevationM": 45.0,
@@ -21386,6 +21575,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7421101",
+   "commonsCategory": "Sapporo Japan Temple",
+   "country": "Japan",
    "photo": {
     "file": "Sapporo_LDS_Temple_1.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sapporo_LDS_Temple_1.jpg",
@@ -21406,7 +21597,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Japan",
    "city": "Sapporo",
    "region": null,
    "elevationM": 20.0,
@@ -21458,6 +21648,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q54953374",
+   "commonsCategory": "Saratoga Springs Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "10312022SaratogaSpringsUtahTemple-09.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:10312022SaratogaSpringsUtahTemple-09.jpg",
@@ -21478,7 +21670,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Saratoga Springs",
    "region": "Utah",
    "elevationM": 1412.0,
@@ -21585,6 +21776,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844785",
+   "commonsCategory": "Seattle Washington Temple",
+   "country": "United States",
    "photo": {
     "file": "Seattle_Temple_in_Bellevue.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Seattle_Temple_in_Bellevue.jpg",
@@ -21607,7 +21800,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Seattle",
    "region": "Washington",
    "elevationM": 128.0,
@@ -21662,6 +21854,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q717278",
+   "country": "South Korea",
    "photo": null,
    "exteriorFinish": "Granite exterior",
    "architect": "Church A&E Services and Komerican Architects",
@@ -21674,8 +21867,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Korea",
-   "city": "Seoul",
+   "city": "Seoul Korea",
    "region": null,
    "elevationM": 47.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
@@ -21716,6 +21908,8 @@
    "announced": "2020-04-05",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_China",
    "wikidataId": "Q85806763",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in China",
+   "country": "People's Republic of China",
    "location": null,
    "photo": {
     "file": "LDS_Church_logo_-_zhs.png",
@@ -21735,8 +21929,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "China",
-   "city": "Shanghai People's Republic of",
+   "city": "Shanghai",
    "region": null,
    "rededicationCount": 0,
    "handTagged": {
@@ -21775,6 +21968,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722974",
+   "country": "Singapore",
    "photo": {
     "file": "NEW_Bukit_Timah_Mormon_LDS_Chapel_Newton_MRT_-_panoramio.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:NEW_Bukit_Timah_Mormon_LDS_Chapel_Newton_MRT_-_panoramio.jpg",
@@ -21793,7 +21987,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Singapore",
    "city": "Singapore",
    "region": null,
    "elevationM": 11.0,
@@ -21891,6 +22084,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7548627",
+   "commonsCategory": "Snowflake Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "SnowflakeTemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:SnowflakeTemple.jpg",
@@ -21914,7 +22109,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Snowflake",
    "region": "Arizona",
    "elevationM": 1751.0,
@@ -21961,6 +22155,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722988",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Utah",
+   "country": "United States",
    "photo": {
     "file": "Centre_conférence.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Centre_conf%C3%A9rence.jpg",
@@ -21979,7 +22175,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Spanish Fork",
    "region": "Utah",
    "elevationM": 1733.0,
@@ -22030,6 +22225,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844896",
+   "country": "United States",
    "photo": {
     "file": "Spokane_Temple_by_colors_fade.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Spokane_Temple_by_colors_fade.jpeg",
@@ -22052,7 +22248,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Spokane",
    "region": "Washington",
    "elevationM": 614.0,
@@ -22100,6 +22295,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722943",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Missouri",
+   "country": "United States",
    "photo": {
     "file": "LDSvisitorscenterJuly2010.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDSvisitorscenterJuly2010.jpg",
@@ -22118,7 +22315,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Springfield",
    "region": "Missouri",
    "elevationM": 388.0,
@@ -22175,6 +22371,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1670321",
+   "commonsCategory": "St. George Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "St._George_Utah_Temple_2023-10-02.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:St._George_Utah_Temple_2023-10-02.jpg",
@@ -22197,7 +22395,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "St. George",
    "region": "Utah",
    "elevationM": 819.0,
@@ -22252,6 +22449,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q508515",
+   "commonsCategory": "St. Louis Missouri Temple",
+   "country": "United States",
    "photo": {
     "file": "St._Louis_Missouri_Temple_Exterior.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:St._Louis_Missouri_Temple_Exterior.jpg",
@@ -22275,7 +22474,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "St. Louis",
    "region": "Missouri",
    "elevationM": 178.0,
@@ -22330,6 +22528,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3844716",
+   "country": "United States",
    "photo": {
     "file": "St._Paul_Minnesota_Temple_2018.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:St._Paul_Minnesota_Temple_2018.jpg",
@@ -22353,7 +22552,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "St. Paul",
    "region": "Minnesota",
    "elevationM": 322.0,
@@ -22407,6 +22605,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q17021655",
+   "commonsCategory": "Star Valley Wyoming Temple",
+   "country": "United States",
    "photo": {
     "file": "Star_Valley_Wyoming_Temple_Church_of_Jesus_Christ.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Star_Valley_Wyoming_Temple_Church_of_Jesus_Christ.jpg",
@@ -22428,7 +22628,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Star Valley",
    "region": "Wyoming",
    "elevationM": 1891.0,
@@ -22483,6 +22682,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2302101",
+   "commonsCategory": "Stockholm Sweden Temple",
+   "country": "Sweden",
    "photo": {
     "file": "Templet_i_Stockholm_2017a.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templet_i_Stockholm_2017a.jpg",
@@ -22506,7 +22707,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Sweden",
    "city": "Stockholm",
    "region": null,
    "elevationM": 40.0,
@@ -22548,6 +22748,7 @@
    "announced": "2024-10-06",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_New_Jersey",
    "wikidataId": "Q7722950",
+   "country": "United States",
    "location": null,
    "photo": {
     "file": "LDS_ch_140_Sip_Av_JC_former_Liberty_HS_jeh.jpg",
@@ -22567,7 +22768,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Summit",
    "region": "New Jersey",
    "rededicationCount": 0,
@@ -22608,6 +22808,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722890",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in California",
+   "country": "United States",
    "photo": {
     "file": "Los_Angeles_Temple_1.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Temple_1.jpg",
@@ -22626,7 +22828,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Sunnyvale",
    "region": "California",
    "elevationM": 111.0,
@@ -22682,6 +22883,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845238",
+   "commonsCategory": "Suva Fiji Temple",
+   "country": "Fiji",
    "photo": {
     "file": "Suva_Fiji_Temple_by_bhaskarroo_cropped.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Suva_Fiji_Temple_by_bhaskarroo_cropped.jpg",
@@ -22705,7 +22908,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Fiji",
    "city": "Suva",
    "region": null,
    "elevationM": 92.0,
@@ -22759,6 +22961,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845253",
+   "commonsCategory": "Sydney Australia Temple",
+   "country": "Australia",
    "photo": {
     "file": "Carlingford_ldstemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Carlingford_ldstemple.jpg",
@@ -22782,7 +22986,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Australia",
    "city": "Sydney",
    "region": null,
    "elevationM": 125.0,
@@ -22833,6 +23036,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q113987277",
+   "commonsCategory": "Syracuse Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Syracuse_Utah_Temple_(May_2025).jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Syracuse_Utah_Temple_(May_2025).jpg",
@@ -22853,7 +23058,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Syracuse",
    "region": "Utah",
    "elevationM": 1304.0,
@@ -22910,6 +23114,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1719097",
+   "commonsCategory": "São Paulo Brazil Temple",
+   "country": "Brazil",
    "photo": {
     "file": "Templo_de_sao_paulo.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_sao_paulo.jpg",
@@ -22933,7 +23139,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Brazil",
    "city": "São Paulo",
    "region": null,
    "elevationM": 739.0,
@@ -23059,6 +23264,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722993",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Washington (state)",
+   "country": "United States",
    "photo": {
     "file": "Seattle_Mormon_Temple_02.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Seattle_Mormon_Temple_02.jpg",
@@ -23077,7 +23284,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Tacoma",
    "region": "Washington",
    "elevationM": 68.0,
@@ -23130,6 +23336,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q717052",
+   "commonsCategory": "Taipei Taiwan Temple",
+   "country": "Taiwan",
    "photo": {
     "file": "Taipei_Taiwan_Temple-cropped.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Temple-cropped.JPG",
@@ -23153,7 +23361,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Taiwan",
    "city": "Taipei",
    "region": null,
    "elevationM": 12.0,
@@ -23324,6 +23531,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7681790",
+   "country": "Mexico",
    "photo": {
     "file": "LDStemple83TampicoMexico.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDStemple83TampicoMexico.jpg",
@@ -23347,7 +23555,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Tampico",
    "region": null,
    "elevationM": 17.0,
@@ -23400,6 +23607,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q107639632",
+   "country": "Kiribati",
    "photo": {
     "file": "LDS_Church_logo_-_gil.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_gil.png",
@@ -23418,7 +23626,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Kiribati",
    "city": "Tarawa",
    "region": null,
    "elevationM": 5.0,
@@ -23467,6 +23674,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q112316868",
+   "country": "United States",
    "photo": {
     "file": "11172022TaylorsvilleUtahTempleDroneDay-01.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:11172022TaylorsvilleUtahTempleDroneDay-01.jpg",
@@ -23487,7 +23695,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Taylorsville",
    "region": "Utah",
    "elevationM": 1323.0,
@@ -23541,6 +23748,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7694766",
+   "country": "Honduras",
    "photo": null,
    "exteriorFinish": "Mountain gray granite from China",
    "openHouse": "9 February – 2 March 2013",
@@ -23551,7 +23759,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Honduras",
    "city": "Tegucigalpa",
    "region": null,
    "elevationM": 1038.0,
@@ -23599,6 +23806,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3850068",
+   "commonsCategory": "Temple Lot",
+   "country": "United States",
    "photo": {
     "file": "HedrickiteTempleLotWithCofChristBuildingsNearby.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:HedrickiteTempleLotWithCofChristBuildingsNearby.jpg",
@@ -23619,7 +23828,6 @@
    },
    "city": "Independence",
    "region": "Missouri",
-   "country": "United States",
    "elevationM": 311.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "rededicationCount": 0,
@@ -23699,6 +23907,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722918",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Idaho",
+   "country": "United States",
    "photo": {
     "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Idaho_Falls_Idaho_Temple_2.jpeg",
@@ -23717,7 +23927,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Teton River",
    "region": "Idaho",
    "elevationM": 1486.0,
@@ -23770,6 +23979,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2446620",
+   "commonsCategory": "The Hague Netherlands Temple",
+   "country": "Netherlands",
    "photo": {
     "file": "Zoetermeer_Den_Haag-Tempel_Zuidgevel.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Zoetermeer_Den_Haag-Tempel_Zuidgevel.JPG",
@@ -23793,7 +24004,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Netherlands",
    "city": "The Hague",
    "region": null,
    "elevationM": 0.0,
@@ -23846,6 +24056,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7801838",
+   "commonsCategory": "Tijuana Mexico Temple",
+   "country": "Mexico",
    "photo": {
     "file": "Tijuana_Mexico_Temple_2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tijuana_Mexico_Temple_2.jpg",
@@ -23866,7 +24078,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Tijuana",
    "region": null,
    "elevationM": 50.0,
@@ -23924,6 +24135,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q2036364",
+   "commonsCategory": "Tokyo Japan Temple",
+   "country": "Japan",
    "photo": {
     "file": "Tokyo_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Temple.jpg",
@@ -23947,7 +24160,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Japan",
    "city": "Tokyo",
    "region": null,
    "elevationM": 25.0,
@@ -24044,6 +24256,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7826464",
+   "commonsCategory": "Toronto Ontario Temple",
+   "country": "Canada",
    "photo": {
     "file": "Toronto_temple2.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Toronto_temple2.jpg",
@@ -24067,7 +24281,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Toronto",
    "region": "Ontario",
    "elevationM": 242.0,
@@ -24181,6 +24394,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7847642",
+   "country": "Peru",
    "photo": {
     "file": "Templo_de_Trujillo,_Perú.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Trujillo,_Per%C3%BA.jpg",
@@ -24202,7 +24416,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Peru",
    "city": "Trujillo",
    "region": null,
    "elevationM": 45.0,
@@ -24254,6 +24467,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q22952157",
+   "commonsCategory": "Tucson Arizona Temple",
+   "country": "United States",
    "photo": {
     "file": "Tucson_Arizona_Temple_2017.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tucson_Arizona_Temple_2017.jpg",
@@ -24275,7 +24490,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Tucson",
    "region": "Arizona",
    "elevationM": 840.0,
@@ -24401,6 +24615,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722960",
+   "country": "United States",
    "photo": {
     "file": "Oklahoma_city_lds_mormon_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oklahoma_city_lds_mormon_temple.jpg",
@@ -24419,7 +24634,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Tulsa",
    "region": "Oklahoma",
    "elevationM": 220.0,
@@ -24472,6 +24686,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7857215",
+   "country": "Mexico",
    "photo": {
     "file": "Tuxtla_Gutiérrez_México_Temple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuxtla_Guti%C3%A9rrez_M%C3%A9xico_Temple.JPG",
@@ -24495,7 +24710,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Tuxtla Gutiérrez",
    "region": null,
    "elevationM": 583.0,
@@ -24550,6 +24764,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q3845286",
+   "commonsCategory": "Twin Falls Idaho Temple",
+   "country": "United States",
    "photo": {
     "file": "Twin_falls_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Twin_falls_temple.jpg",
@@ -24572,7 +24788,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Twin Falls",
    "region": "Idaho",
    "elevationM": 1117.0,
@@ -24619,6 +24834,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q107028068",
+   "country": "Mongolia",
    "photo": {
     "file": "Church_in_Ger_District_UB.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Church_in_Ger_District_UB.JPG",
@@ -24637,7 +24853,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mongolia",
    "city": "Ulaanbaatar",
    "region": null,
    "elevationM": 1303.0,
@@ -24686,6 +24901,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7900310",
+   "country": "Philippines",
    "photo": {
     "file": "UrdanetaPhilippinesTemple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:UrdanetaPhilippinesTemple.jpg",
@@ -24706,7 +24922,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Philippines",
    "city": "Urdaneta",
    "region": null,
    "elevationM": 31.0,
@@ -24748,6 +24963,8 @@
    "announced": "2024-04-07",
    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints_in_French_Polynesia",
    "wikidataId": "Q5909268",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in French Polynesia",
+   "country": "France",
    "location": null,
    "photo": {
     "file": "Temple_mormon_Tahiti.jpg",
@@ -24767,8 +24984,7 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "French Polynesia",
-   "city": "Uturoa",
+   "city": "Uturoa French Polynesia",
    "region": null,
    "rededicationCount": 0,
    "handTagged": {
@@ -24805,6 +25021,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722956",
+   "country": "Nigeria",
    "photo": null,
    "designNotes": {
     "motifs": null,
@@ -24812,7 +25029,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Nigeria",
    "city": "Uyo",
    "region": null,
    "elevationM": 3.0,
@@ -24865,6 +25081,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q10380046",
+   "country": "Canada",
    "photo": {
     "file": "Vancouver_Temple_by_airforcefe.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Vancouver_Temple_by_airforcefe.jpg",
@@ -24887,7 +25104,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Vancouver",
    "region": "British Columbia",
    "elevationM": 83.0,
@@ -25006,6 +25222,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7920860",
+   "country": "Mexico",
    "photo": {
     "file": "Templo_de_Veracruz_by_Sr.Patronio_cropped.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Veracruz_by_Sr.Patronio_cropped.jpg",
@@ -25029,7 +25246,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Veracruz",
    "region": null,
    "elevationM": 12.0,
@@ -25083,6 +25299,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q515314",
+   "commonsCategory": "Vernal Utah Temple",
+   "country": "United States",
    "photo": {
     "file": "Vernal_Utah_temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Vernal_Utah_temple.jpg",
@@ -25106,7 +25324,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Vernal",
    "region": "Utah",
    "elevationM": 1635.0,
@@ -25154,6 +25371,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722891",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Canada",
+   "country": "Canada",
    "photo": {
     "file": "Mormon_Distribution_in_Canada,_2021_Census.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mormon_Distribution_in_Canada,_2021_Census.jpg",
@@ -25172,7 +25391,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Victoria",
    "region": "British Columbia",
    "elevationM": 940.0,
@@ -25218,6 +25436,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q9557657",
+   "country": "Austria",
    "photo": {
     "file": "LDS_Church_logo_-_deu.png",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Church_logo_-_deu.png",
@@ -25236,7 +25455,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Austria",
    "city": "Vienna",
    "region": null,
    "elevationM": 193.0,
@@ -25289,6 +25507,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7930807",
+   "country": "Mexico",
    "photo": {
     "file": "Villahermosa_Temple_by_Jairo_Hernandez.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Villahermosa_Temple_by_Jairo_Hernandez.jpg",
@@ -25312,7 +25531,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Mexico",
    "city": "Villahermosa",
    "region": null,
    "elevationM": 19.0,
@@ -25403,6 +25621,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722895",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Chile",
+   "country": "Chile",
    "photo": {
     "file": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_Últimos_Días.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_%C3%9Altimos_D%C3%ADas.svg",
@@ -25421,7 +25641,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Chile",
    "city": "Viña del Mar",
    "region": null,
    "elevationM": 482.0,
@@ -25477,6 +25696,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q1810883",
+   "commonsCategory": "Washington D.C. Temple",
+   "country": "United States",
    "photo": {
     "file": "Washington_D.C._Temple_At_Dusk.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Temple_At_Dusk.jpg",
@@ -25501,7 +25722,6 @@
    },
    "city": "Kensington",
    "region": "Maryland",
-   "country": "United States",
    "elevationM": 93.0,
    "elevationSource": "Copernicus DEM via Open-Meteo",
    "nearestTemple": {
@@ -25547,6 +25767,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722953",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in New Zealand",
+   "country": "New Zealand",
    "photo": {
     "file": "LDS_Hamilton_New_Zealand_Temple.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LDS_Hamilton_New_Zealand_Temple.jpg",
@@ -25565,7 +25787,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "New Zealand",
    "city": "Wellington",
    "region": null,
    "elevationM": 27.0,
@@ -25726,6 +25947,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q123125160",
+   "commonsCategory": "Willamette Valley Oregon Temple",
+   "country": "United States",
    "photo": {
     "file": "Willamette_Valley_Oregon_Temple_aerial_-_September_2026.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Willamette_Valley_Oregon_Temple_aerial_-_September_2026.jpg",
@@ -25746,7 +25969,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Willamette Valley",
    "region": "Oregon",
    "elevationM": 130.0,
@@ -25794,6 +26016,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722990",
+   "country": "United States",
    "photo": {
     "file": "Southern_Virginia_University.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Southern_Virginia_University.jpg",
@@ -25812,7 +26035,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Winchester",
    "region": "Virginia",
    "elevationM": 250.0,
@@ -25862,6 +26084,7 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q8025769",
+   "country": "Canada",
    "photo": {
     "file": "Winnipeg_Manitoba_Temple_-_April_2021.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Winnipeg_Manitoba_Temple_-_April_2021.jpg",
@@ -25882,7 +26105,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "Canada",
    "city": "Winnipeg",
    "region": "Manitoba",
    "elevationM": 233.0,
@@ -25937,6 +26159,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q8026305",
+   "commonsCategory": "Winter Quarters Nebraska Temple",
+   "country": "United States",
    "photo": {
     "file": "Winter_Quarters_Temple.JPG",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_Quarters_Temple.JPG",
@@ -25960,7 +26184,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Winter Quarters",
    "region": "Nebraska",
    "elevationM": 356.0,
@@ -26140,6 +26363,8 @@
     "source": "wikipedia"
    },
    "wikidataId": "Q7722883",
+   "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Arizona",
+   "country": "United States",
    "photo": {
     "file": "Mesa_Arizona_Temple_—_The_Church_of_Jesus_Christ_of_Latter-day_Saints_(christmas_lights)_—_2008-12-26at_night.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mesa_Arizona_Temple_%E2%80%94_The_Church_of_Jesus_Christ_of_Latter-day_Saints_(christmas_lights)_%E2%80%94_2008-12-26at_night.jpg",
@@ -26158,7 +26383,6 @@
     "localTouches": null,
     "localTouchesSource": null
    },
-   "country": "United States",
    "city": "Yuma",
    "region": "Arizona",
    "elevationM": 65.0,

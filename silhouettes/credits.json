@@ -3,14 +3,14 @@
   "id": "salt-lake-temple",
   "name": "Salt Lake Temple",
   "difficulty": "easy",
-  "sourceFile": "Salt_Lake_Temple,_Utah_-_Sept_2004-2.jpg",
-  "sourcePage": "https://commons.wikimedia.org/wiki/File:Salt_Lake_Temple,_Utah_-_Sept_2004-2.jpg",
-  "author": "derivative work: Entheta (talk) Salt_Lake_Temple,_Utah_-_Sept_2004.jpg: Diliff",
-  "license": "CC BY 2.5",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "sourceFile": "Salt_Lake_Temple_UT2.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Salt_Lake_Temple_UT2.jpg",
+  "author": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.001,
-  "qualityScore": -8.791,
+  "buildingCoverage": 0.382,
+  "qualityScore": 0.626,
   "photosTried": 1
  },
  {
@@ -108,7 +108,7 @@
   "licenseUrl": null,
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
   "buildingCoverage": 0.047,
-  "qualityScore": -0.811,
+  "qualityScore": -0.3,
   "photosTried": 1
  },
  {
@@ -163,8 +163,8 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.018,
-  "qualityScore": 0.034,
+  "buildingCoverage": 0.083,
+  "qualityScore": 0.362,
   "photosTried": 1
  },
  {
@@ -177,22 +177,22 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.004,
-  "qualityScore": -3.056,
+  "buildingCoverage": 0.002,
+  "qualityScore": -0.398,
   "photosTried": 1
  },
  {
   "id": "columbia-river-washington-temple",
   "name": "Columbia River Washington Temple",
   "difficulty": "medium",
-  "sourceFile": "Columbia_River_Washington_Temple_front_view.jpg",
-  "sourcePage": "https://commons.wikimedia.org/wiki/File:Columbia_River_Washington_Temple_front_view.jpg",
-  "author": "Bobjgalindo",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceFile": "Columbia_river_temple.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Columbia_river_temple.jpg",
+  "author": "w:en:User:Nothingofwater",
+  "license": "Public domain",
+  "licenseUrl": null,
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.103,
-  "qualityScore": 0.155,
+  "buildingCoverage": 0.084,
+  "qualityScore": 0.51,
   "photosTried": 4
  },
  {
@@ -205,8 +205,8 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "buildingCoverage": 0.005,
-  "qualityScore": -0.347,
+  "buildingCoverage": 0.191,
+  "qualityScore": 0.377,
   "photosTried": 1
  }
 ]
