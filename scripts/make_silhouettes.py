@@ -44,6 +44,8 @@ SIZE = 512
 UA = {"User-Agent": "TempleAppDataBuilder/0.1 (private hobby app; silhouette build)"}
 MAX_CANDIDATES = 4
 GOOD_ENOUGH = 0.7
+RETRY_BELOW = 0.3  # below this score, also try the heavier cutout model and keep the better result
+SECOND_MODEL = "birefnet-general-lite"
 SKIP_WORDS = ("interior", "inside", "room", "font", "baptist", "sign", "plaque", "statue", "moroni", "map",
               "logo", "painting", "drawing", "rendering", "aerial", "drone", "construction", "groundbreaking",
               "model", "door", "detail", "window", "panorama", "visitor")
@@ -156,6 +158,7 @@ def main() -> int:
     ids = [i for i, t in temples.items() if t["game"]["eligible"]] if "--all" in sys.argv else SAMPLE
     OUT.mkdir(exist_ok=True)
     session = new_session("isnet-general-use")
+    second = None  # loaded only if a photo needs it
     picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
     credits, rows, problems = [], [], []
     deadline = time.time() + 25 * 60
@@ -176,6 +179,15 @@ def main() -> int:
                 photo = Image.open(io.BytesIO(fetch(p["thumbUrl"] or p["url"]))).convert("RGB")
                 photo.thumbnail((900, 900))
                 sil, coverage, quality = silhouette(photo, session)
+                if quality < RETRY_BELOW:
+                    try:
+                        second = second or new_session(SECOND_MODEL)
+                        alt = silhouette(photo, second)
+                        print(f"  {p['file']}: first model {quality}, second model {alt[2]}", flush=True)
+                        if alt[2] > quality:
+                            sil, coverage, quality = alt
+                    except Exception as e:
+                        print(f"  second model failed: {e}", flush=True)
                 tried += 1
                 print(f"  {p['file']}: score {quality}", flush=True)
             except Exception as e:  # keep going, report at the end
