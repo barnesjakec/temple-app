@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -49,6 +50,7 @@ SECOND_MODEL = "birefnet-general-lite"
 SKIP_WORDS = ("interior", "inside", "room", "font", "baptist", "sign", "plaque", "statue", "moroni", "map",
               "logo", "painting", "drawing", "rendering", "aerial", "drone", "construction", "groundbreaking",
               "model", "door", "detail", "window", "panorama", "visitor")
+REVIEW = OUT / "review"  # --all: thumbnails and paged review sheets, worst score first
 PICKS = OUT / "picks.json"  # optional {"temple-id": "File_name.jpg"} to pin a photo by hand
 
 
@@ -155,14 +157,24 @@ def silhouette(photo: Image.Image, session) -> tuple[Image.Image, float, float]:
 def main() -> int:
     data = json.loads(DATA.read_text())
     temples = {t["id"]: t for t in data["temples"]}
-    ids = [i for i, t in temples.items() if t["game"]["eligible"]] if "--all" in sys.argv else SAMPLE
+    all_mode = "--all" in sys.argv
+    ids = [i for i, t in temples.items() if t["game"]["eligible"]] if all_mode else SAMPLE
     OUT.mkdir(exist_ok=True)
+    (REVIEW / "thumbs").mkdir(parents=True, exist_ok=True)
+    max_cands = 3 if all_mode else MAX_CANDIDATES
     session = new_session("isnet-general-use")
     second = None  # loaded only if a photo needs it
     picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
     credits, rows, problems = [], [], []
-    deadline = time.time() + 25 * 60
+    done = {}
+    if all_mode and (OUT / "credits.json").exists():
+        # Resume: keep silhouettes already made (re-running continues where the last run stopped).
+        done = {c["id"]: c for c in json.loads((OUT / "credits.json").read_text())
+                if (OUT / f"{c['id']}.png").exists()}
+    deadline = time.time() + int(os.environ.get("SIL_MINUTES", "25")) * 60
     for tid in ids:
+        if tid in done:
+            continue
         if time.time() > deadline:
             problems.append(f"{tid}: stopped, out of time for this run")
             continue
@@ -172,7 +184,7 @@ def main() -> int:
             continue
         best = None
         tried = 0
-        cands = candidates(t, picks)
+        cands = candidates(t, picks)[:max_cands]
         print(f"{t['name']}: {len(cands)} candidate photos", flush=True)
         for p in cands:
             try:
@@ -217,24 +229,57 @@ def main() -> int:
             "qualityScore": quality,
             "photosTried": tried,
         })
-        rows.append((f"{t['name']} [{quality}]", t["game"]["difficulty"], photo, sil))
-        (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
-        review_sheet(rows).save(OUT / "review-sheet.png", optimize=True)
+        thumb = photo.copy()
+        thumb.thumbnail((400, 400))
+        thumb.save(REVIEW / "thumbs" / f"{tid}.jpg", quality=80)
+        done[tid] = credits[-1]
+        if all_mode:
+            write_credits(done)
+        else:
+            rows.append((f"{t['name']} [{quality}]", t["game"]["difficulty"], photo, sil))
+            write_credits({c["id"]: c for c in credits})
+            review_sheet(rows).save(OUT / "review-sheet.png", optimize=True)
 
-    (OUT / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n")
-    if rows:
-        review_sheet(rows).save(OUT / "review-sheet.png", optimize=True)
-    print(f"Made {len(credits)} silhouettes")
+    if all_mode:
+        write_credits(done)
+        paged_sheets(done)
+    else:
+        write_credits({c["id"]: c for c in credits})
+        if rows:
+            review_sheet(rows).save(OUT / "review-sheet.png", optimize=True)
+    left = [i for i in ids if i not in done] if all_mode else []
+    print(f"Made {len(credits)} silhouettes this run; {len(done)} in total; {len(left)} still to do")
     for line in problems:
         print("Skipped:", line)
     (OUT / "build-report.txt").write_text(
-        f"Made {len(credits)} silhouettes\n" + "".join(f"Skipped: {l}\n" for l in problems)
+        f"Made {len(credits)} silhouettes this run; {len(done)} in total; {len(left)} still to do\n"
+        + "".join(f"Skipped: {l}\n" for l in problems)
     )
     return 0
 
 
-def review_sheet(rows) -> Image.Image:
-    cell, label_h, cols = 300, 34, 3
+def write_credits(by_id: dict) -> None:
+    items = sorted(by_id.values(), key=lambda c: c["name"])
+    (OUT / "credits.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
+
+
+def paged_sheets(by_id: dict, per_sheet: int = 24) -> None:
+    """review/sheet-01.png ...: photo beside silhouette, lowest score first, so problems come first."""
+    for old in REVIEW.glob("sheet-*.png"):
+        old.unlink()
+    items = sorted(by_id.values(), key=lambda c: c["qualityScore"])
+    for n in range(0, len(items), per_sheet):
+        rows = []
+        for c in items[n:n + per_sheet]:
+            thumb = REVIEW / "thumbs" / f"{c['id']}.jpg"
+            photo = Image.open(thumb).convert("RGB") if thumb.exists() else Image.new("RGB", (300, 300), "gray")
+            sil = Image.open(OUT / f"{c['id']}.png")
+            rows.append((f"{c['name'].replace(' Temple', '')} [{c['qualityScore']}]", c["difficulty"], photo, sil))
+        review_sheet(rows, cols=4).save(REVIEW / f"sheet-{n // per_sheet + 1:02d}.png", optimize=True)
+
+
+def review_sheet(rows, cols: int = 3) -> Image.Image:
+    cell, label_h = 300, 34
     pair_w = cell * 2 + 10
     n_rows = (len(rows) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * (pair_w + 30) + 30, n_rows * (cell + label_h + 30) + 30), "white")
