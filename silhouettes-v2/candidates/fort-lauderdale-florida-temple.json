@@ -1,0 +1,59 @@
+[
+ {
+  "score": -1.256,
+  "file": "Fort_Lauderdale_Florida_Temple.jpg",
+  "building": 0.169,
+  "blocked": 0.207,
+  "edge": 0.205,
+  "sky": 0.428,
+  "interior": 0.0,
+  "bright": 129,
+  "height": 0.624,
+  "color": 20.7,
+  "skyBright": 207,
+  "landscaping": 0.496,
+  "lead": true
+ },
+ {
+  "score": -1.759,
+  "file": "Florida_Colleges.webp",
+  "building": 0.15,
+  "blocked": 0.042,
+  "edge": 0.32,
+  "sky": 0.729,
+  "interior": 0.0,
+  "bright": 134,
+  "height": 0.872,
+  "color": 57.9,
+  "skyBright": 131,
+  "landscaping": 0.0
+ },
+ {
+  "score": -2.79,
+  "file": "The_Church_of_Jesus_Christ_of_Latter-Day_Saints_(50865502452).jpg",
+  "building": 0.212,
+  "blocked": 0.158,
+  "edge": 0.113,
+  "sky": 0.586,
+  "interior": 0.0,
+  "bright": 34,
+  "height": 0.841,
+  "color": 54.8,
+  "skyBright": 4,
+  "landscaping": 0.356
+ },
+ {
+  "score": -3.763,
+  "file": "Fort_Lauderdale_Florida_Temple.JPG",
+  "building": 0.988,
+  "blocked": 0.0,
+  "edge": 1.99,
+  "sky": 0.0,
+  "interior": 0.006,
+  "bright": 128,
+  "height": 1.0,
+  "color": 31.2,
+  "skyBright": 128,
+  "landscaping": 0.0
+ }
+]

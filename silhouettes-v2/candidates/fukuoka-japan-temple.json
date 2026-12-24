@@ -1,0 +1,31 @@
+[
+ {
+  "score": -0.291,
+  "file": "Temple_of_Latter-day_Saints_in_Fukuoka,_Japan_20170520.jpg",
+  "building": 0.377,
+  "blocked": 0.073,
+  "edge": 0.848,
+  "sky": 0.258,
+  "interior": 0.0,
+  "bright": 139,
+  "height": 0.539,
+  "color": 22.1,
+  "skyBright": 222,
+  "landscaping": 0.009
+ },
+ {
+  "score": -1.472,
+  "file": "Fukuoka_Japan_Temple_by_tylermhawkins.jpeg",
+  "building": 0.246,
+  "blocked": 0.319,
+  "edge": 0.152,
+  "sky": 0.309,
+  "interior": 0.0,
+  "bright": 138,
+  "height": 0.656,
+  "color": 23.8,
+  "skyBright": 245,
+  "landscaping": 0.543,
+  "lead": true
+ }
+]

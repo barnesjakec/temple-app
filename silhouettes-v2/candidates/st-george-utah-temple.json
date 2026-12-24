@@ -1,0 +1,82 @@
+[
+ {
+  "score": 0.913,
+  "file": "Saint_George_Utah_Temple_(34491556240).jpg",
+  "building": 0.288,
+  "blocked": 0.052,
+  "edge": 0.0,
+  "sky": 0.519,
+  "interior": 0.0,
+  "bright": 138,
+  "height": 0.775,
+  "color": 46.5,
+  "skyBright": 195,
+  "landscaping": 0.093
+ },
+ {
+  "score": -0.742,
+  "file": "Saint_George_Utah_Temple_(34491554530).jpg",
+  "building": 0.269,
+  "blocked": 0.257,
+  "edge": 0.0,
+  "sky": 0.392,
+  "interior": 0.0,
+  "bright": 123,
+  "height": 0.862,
+  "color": 59.1,
+  "skyBright": 177,
+  "landscaping": 0.509
+ },
+ {
+  "score": -1.35,
+  "file": "Plate_44\u2014St._George_Temple.png",
+  "building": 0.413,
+  "blocked": 0.0,
+  "edge": 0.073,
+  "sky": 0.531,
+  "interior": 0.0,
+  "bright": 196,
+  "height": 0.984,
+  "color": 0.0,
+  "skyBright": 236,
+  "landscaping": 0.052
+ },
+ {
+  "score": -1.552,
+  "file": "Southwest_View_of_The_St._George_Temple.jpg",
+  "building": 0.457,
+  "blocked": 0.142,
+  "edge": 0.052,
+  "sky": 0.293,
+  "interior": 0.0,
+  "bright": 125,
+  "height": 0.792,
+  "color": 50.6,
+  "skyBright": 70,
+  "landscaping": 0.368
+ },
+ {
+  "score": -2.169,
+  "file": "Saint_George_Utah_Temple_Side_View.jpg",
+  "building": 0.268,
+  "blocked": 0.279,
+  "edge": 0.0,
+  "sky": 0.367,
+  "interior": 0.0,
+  "bright": 82,
+  "height": 0.749,
+  "color": 43.2,
+  "skyBright": 54,
+  "landscaping": 0.453
+ },
+ {
+  "score": -8.85,
+  "file": "Lava_Rocks_St._George_Temple.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Quarry_stones_for_the_Saint_George_Utah_Temple_1870s_02.jpg",
+  "why": "building too small"
+ }
+]

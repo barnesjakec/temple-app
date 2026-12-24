@@ -1,0 +1,72 @@
+[
+ {
+  "score": 0.403,
+  "file": "Hamilton_Temple_Front_View.jpg",
+  "building": 0.131,
+  "blocked": 0.011,
+  "edge": 0.194,
+  "sky": 0.468,
+  "interior": 0.0,
+  "bright": 129,
+  "height": 0.512,
+  "color": 38.2,
+  "skyBright": 184,
+  "landscaping": 0.011
+ },
+ {
+  "score": 0.143,
+  "file": "LDS_Temple_NZ.jpg",
+  "building": 0.087,
+  "blocked": 0.043,
+  "edge": 0.07,
+  "sky": 0.807,
+  "interior": 0.0,
+  "bright": 85,
+  "height": 0.464,
+  "color": 37.8,
+  "skyBright": 98,
+  "landscaping": 0.115
+ },
+ {
+  "score": -0.099,
+  "file": "Hamilton_Temple_Far_View.jpg",
+  "building": 0.178,
+  "blocked": 0.088,
+  "edge": 0.211,
+  "sky": 0.53,
+  "interior": 0.0,
+  "bright": 141,
+  "height": 0.363,
+  "color": 32.5,
+  "skyBright": 177,
+  "landscaping": 0.124
+ },
+ {
+  "score": -1.31,
+  "file": "TempleViewChurchCollege.jpg",
+  "building": 0.067,
+  "blocked": 0.199,
+  "edge": 0.0,
+  "sky": 0.452,
+  "interior": 0.0,
+  "bright": 105,
+  "height": 0.195,
+  "color": 44.1,
+  "skyBright": 150,
+  "landscaping": 0.258
+ },
+ {
+  "score": -1.658,
+  "file": "LDS_Hamilton_New_Zealand_Temple.jpg",
+  "building": 0.045,
+  "blocked": 0.235,
+  "edge": 0.0,
+  "sky": 0.56,
+  "interior": 0.0,
+  "bright": 89,
+  "height": 0.421,
+  "color": 63.1,
+  "skyBright": 127,
+  "landscaping": 0.582
+ }
+]

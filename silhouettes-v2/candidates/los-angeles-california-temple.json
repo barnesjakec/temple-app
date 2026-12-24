@@ -1,0 +1,21 @@
+[
+ {
+  "score": -2.069,
+  "file": "Temple-ext1.jpg",
+  "building": 0.125,
+  "blocked": 0.475,
+  "edge": 0.0,
+  "sky": 0.556,
+  "interior": 0.0,
+  "bright": 159,
+  "height": 0.741,
+  "color": 33.9,
+  "skyBright": 205,
+  "landscaping": 0.606
+ },
+ {
+  "score": -9.0,
+  "file": "Flag_and_Moon.jpg",
+  "why": "building too small"
+ }
+]

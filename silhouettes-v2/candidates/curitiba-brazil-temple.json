@@ -1,0 +1,60 @@
+[
+ {
+  "score": 0.776,
+  "file": "Curitiba_Brazil_Temple_8091_by_David_Terry.jpeg",
+  "building": 0.114,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.461,
+  "interior": 0.0,
+  "bright": 141,
+  "height": 0.631,
+  "color": 18.5,
+  "skyBright": 220,
+  "landscaping": 0.017
+ },
+ {
+  "score": -0.867,
+  "file": "Templo_de_curitiba.jpg",
+  "building": 0.32,
+  "blocked": 0.099,
+  "edge": 0.203,
+  "sky": 0.589,
+  "interior": 0.0,
+  "bright": 80,
+  "height": 0.629,
+  "color": 63.1,
+  "skyBright": 56,
+  "landscaping": 0.225,
+  "lead": true,
+  "oldGood": true
+ },
+ {
+  "score": -1.769,
+  "file": "TemploMormonCuritiba.JPG",
+  "building": 0.243,
+  "blocked": 0.094,
+  "edge": 0.0,
+  "sky": 0.595,
+  "interior": 0.0,
+  "bright": 60,
+  "height": 0.868,
+  "color": 34.2,
+  "skyBright": 22,
+  "landscaping": 0.175
+ },
+ {
+  "score": -7.387,
+  "file": "Thomas_S_Monson4.jpg",
+  "building": 0.598,
+  "blocked": 0.401,
+  "edge": 1.96,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 78,
+  "height": 1.0,
+  "color": 20.6,
+  "skyBright": 78,
+  "landscaping": 0.594
+ }
+]

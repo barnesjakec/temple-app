@@ -1,0 +1,32 @@
+[
+ {
+  "score": 1.695,
+  "file": "Helsinki_Finland_Temple-cropped.JPG",
+  "building": 0.312,
+  "blocked": 0.0,
+  "edge": 0.092,
+  "sky": 0.46,
+  "interior": 0.0,
+  "bright": 108,
+  "height": 0.932,
+  "color": 64.5,
+  "skyBright": 124,
+  "landscaping": 0.051,
+  "lead": true,
+  "oldGood": true
+ },
+ {
+  "score": 0.941,
+  "file": "Helsingin_Suomi_temppeli.jpg",
+  "building": 0.25,
+  "blocked": 0.002,
+  "edge": 0.097,
+  "sky": 0.498,
+  "interior": 0.0,
+  "bright": 104,
+  "height": 0.827,
+  "color": 67.2,
+  "skyBright": 122,
+  "landscaping": 0.025
+ }
+]

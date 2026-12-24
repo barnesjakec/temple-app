@@ -1,0 +1,30 @@
+[
+ {
+  "score": 0.065,
+  "file": "Aba_Nigeria_Temple.jpg",
+  "building": 0.19,
+  "blocked": 0.121,
+  "edge": 0.02,
+  "sky": 0.541,
+  "interior": 0.0,
+  "bright": 111,
+  "height": 0.453,
+  "color": 71.7,
+  "skyBright": 98,
+  "landscaping": 0.271
+ },
+ {
+  "score": -0.83,
+  "file": "Latter-day_Saints_Temple.jpg",
+  "building": 0.135,
+  "blocked": 0.142,
+  "edge": 0.097,
+  "sky": 0.557,
+  "interior": 0.0,
+  "bright": 139,
+  "height": 0.33,
+  "color": 27.3,
+  "skyBright": 195,
+  "landscaping": 0.358
+ }
+]

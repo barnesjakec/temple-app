@@ -1,0 +1,93 @@
+name: Silhouettes v2
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [silhouettes-v2]
+    paths: ["silhouettes-v2/run.json", "scripts/silhouettes_v2.py", ".github/workflows/silhouettes-v2.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+      args: ${{ steps.p.outputs.args }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r = json.load(open("silhouettes-v2/run.json"))
+          n = int(r.get("shards", 1))
+          print("shards=" + json.dumps(list(range(1, n + 1))))
+          args = "--all" if r.get("all") else "--ids " + ",".join(r["ids"])
+          print("args=" + args + f" --total {n}")
+          PY
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers opencv-python-headless scipy pillow requests numpy
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-segformer-b5-ade-640
+      - name: Make silhouettes
+        env:
+          SIL_MINUTES: "150"
+        run: |
+          ARGS="${{ needs.plan.outputs.args }}"
+          TOTAL="${ARGS##*--total }"
+          ARGS="${ARGS% --total*}"
+          python -u scripts/silhouettes_v2.py $ARGS --shard ${{ matrix.shard }}/$TOTAL
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: part-${{ matrix.shard }}
+          path: silhouettes-v2/
+          if-no-files-found: ignore
+
+  merge:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install opencv-python-headless scipy pillow numpy requests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          merge-multiple: true
+          path: silhouettes-v2/
+      - name: Review sheets
+        run: python -u scripts/silhouettes_v2.py --sheets
+      - name: Commit results
+        run: |
+          git config user.name "temple-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A silhouettes-v2 data/photo-picks.json data/temples.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Silhouettes v2: build results"
+          git pull --rebase
+          git push

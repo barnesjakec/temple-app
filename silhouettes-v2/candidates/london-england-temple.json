@@ -1,0 +1,58 @@
+[
+ {
+  "score": -0.836,
+  "file": "London_England_Temple_002.jpg",
+  "building": 0.493,
+  "blocked": 0.004,
+  "edge": 0.147,
+  "sky": 0.458,
+  "interior": 0.0,
+  "bright": 143,
+  "height": 0.894,
+  "color": 13.3,
+  "skyBright": 199,
+  "landscaping": 0.073
+ },
+ {
+  "score": -1.713,
+  "file": "The_Church_of_Jesus_Christ_of_Latter_Day_Saints_-_geograph.org.uk_-_3691240.jpg",
+  "building": 0.1,
+  "blocked": 0.219,
+  "edge": 0.247,
+  "sky": 0.195,
+  "interior": 0.0,
+  "bright": 99,
+  "height": 0.476,
+  "color": 19.6,
+  "skyBright": 207,
+  "landscaping": 0.387
+ },
+ {
+  "score": -1.876,
+  "file": "London_England_Temple_004.jpg",
+  "building": 0.485,
+  "blocked": 0.155,
+  "edge": 0.109,
+  "sky": 0.413,
+  "interior": 0.0,
+  "bright": 171,
+  "height": 0.907,
+  "color": 8.9,
+  "skyBright": 252,
+  "landscaping": 0.353
+ },
+ {
+  "score": -2.119,
+  "file": "The_Church_of_Jesus_Christ_of_Latter_Day_Saints_-_geograph.org.uk_-_3691241.jpg",
+  "building": 0.114,
+  "blocked": 0.295,
+  "edge": 0.0,
+  "sky": 0.062,
+  "interior": 0.0,
+  "bright": 88,
+  "height": 0.325,
+  "color": 50.8,
+  "skyBright": 241,
+  "landscaping": 0.704
+ }
+]
