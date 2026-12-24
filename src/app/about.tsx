@@ -5,6 +5,12 @@ import { Card, T } from '@/components/ui';
 import { formatDate, generatedAt, temples } from '@/lib/temples';
 import { fonts, usePalette } from '@/lib/theme';
 
+/** Same wording goes in the App Store description. */
+export const UNOFFICIAL_NOTICE =
+  'Templepedia is an unofficial app. It is not made, sponsored or endorsed by The Church of Jesus Christ of Latter-day Saints, and it is not connected with the Church in any way.';
+/** Set once the privacy policy has a public address. */
+const PRIVACY_URL: string | null = null;
+
 export default function About() {
   const c = usePalette();
   const photos = temples.filter((t) => t.photo).length;
@@ -17,9 +23,7 @@ export default function About() {
     <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 40 }}>
       <T kind="h1">About Templepedia</T>
       <Card>
-        <T>
-          <T style={{ fontFamily: fonts.bodyBold }}>Unofficial app.</T> Not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints.
-        </T>
+        <T>{UNOFFICIAL_NOTICE}</T>
       </Card>
       <T kind="h3" style={{ marginTop: 12 }}>Where the information comes from</T>
       <T>
@@ -30,6 +34,7 @@ export default function About() {
       {link('CC BY-SA 4.0 license', 'https://creativecommons.org/licenses/by-sa/4.0/')}
       <T kind="h3" style={{ marginTop: 12 }}>Privacy</T>
       <T>Templepedia collects nothing. Favorites, visited temples and game scores stay on this phone.</T>
+      {PRIVACY_URL ? link('Privacy policy', PRIVACY_URL) : null}
     </ScrollView>
   );
 }
