@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.196,
+  "score": 1.296,
   "file": "Star_Valley_Wyoming_Temple_2016-11-28.jpg",
   "building": 0.174,
   "blocked": 0.006,
@@ -12,21 +12,25 @@
   "color": 88.7,
   "skyBright": 117,
   "landscaping": 0.011,
-  "lead": true
+  "lead": true,
+  "year": 2016
  },
  {
   "score": -9.0,
   "file": "MormonHandcartHistoricalSite_2.JPG",
-  "why": "building too small"
- },
- {
-  "score": -9.0,
-  "file": "Martins_cove_visitors.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2007
  },
  {
   "score": -9.0,
   "file": "MormonHandcartHistoricalSite_1.JPG",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2007
+ },
+ {
+  "score": -9.0,
+  "file": "Martins_cove_visitors.jpg",
+  "why": "building too small",
+  "year": 2005
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.874,
+  "score": 1.474,
   "file": "047_Bountiful,_Utah-cropped.jpg",
   "building": 0.37,
   "blocked": 0.029,
@@ -13,7 +13,8 @@
   "skyBright": 176,
   "landscaping": 0.055,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2008
  },
  {
   "score": 0.65,
@@ -27,7 +28,8 @@
   "height": 0.595,
   "color": 18.4,
   "skyBright": 155,
-  "landscaping": 0.079
+  "landscaping": 0.079,
+  "year": 2004
  },
  {
   "score": -0.258,
@@ -41,7 +43,8 @@
   "height": 0.619,
   "color": 58.4,
   "skyBright": 160,
-  "landscaping": 0.345
+  "landscaping": 0.345,
+  "year": 2008
  },
  {
   "score": -0.272,
@@ -55,24 +58,11 @@
   "height": 0.685,
   "color": 24.3,
   "skyBright": 158,
-  "landscaping": 0.428
+  "landscaping": 0.428,
+  "year": 2004
  },
  {
-  "score": -0.408,
-  "file": "(Bountiful)_Utah_Temple_2.JPG",
-  "building": 0.154,
-  "blocked": 0.142,
-  "edge": 0.0,
-  "sky": 0.573,
-  "interior": 0.0,
-  "bright": 148,
-  "height": 0.562,
-  "color": 54.9,
-  "skyBright": 195,
-  "landscaping": 0.453
- },
- {
-  "score": -0.642,
+  "score": -0.386,
   "file": "Bount.jpg",
   "building": 0.241,
   "blocked": 0.285,
@@ -83,7 +73,23 @@
   "height": 0.649,
   "color": 40.2,
   "skyBright": 103,
-  "landscaping": 0.303
+  "landscaping": 0.303,
+  "year": 2021
+ },
+ {
+  "score": -0.464,
+  "file": "(Bountiful)_Utah_Temple_2.JPG",
+  "building": 0.154,
+  "blocked": 0.142,
+  "edge": 0.0,
+  "sky": 0.573,
+  "interior": 0.0,
+  "bright": 148,
+  "height": 0.562,
+  "color": 54.9,
+  "skyBright": 195,
+  "landscaping": 0.453,
+  "year": 2011
  },
  {
   "score": -0.767,
@@ -97,7 +103,8 @@
   "height": 0.85,
   "color": 32.8,
   "skyBright": 184,
-  "landscaping": 0.519
+  "landscaping": 0.519,
+  "year": 2008
  },
  {
   "score": -1.488,
@@ -111,7 +118,8 @@
   "height": 0.923,
   "color": 59.5,
   "skyBright": 103,
-  "landscaping": 0.486
+  "landscaping": 0.486,
+  "year": 2006
  },
  {
   "score": -1.671,
@@ -125,7 +133,8 @@
   "height": 0.845,
   "color": 48.5,
   "skyBright": 67,
-  "landscaping": 0.193
+  "landscaping": 0.193,
+  "year": 2004
  },
  {
   "score": -2.445,
@@ -139,6 +148,7 @@
   "height": 0.502,
   "color": 27.3,
   "skyBright": 35,
-  "landscaping": 0.255
+  "landscaping": 0.255,
+  "year": 2007
  }
 ]

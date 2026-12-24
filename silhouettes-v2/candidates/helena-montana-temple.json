@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.947,
+  "score": 1.297,
   "file": "Helena_Montana_Temple_alternate_view.jpg",
   "building": 0.184,
   "blocked": 0.039,
@@ -11,24 +11,11 @@
   "height": 0.572,
   "color": 67.2,
   "skyBright": 167,
-  "landscaping": 0.09
+  "landscaping": 0.09,
+  "year": 2024
  },
  {
-  "score": 0.615,
-  "file": "Temple_Emanu-El_(2012)_-_Lewis_and_Clark_County,_Montana.png",
-  "building": 0.347,
-  "blocked": 0.132,
-  "edge": 0.0,
-  "sky": 0.1,
-  "interior": 0.0,
-  "bright": 84,
-  "height": 0.939,
-  "color": 59.3,
-  "skyBright": 156,
-  "landscaping": 0.175
- },
- {
-  "score": 0.596,
+  "score": 0.515,
   "file": "Helena_Montana_Temple.jpg",
   "building": 0.247,
   "blocked": 0.2,
@@ -41,66 +28,11 @@
   "skyBright": 190,
   "landscaping": 0.404,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2023
  },
  {
-  "score": 0.543,
-  "file": "Temple_Emanu-El_01.jpg",
-  "building": 0.187,
-  "blocked": 0.075,
-  "edge": 0.043,
-  "sky": 0.144,
-  "interior": 0.0,
-  "bright": 103,
-  "height": 0.723,
-  "color": 23.0,
-  "skyBright": 240,
-  "landscaping": 0.147
- },
- {
-  "score": -0.235,
-  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_02.jpg",
-  "building": 0.028,
-  "blocked": 0.009,
-  "edge": 0.0,
-  "sky": 0.274,
-  "interior": 0.0,
-  "bright": 105,
-  "height": 0.223,
-  "color": 32.8,
-  "skyBright": 194,
-  "landscaping": 0.008
- },
- {
-  "score": -0.244,
-  "file": "Temple_Emanu-El_02.jpg",
-  "building": 0.296,
-  "blocked": 0.042,
-  "edge": 0.0,
-  "sky": 0.002,
-  "interior": 0.0,
-  "bright": 101,
-  "height": 0.669,
-  "color": 34.6,
-  "skyBright": 225,
-  "landscaping": 0.028
- },
- {
-  "score": -0.611,
-  "file": "Algeria_Shrine_Temple_(2012)_-_Lewis_and_Clark_County,_Montana.png",
-  "building": 0.145,
-  "blocked": 0.233,
-  "edge": 0.0,
-  "sky": 0.638,
-  "interior": 0.0,
-  "bright": 154,
-  "height": 0.965,
-  "color": 54.9,
-  "skyBright": 191,
-  "landscaping": 0.407
- },
- {
-  "score": -1.874,
+  "score": -1.555,
   "file": "Helena_Montana_Temple_inscription.jpg",
   "building": 0.655,
   "blocked": 0.002,
@@ -111,62 +43,7 @@
   "height": 1.0,
   "color": 15.2,
   "skyBright": 239,
-  "landscaping": 0.007
- },
- {
-  "score": -2.233,
-  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_07.jpg",
-  "building": 0.011,
-  "blocked": 0.008,
-  "edge": 0.442,
-  "sky": 0.256,
-  "interior": 0.0,
-  "bright": 125,
-  "height": 0.115,
-  "color": 25.7,
-  "skyBright": 242,
-  "landscaping": 0.008
- },
- {
-  "score": -3.604,
-  "file": "L.D.S._Temple_Cardston_AB.jpg",
-  "building": 0.32,
-  "blocked": 0.324,
-  "edge": 0.0,
-  "sky": 0.43,
-  "interior": 0.0,
-  "bright": 105,
-  "height": 0.706,
-  "color": 10.7,
-  "skyBright": 122,
-  "landscaping": 0.653
- },
- {
-  "score": -3.786,
-  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_01.jpg",
-  "building": 0.14,
-  "blocked": 0.067,
-  "edge": 1.017,
-  "sky": 0.0,
-  "interior": 0.0,
-  "bright": 104,
-  "height": 0.552,
-  "color": 24.3,
-  "skyBright": 104,
-  "landscaping": 0.033
- },
- {
-  "score": -4.628,
-  "file": "Temple_Emanu-El_marker.jpg",
-  "building": 0.62,
-  "blocked": 0.349,
-  "edge": 2.0,
-  "sky": 0.0,
-  "interior": 0.0,
-  "bright": 91,
-  "height": 1.0,
-  "color": 20.6,
-  "skyBright": 91,
-  "landscaping": 0.212
+  "landscaping": 0.007,
+  "year": 2023
  }
 ]

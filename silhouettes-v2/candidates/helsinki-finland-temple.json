@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.695,
+  "score": 1.295,
   "file": "Helsinki_Finland_Temple-cropped.JPG",
   "building": 0.312,
   "blocked": 0.0,
@@ -13,7 +13,8 @@
   "skyBright": 124,
   "landscaping": 0.051,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2007
  },
  {
   "score": 0.941,
@@ -27,6 +28,7 @@
   "height": 0.827,
   "color": 67.2,
   "skyBright": 122,
-  "landscaping": 0.025
+  "landscaping": 0.025,
+  "year": 2006
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.373,
+  "score": 0.973,
   "file": "MTempleafar.jpg",
   "building": 0.18,
   "blocked": 0.071,
@@ -13,7 +13,8 @@
   "skyBright": 204,
   "landscaping": 0.079,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2004
  },
  {
   "score": -0.853,
@@ -27,7 +28,8 @@
   "height": 0.426,
   "color": 56.3,
   "skyBright": 160,
-  "landscaping": 0.309
+  "landscaping": 0.309,
+  "year": 2004
  },
  {
   "score": -1.06,
@@ -41,7 +43,8 @@
   "height": 0.447,
   "color": 59.3,
   "skyBright": 151,
-  "landscaping": 0.492
+  "landscaping": 0.492,
+  "year": 2004
  },
  {
   "score": -1.38,
@@ -55,7 +58,8 @@
   "height": 0.55,
   "color": 23.1,
   "skyBright": 105,
-  "landscaping": 0.463
+  "landscaping": 0.463,
+  "year": 2006
  },
  {
   "score": -3.713,
@@ -69,6 +73,7 @@
   "height": 0.389,
   "color": 75.7,
   "skyBright": 92,
-  "landscaping": 0.87
+  "landscaping": 0.87,
+  "year": 2004
  }
 ]

@@ -1,0 +1,70 @@
+[
+ {
+  "score": 1.249,
+  "file": "Toronto_temple1.jpg",
+  "building": 0.284,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.577,
+  "interior": 0.0,
+  "bright": 183,
+  "height": 0.768,
+  "color": 28.6,
+  "skyBright": 251,
+  "landscaping": 0.021,
+  "year": 2007
+ },
+ {
+  "score": 0.2,
+  "file": "Toronto_temple2.jpg",
+  "building": 0.136,
+  "blocked": 0.071,
+  "edge": 0.062,
+  "sky": 0.591,
+  "interior": 0.0,
+  "bright": 109,
+  "height": 0.597,
+  "color": 83.8,
+  "skyBright": 139,
+  "landscaping": 0.287,
+  "lead": true,
+  "oldGood": true,
+  "year": 2007
+ },
+ {
+  "score": 0.163,
+  "file": "Toronto_L.D.S._Temple,_Brampton,_Ontario_(2481250720).jpg",
+  "building": 0.152,
+  "blocked": 0.144,
+  "edge": 0.036,
+  "sky": 0.671,
+  "interior": 0.0,
+  "bright": 167,
+  "height": 0.728,
+  "color": 17.7,
+  "skyBright": 210,
+  "landscaping": 0.115,
+  "year": 1997
+ },
+ {
+  "score": -0.771,
+  "file": "Toronto_temple3.jpg",
+  "building": 0.282,
+  "blocked": 0.136,
+  "edge": 0.232,
+  "sky": 0.592,
+  "interior": 0.0,
+  "bright": 110,
+  "height": 0.797,
+  "color": 31.5,
+  "skyBright": 146,
+  "landscaping": 0.386,
+  "year": 2007
+ },
+ {
+  "score": -9.0,
+  "file": "Toronto_temple5.jpg",
+  "why": "building too small",
+  "year": 2007
+ }
+]

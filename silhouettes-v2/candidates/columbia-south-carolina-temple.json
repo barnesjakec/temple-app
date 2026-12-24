@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.048,
+  "score": 1.367,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53398279748.jpg",
   "building": 0.235,
   "blocked": 0.033,
@@ -11,24 +11,11 @@
   "height": 0.6,
   "color": 53.8,
   "skyBright": 168,
-  "landscaping": 0.121
+  "landscaping": 0.121,
+  "year": 2023
  },
  {
-  "score": 0.635,
-  "file": "Columbia_South_Carolina.jpg",
-  "building": 0.092,
-  "blocked": 0.027,
-  "edge": 0.0,
-  "sky": 0.511,
-  "interior": 0.0,
-  "bright": 122,
-  "height": 0.488,
-  "color": 81.0,
-  "skyBright": 129,
-  "landscaping": 0.056
- },
- {
-  "score": 0.258,
+  "score": 0.577,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53398095181.jpg",
   "building": 0.139,
   "blocked": 0.058,
@@ -39,24 +26,26 @@
   "height": 0.445,
   "color": 32.2,
   "skyBright": 206,
-  "landscaping": 0.146
+  "landscaping": 0.146,
+  "year": 2023
  },
  {
-  "score": -0.008,
-  "file": "1\u8056\u5802_(2).JPG",
-  "building": 0.453,
-  "blocked": 0.0,
-  "edge": 0.486,
-  "sky": 0.544,
+  "score": 0.547,
+  "file": "Columbia_South_Carolina.jpg",
+  "building": 0.092,
+  "blocked": 0.027,
+  "edge": 0.0,
+  "sky": 0.511,
   "interior": 0.0,
-  "bright": 131,
-  "height": 0.757,
-  "color": 31.9,
-  "skyBright": 174,
-  "landscaping": 0.0
+  "bright": 122,
+  "height": 0.488,
+  "color": 81.0,
+  "skyBright": 129,
+  "landscaping": 0.056,
+  "year": 2010
  },
  {
-  "score": -0.623,
+  "score": -0.304,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53398413054.jpg",
   "building": 0.045,
   "blocked": 0.171,
@@ -67,10 +56,11 @@
   "height": 0.32,
   "color": 42.1,
   "skyBright": 212,
-  "landscaping": 0.177
+  "landscaping": 0.177,
+  "year": 2023
  },
  {
-  "score": -1.109,
+  "score": -0.79,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53397162052.jpg",
   "building": 0.185,
   "blocked": 0.142,
@@ -81,10 +71,11 @@
   "height": 0.445,
   "color": 30.9,
   "skyBright": 204,
-  "landscaping": 0.267
+  "landscaping": 0.267,
+  "year": 2023
  },
  {
-  "score": -1.884,
+  "score": -1.565,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53398279933.jpg",
   "building": 0.461,
   "blocked": 0.062,
@@ -95,10 +86,11 @@
   "height": 0.864,
   "color": 32.6,
   "skyBright": 205,
-  "landscaping": 0.116
+  "landscaping": 0.116,
+  "year": 2023
  },
  {
-  "score": -2.043,
+  "score": -1.724,
   "file": "Longstreet_Theatre,_University_of_South_Carolina,_Sumter_Street_and_Greene_Street,_Columbia,_SC_-_53398528770.jpg",
   "building": 0.096,
   "blocked": 0.122,
@@ -109,6 +101,7 @@
   "height": 0.299,
   "color": 30.4,
   "skyBright": 218,
-  "landscaping": 0.269
+  "landscaping": 0.269,
+  "year": 2023
  }
 ]

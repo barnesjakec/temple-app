@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.394,
+  "score": -0.388,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759102).jpg",
   "building": 0.262,
   "blocked": 0.204,
@@ -11,10 +11,11 @@
   "height": 0.856,
   "color": 28.6,
   "skyBright": 171,
-  "landscaping": 0.333
+  "landscaping": 0.333,
+  "year": 2013
  },
  {
-  "score": -0.407,
+  "score": -0.401,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759520).jpg",
   "building": 0.131,
   "blocked": 0.148,
@@ -25,10 +26,11 @@
   "height": 0.435,
   "color": 34.0,
   "skyBright": 121,
-  "landscaping": 0.341
+  "landscaping": 0.341,
+  "year": 2013
  },
  {
-  "score": -0.636,
+  "score": -0.63,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179548449).jpg",
   "building": 0.138,
   "blocked": 0.221,
@@ -39,10 +41,11 @@
   "height": 0.6,
   "color": 26.6,
   "skyBright": 155,
-  "landscaping": 0.317
+  "landscaping": 0.317,
+  "year": 2013
  },
  {
-  "score": -1.005,
+  "score": -0.999,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759980).jpg",
   "building": 0.166,
   "blocked": 0.196,
@@ -53,10 +56,11 @@
   "height": 0.821,
   "color": 19.6,
   "skyBright": 128,
-  "landscaping": 0.469
+  "landscaping": 0.469,
+  "year": 2013
  },
  {
-  "score": -2.092,
+  "score": -2.086,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179549601).jpg",
   "building": 0.087,
   "blocked": 0.258,
@@ -67,10 +71,11 @@
   "height": 0.325,
   "color": 29.5,
   "skyBright": 155,
-  "landscaping": 0.746
+  "landscaping": 0.746,
+  "year": 2013
  },
  {
-  "score": -2.147,
+  "score": -2.141,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181761408).jpg",
   "building": 0.054,
   "blocked": 0.165,
@@ -81,10 +86,11 @@
   "height": 0.245,
   "color": 28.5,
   "skyBright": 157,
-  "landscaping": 0.691
+  "landscaping": 0.691,
+  "year": 2013
  },
  {
-  "score": -3.194,
+  "score": -3.188,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181763518).jpg",
   "building": 0.325,
   "blocked": 0.138,
@@ -95,11 +101,13 @@
   "height": 0.717,
   "color": 29.4,
   "skyBright": 170,
-  "landscaping": 0.372
+  "landscaping": 0.372,
+  "year": 2013
  },
  {
-  "score": -8.85,
+  "score": -8.75,
   "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2016
  }
 ]

@@ -11,10 +11,11 @@
   "height": 0.453,
   "color": 71.7,
   "skyBright": 98,
-  "landscaping": 0.271
+  "landscaping": 0.271,
+  "year": 2005
  },
  {
-  "score": -0.83,
+  "score": -0.48,
   "file": "Latter-day_Saints_Temple.jpg",
   "building": 0.135,
   "blocked": 0.142,
@@ -25,6 +26,37 @@
   "height": 0.33,
   "color": 27.3,
   "skyBright": 195,
-  "landscaping": 0.358
+  "landscaping": 0.358,
+  "year": 2026
+ },
+ {
+  "score": -0.536,
+  "file": "THE_CENTENARY_HALL_ABEOKUTA_OGUN_STATE_NIGERIA.jpg",
+  "building": 0.302,
+  "blocked": 0.142,
+  "edge": 0.242,
+  "sky": 0.172,
+  "interior": 0.0,
+  "bright": 127,
+  "height": 0.545,
+  "color": 66.5,
+  "skyBright": 188,
+  "landscaping": 0.461,
+  "year": 2023
+ },
+ {
+  "score": -1.871,
+  "file": "Side_view_of_the_Centenary_Hall_Abeokuta_Ogun_State_Nigeria.jpg",
+  "building": 0.652,
+  "blocked": 0.085,
+  "edge": 0.329,
+  "sky": 0.203,
+  "interior": 0.0,
+  "bright": 122,
+  "height": 1.0,
+  "color": 73.7,
+  "skyBright": 200,
+  "landscaping": 0.239,
+  "year": 2023
  }
 ]

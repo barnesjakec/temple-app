@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.156,
+  "score": 0.444,
   "file": "HK_Kln_Tong_\u4e5d\u9f8d\u5858_Kowloon_Tong_\u54e5\u548c\u8001\u8857_2_Cornwall_Street_\u4e2d\u570b\u9999\u6e2f\u8056\u6bbf_Hong_Kong_China_Temple_June_2022_Px3_09.jpg",
   "building": 0.486,
   "blocked": 0.179,
@@ -11,10 +11,11 @@
   "height": 0.893,
   "color": 29.8,
   "skyBright": 189,
-  "landscaping": 0.17
+  "landscaping": 0.17,
+  "year": 2022
  },
  {
-  "score": -0.321,
+  "score": -0.033,
   "file": "HK_Kln_Tong_\u4e5d\u9f8d\u5858_Kowloon_Tong_\u54e5\u548c\u8001\u8857_2_Cornwall_Street_\u4e2d\u570b\u9999\u6e2f\u8056\u6bbf_Hong_Kong_China_Temple_June_2022_Px3_08.jpg",
   "building": 0.473,
   "blocked": 0.2,
@@ -25,10 +26,11 @@
   "height": 0.875,
   "color": 28.8,
   "skyBright": 191,
-  "landscaping": 0.359
+  "landscaping": 0.359,
+  "year": 2022
  },
  {
-  "score": -0.721,
+  "score": -0.433,
   "file": "HK_Kln_Tong_\u4e5d\u9f8d\u5858_Kowloon_Tong_\u54e5\u548c\u8001\u8857_2_Cornwall_Street_\u4e2d\u570b\u9999\u6e2f\u8056\u6bbf_Hong_Kong_China_Temple_June_2022_Px3_01.jpg",
   "building": 0.246,
   "blocked": 0.181,
@@ -39,7 +41,8 @@
   "height": 0.536,
   "color": 23.0,
   "skyBright": 196,
-  "landscaping": 0.439
+  "landscaping": 0.439,
+  "year": 2022
  },
  {
   "score": -0.907,
@@ -53,7 +56,8 @@
   "height": 0.835,
   "color": 48.4,
   "skyBright": 181,
-  "landscaping": 0.532
+  "landscaping": 0.532,
+  "year": 2007
  },
  {
   "score": -0.972,
@@ -67,10 +71,11 @@
   "height": 0.635,
   "color": 29.1,
   "skyBright": 197,
-  "landscaping": 0.155
+  "landscaping": 0.155,
+  "year": 2008
  },
  {
-  "score": -2.52,
+  "score": -2.576,
   "file": "Beacon_Hill_Residence_Area.jpg",
   "building": 0.366,
   "blocked": 0.373,
@@ -81,7 +86,8 @@
   "height": 0.677,
   "color": 22.4,
   "skyBright": 220,
-  "landscaping": 0.595
+  "landscaping": 0.595,
+  "year": 2011
  },
  {
   "score": -3.246,
@@ -95,7 +101,8 @@
   "height": 1.0,
   "color": 15.4,
   "skyBright": 231,
-  "landscaping": 0.017
+  "landscaping": 0.017,
+  "year": 2007
  },
  {
   "score": -4.932,
@@ -109,6 +116,7 @@
   "height": 0.64,
   "color": 48.4,
   "skyBright": 176,
-  "landscaping": 0.685
+  "landscaping": 0.685,
+  "year": 2007
  }
 ]

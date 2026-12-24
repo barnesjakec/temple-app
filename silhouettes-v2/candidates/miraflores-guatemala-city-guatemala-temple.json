@@ -1,0 +1,33 @@
+[
+ {
+  "score": -0.166,
+  "file": "Mormon_Church_To_Color_La_Esperanza.JPG",
+  "building": 0.278,
+  "blocked": 0.009,
+  "edge": 0.509,
+  "sky": 0.379,
+  "interior": 0.0,
+  "bright": 143,
+  "height": 0.571,
+  "color": 49.4,
+  "skyBright": 223,
+  "landscaping": 0.013,
+  "lead": true,
+  "year": 2011
+ },
+ {
+  "score": -1.0,
+  "file": "Guatemala_City_Temple_by_rkuhnau.jpg",
+  "building": 0.305,
+  "blocked": 0.19,
+  "edge": 0.122,
+  "sky": 0.463,
+  "interior": 0.0,
+  "bright": 118,
+  "height": 0.709,
+  "color": 21.3,
+  "skyBright": 169,
+  "landscaping": 0.545,
+  "year": 2008
+ }
+]

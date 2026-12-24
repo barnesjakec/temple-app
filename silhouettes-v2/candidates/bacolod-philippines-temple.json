@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.949,
+  "score": 0.899,
   "file": "Bacolod_Philippines_Temple_(2).jpg",
   "building": 0.184,
   "blocked": 0.114,
@@ -13,6 +13,22 @@
   "skyBright": 192,
   "landscaping": 0.318,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2026
+ },
+ {
+  "score": 0.316,
+  "file": "Bacolod_Philippines_Temple.jpg",
+  "building": 0.167,
+  "blocked": 0.101,
+  "edge": 0.0,
+  "sky": 0.53,
+  "interior": 0.0,
+  "bright": 164,
+  "height": 0.548,
+  "color": 29.9,
+  "skyBright": 215,
+  "landscaping": 0.377,
+  "year": 2026
  }
 ]

@@ -1,6 +1,36 @@
 [
  {
-  "score": -0.499,
+  "score": 1.718,
+  "file": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_68.jpg",
+  "building": 0.321,
+  "blocked": 0.014,
+  "edge": 0.0,
+  "sky": 0.382,
+  "interior": 0.0,
+  "bright": 139,
+  "height": 0.869,
+  "color": 20.6,
+  "skyBright": 194,
+  "landscaping": 0.016,
+  "year": 2025
+ },
+ {
+  "score": 1.135,
+  "file": "Wat_Pariwat_Ratchasongkram_ubosot_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
+  "building": 0.343,
+  "blocked": 0.0,
+  "edge": 0.222,
+  "sky": 0.501,
+  "interior": 0.0,
+  "bright": 146,
+  "height": 0.728,
+  "color": 70.5,
+  "skyBright": 148,
+  "landscaping": 0.0,
+  "year": 2026
+ },
+ {
+  "score": -0.305,
   "file": "\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e28\u0e23\u0e35\u0e23\u0e31\u0e15\u0e19\u0e28\u0e32\u0e2a\u0e14\u0e32\u0e23\u0e32\u0e21_\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e41\u0e01\u0e49\u0e27_\u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
   "building": 0.298,
   "blocked": 0.068,
@@ -11,38 +41,11 @@
   "height": 0.689,
   "color": 40.9,
   "skyBright": 167,
-  "landscaping": 0.098
+  "landscaping": 0.098,
+  "year": 2019
  },
  {
-  "score": -0.625,
-  "file": "An_evening_view_of_one_of_the_temples_in_Bangkok,_Thailand.jpg",
-  "building": 0.186,
-  "blocked": 0.214,
-  "edge": 0.0,
-  "sky": 0.228,
-  "interior": 0.0,
-  "bright": 83,
-  "height": 0.888,
-  "color": 69.3,
-  "skyBright": 219,
-  "landscaping": 0.511
- },
- {
-  "score": -0.748,
-  "file": "Temple_of_the_Emerald_Buddha.jpg",
-  "building": 0.227,
-  "blocked": 0.014,
-  "edge": 0.594,
-  "sky": 0.354,
-  "interior": 0.032,
-  "bright": 154,
-  "height": 0.416,
-  "color": 34.1,
-  "skyBright": 193,
-  "landscaping": 0.007
- },
- {
-  "score": -1.624,
+  "score": -1.305,
   "file": "Bangkok,_Thailand,_March_2023_-_Buddhist_temple_and_motor_vehicles.jpg",
   "building": 0.096,
   "blocked": 0.252,
@@ -53,10 +56,11 @@
   "height": 0.563,
   "color": 79.6,
   "skyBright": 148,
-  "landscaping": 0.516
+  "landscaping": 0.516,
+  "year": 2023
  },
  {
-  "score": -1.98,
+  "score": -1.63,
   "file": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_69.jpg",
   "building": 0.689,
   "blocked": 0.043,
@@ -67,24 +71,11 @@
   "height": 1.0,
   "color": 15.1,
   "skyBright": 215,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2025
  },
  {
-  "score": -2.176,
-  "file": "Wat_Pho_Temple_Bangkok_1.jpg",
-  "building": 0.446,
-  "blocked": 0.054,
-  "edge": 0.399,
-  "sky": 0.481,
-  "interior": 0.0,
-  "bright": 153,
-  "height": 1.0,
-  "color": 57.1,
-  "skyBright": 176,
-  "landscaping": 0.127
- },
- {
-  "score": -2.616,
+  "score": -2.266,
   "file": "Bangkok_Thailand_Temple_(2026)_01.jpg",
   "building": 0.607,
   "blocked": 0.138,
@@ -96,10 +87,11 @@
   "color": 46.0,
   "skyBright": 158,
   "landscaping": 0.14,
-  "lead": true
+  "lead": true,
+  "year": 2026
  },
  {
-  "score": -2.648,
+  "score": -2.298,
   "file": "Bangkok_Thailand_Temple_(2026)_02.jpg",
   "building": 0.443,
   "blocked": 0.132,
@@ -110,10 +102,26 @@
   "height": 0.876,
   "color": 58.1,
   "skyBright": 137,
-  "landscaping": 0.218
+  "landscaping": 0.218,
+  "year": 2026
  },
  {
-  "score": -3.657,
+  "score": -2.553,
+  "file": "LDS_Church's_Bangkok_Thailand_Temple_seen_from_expressway_Nov_2023.jpg",
+  "building": 0.815,
+  "blocked": 0.043,
+  "edge": 1.51,
+  "sky": 0.09,
+  "interior": 0.0,
+  "bright": 106,
+  "height": 1.0,
+  "color": 28.4,
+  "skyBright": 203,
+  "landscaping": 0.117,
+  "year": 2023
+ },
+ {
+  "score": -3.307,
   "file": "Wat_Pariwat_Temple_Dragon_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
   "building": 0.356,
   "blocked": 0.131,
@@ -124,10 +132,11 @@
   "height": 1.0,
   "color": 33.1,
   "skyBright": 136,
-  "landscaping": 0.05
+  "landscaping": 0.05,
+  "year": 2026
  },
  {
-  "score": -3.815,
+  "score": -3.465,
   "file": "Bangkok_Thailand_Temple_(LDS_Church)_(2026)_-_IMG_01.jpg",
   "building": 0.283,
   "blocked": 0.296,
@@ -138,10 +147,11 @@
   "height": 0.781,
   "color": 28.4,
   "skyBright": 192,
-  "landscaping": 0.469
+  "landscaping": 0.469,
+  "year": 2026
  },
  {
-  "score": -4.024,
+  "score": -3.674,
   "file": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_71.jpg",
   "building": 0.581,
   "blocked": 0.05,
@@ -152,6 +162,22 @@
   "height": 1.0,
   "color": 16.0,
   "skyBright": 209,
-  "landscaping": 0.009
+  "landscaping": 0.009,
+  "year": 2025
+ },
+ {
+  "score": -5.006,
+  "file": "Wat_Kalayanamit_Woramahawiharn_Buddha_in_the_Palilai_posture_by_Don_Ramey_Logan.jpg",
+  "building": 0.838,
+  "blocked": 0.052,
+  "edge": 1.972,
+  "sky": 0.0,
+  "interior": 0.074,
+  "bright": 109,
+  "height": 0.948,
+  "color": 66.2,
+  "skyBright": 109,
+  "landscaping": 0.025,
+  "year": 2026
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.624,
+  "score": 0.224,
   "file": "Anchorage_Alaska_Temple_by_artchase.jpg",
   "building": 0.266,
   "blocked": 0.091,
@@ -13,7 +13,8 @@
   "skyBright": 193,
   "landscaping": 0.158,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2005
  },
  {
   "score": -3.758,
@@ -27,6 +28,7 @@
   "height": 0.811,
   "color": 24.1,
   "skyBright": 251,
-  "landscaping": 0.461
+  "landscaping": 0.461,
+  "year": 2005
  }
 ]

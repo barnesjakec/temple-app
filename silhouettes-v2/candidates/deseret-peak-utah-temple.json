@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.331,
+  "score": 1.619,
   "file": "11172022_DeseretPeakUtahTempleDroneDay-05.jpg",
   "building": 0.337,
   "blocked": 0.0,
@@ -11,10 +11,11 @@
   "height": 0.943,
   "color": 55.4,
   "skyBright": 134,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2022
  },
  {
-  "score": 0.376,
+  "score": 0.326,
   "file": "Deseret_Peak_Utah_Temple_outside_-_2024.jpg",
   "building": 0.312,
   "blocked": 0.017,
@@ -27,6 +28,7 @@
   "skyBright": 80,
   "landscaping": 0.033,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2024
  }
 ]

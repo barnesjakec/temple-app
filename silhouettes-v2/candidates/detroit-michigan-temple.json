@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.079,
+  "score": 0.177,
   "file": "Detroit_Michigan_Temple_(6).jpg",
   "building": 0.341,
   "blocked": 0.055,
@@ -11,10 +11,11 @@
   "height": 0.754,
   "color": 71.6,
   "skyBright": 147,
-  "landscaping": 0.23
+  "landscaping": 0.23,
+  "year": 2021
  },
  {
-  "score": -0.306,
+  "score": -0.05,
   "file": "Detroit_Michigan_Temple_(9).jpg",
   "building": 0.623,
   "blocked": 0.027,
@@ -25,10 +26,11 @@
   "height": 0.982,
   "color": 38.2,
   "skyBright": 116,
-  "landscaping": 0.07
+  "landscaping": 0.07,
+  "year": 2021
  },
  {
-  "score": -1.392,
+  "score": -1.136,
   "file": "Detroit_Michigan_Temple_(2).jpg",
   "building": 0.118,
   "blocked": 0.278,
@@ -39,10 +41,11 @@
   "height": 0.488,
   "color": 23.1,
   "skyBright": 195,
-  "landscaping": 0.617
+  "landscaping": 0.617,
+  "year": 2021
  },
  {
-  "score": -1.42,
+  "score": -1.164,
   "file": "Detroit_Michigan_Temple_(4).jpg",
   "building": 0.187,
   "blocked": 0.25,
@@ -53,7 +56,38 @@
   "height": 0.5,
   "color": 37.0,
   "skyBright": 173,
-  "landscaping": 0.512
+  "landscaping": 0.512,
+  "year": 2021
+ },
+ {
+  "score": -1.383,
+  "file": "Detroit_Michigan_Temple_(5)_1.jpg",
+  "building": 0.442,
+  "blocked": 0.254,
+  "edge": 0.592,
+  "sky": 0.397,
+  "interior": 0.0,
+  "bright": 127,
+  "height": 0.915,
+  "color": 45.0,
+  "skyBright": 152,
+  "landscaping": 0.331,
+  "year": 2021
+ },
+ {
+  "score": -1.494,
+  "file": "Detroit_Michigan_Temple_(1)-2.jpg",
+  "building": 0.066,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.925,
+  "interior": 0.0,
+  "bright": 42,
+  "height": 0.619,
+  "color": 23.5,
+  "skyBright": 38,
+  "landscaping": 0.0,
+  "year": 2021
  },
  {
   "score": -1.521,
@@ -68,24 +102,11 @@
   "color": 92.7,
   "skyBright": 69,
   "landscaping": 0.206,
-  "lead": true
+  "lead": true,
+  "year": 2008
  },
  {
-  "score": -1.75,
-  "file": "Detroit_Michigan_Temple_(1)-2.jpg",
-  "building": 0.066,
-  "blocked": 0.0,
-  "edge": 0.0,
-  "sky": 0.925,
-  "interior": 0.0,
-  "bright": 42,
-  "height": 0.619,
-  "color": 23.5,
-  "skyBright": 38,
-  "landscaping": 0.0
- },
- {
-  "score": -2.127,
+  "score": -1.933,
   "file": "Detroit_Michigan_Temple_(2)_1.jpg",
   "building": 0.138,
   "blocked": 0.26,
@@ -96,10 +117,11 @@
   "height": 0.477,
   "color": 30.7,
   "skyBright": 125,
-  "landscaping": 0.644
+  "landscaping": 0.644,
+  "year": 2019
  },
  {
-  "score": -2.302,
+  "score": -2.046,
   "file": "Detroit_Michigan_Temple_432.jpg",
   "building": 0.232,
   "blocked": 0.158,
@@ -110,10 +132,11 @@
   "height": 0.562,
   "color": 28.5,
   "skyBright": 60,
-  "landscaping": 0.428
+  "landscaping": 0.428,
+  "year": 2021
  },
  {
-  "score": -2.321,
+  "score": -2.065,
   "file": "Detroit_Michigan_Temple_(5).jpg",
   "building": 0.324,
   "blocked": 0.316,
@@ -124,10 +147,11 @@
   "height": 0.816,
   "color": 43.8,
   "skyBright": 153,
-  "landscaping": 0.678
+  "landscaping": 0.678,
+  "year": 2021
  },
  {
-  "score": -3.196,
+  "score": -2.94,
   "file": "Detroit_Michigan_Temple_(3).jpg",
   "building": 0.186,
   "blocked": 0.404,
@@ -138,10 +162,11 @@
   "height": 0.64,
   "color": 75.2,
   "skyBright": 77,
-  "landscaping": 0.515
+  "landscaping": 0.515,
+  "year": 2021
  },
  {
-  "score": -3.856,
+  "score": -3.6,
   "file": "Detroit_Michigan_Temple_(7).jpg",
   "building": 0.931,
   "blocked": 0.069,
@@ -152,10 +177,11 @@
   "height": 1.0,
   "color": 26.4,
   "skyBright": 130,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2021
  },
  {
-  "score": -4.732,
+  "score": -4.476,
   "file": "Detroit_Michigan_Temple_(1).jpg",
   "building": 0.302,
   "blocked": 0.351,
@@ -166,10 +192,11 @@
   "height": 0.794,
   "color": 26.5,
   "skyBright": 34,
-  "landscaping": 0.719
+  "landscaping": 0.719,
+  "year": 2021
  },
  {
-  "score": -6.08,
+  "score": -5.824,
   "file": "Detroit_Michigan_Temple_(8).jpg",
   "building": 0.214,
   "blocked": 0.358,
@@ -180,11 +207,13 @@
   "height": 0.664,
   "color": 36.4,
   "skyBright": 123,
-  "landscaping": 0.757
+  "landscaping": 0.757,
+  "year": 2021
  },
  {
-  "score": -8.85,
+  "score": -8.594,
   "file": "Detroit_Michigan_Temple_(10).jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2021
  }
 ]

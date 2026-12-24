@@ -1,20 +1,6 @@
 [
  {
-  "score": 0.292,
-  "file": "Boise,_ID,_USA_-_panoramio_(12).jpg",
-  "building": 0.093,
-  "blocked": 0.043,
-  "edge": 0.0,
-  "sky": 0.44,
-  "interior": 0.0,
-  "bright": 133,
-  "height": 0.575,
-  "color": 47.2,
-  "skyBright": 168,
-  "landscaping": 0.12
- },
- {
-  "score": 0.066,
+  "score": 0.166,
   "file": "Boise_temple_2_rotate_crop.jpeg",
   "building": 0.196,
   "blocked": 0.181,
@@ -27,35 +13,8 @@
   "skyBright": 112,
   "landscaping": 0.271,
   "lead": true,
-  "oldGood": true
- },
- {
-  "score": -0.283,
-  "file": "Boise,_ID,_USA_-_panoramio_(10).jpg",
-  "building": 0.112,
-  "blocked": 0.115,
-  "edge": 0.0,
-  "sky": 0.668,
-  "interior": 0.0,
-  "bright": 148,
-  "height": 0.674,
-  "color": 42.0,
-  "skyBright": 176,
-  "landscaping": 0.3
- },
- {
-  "score": -0.305,
-  "file": "Boise_Temple_-_panoramio.jpg",
-  "building": 0.038,
-  "blocked": 0.126,
-  "edge": 0.0,
-  "sky": 0.618,
-  "interior": 0.0,
-  "bright": 104,
-  "height": 0.363,
-  "color": 50.3,
-  "skyBright": 109,
-  "landscaping": 0.161
+  "oldGood": true,
+  "year": 2007
  },
  {
   "score": -0.325,
@@ -69,10 +28,11 @@
   "height": 0.405,
   "color": 76.1,
   "skyBright": 109,
-  "landscaping": 0.357
+  "landscaping": 0.357,
+  "year": 2007
  },
  {
-  "score": -0.9,
+  "score": -0.613,
   "file": "Boise_Idaho_Temple_entrance_view.jpg",
   "building": 0.074,
   "blocked": 0.188,
@@ -83,10 +43,11 @@
   "height": 0.496,
   "color": 47.3,
   "skyBright": 170,
-  "landscaping": 0.449
+  "landscaping": 0.449,
+  "year": 2022
  },
  {
-  "score": -1.06,
+  "score": -0.772,
   "file": "Boise_Idaho_Temple_side_view.jpg",
   "building": 0.105,
   "blocked": 0.237,
@@ -97,10 +58,11 @@
   "height": 0.387,
   "color": 39.7,
   "skyBright": 182,
-  "landscaping": 0.49
+  "landscaping": 0.49,
+  "year": 2022
  },
  {
-  "score": -1.723,
+  "score": -3.223,
   "file": "Boise_temple_1.jpeg",
   "building": 0.284,
   "blocked": 0.247,
@@ -111,24 +73,11 @@
   "height": 0.763,
   "color": 42.1,
   "skyBright": 193,
-  "landscaping": 0.636
+  "landscaping": 0.636,
+  "year": 2007
  },
  {
-  "score": -2.043,
-  "file": "Boise,_ID,_USA_-_panoramio_(11).jpg",
-  "building": 0.203,
-  "blocked": 0.181,
-  "edge": 0.496,
-  "sky": 0.286,
-  "interior": 0.0,
-  "bright": 132,
-  "height": 0.577,
-  "color": 39.7,
-  "skyBright": 224,
-  "landscaping": 0.493
- },
- {
-  "score": -2.438,
+  "score": -3.438,
   "file": "Boise_Idaho_Temple_roof_repair.jpg",
   "building": 0.255,
   "blocked": 0.397,
@@ -139,16 +88,19 @@
   "height": 0.728,
   "color": 19.8,
   "skyBright": 217,
-  "landscaping": 0.695
+  "landscaping": 0.695,
+  "year": 2024
  },
  {
-  "score": -9.0,
+  "score": -8.5,
   "file": "Boise_Idaho_Temple_crane.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2024
  },
  {
   "score": -9.0,
   "file": "BoiseTempleRd.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2004
  }
 ]

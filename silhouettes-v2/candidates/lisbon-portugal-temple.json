@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.586,
+  "score": 0.905,
   "file": "Templo_da_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_-_Lisboa_-_Portugal_(53414861773).jpg",
   "building": 0.251,
   "blocked": 0.145,
@@ -11,10 +11,11 @@
   "height": 0.79,
   "color": 105.5,
   "skyBright": 147,
-  "landscaping": 0.172
+  "landscaping": 0.172,
+  "year": 2023
  },
  {
-  "score": -0.336,
+  "score": -0.142,
   "file": "Lisbon_Portugal_Temple.jpg",
   "building": 0.093,
   "blocked": 0.227,
@@ -25,10 +26,11 @@
   "height": 0.507,
   "color": 53.9,
   "skyBright": 206,
-  "landscaping": 0.211
+  "landscaping": 0.211,
+  "year": 2019
  },
  {
-  "score": -0.603,
+  "score": -0.228,
   "file": "Overhead_view_of_Moscavide_and_Lisbon_Temple.jpg",
   "building": 0.322,
   "blocked": 0.06,
@@ -39,10 +41,11 @@
   "height": 0.549,
   "color": 53.9,
   "skyBright": 140,
-  "landscaping": 0.09
+  "landscaping": 0.09,
+  "year": 2020
  },
  {
-  "score": -0.907,
+  "score": -0.588,
   "file": "Templo_da_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_-_Lisboa_-_Portugal_(53413776112).jpg",
   "building": 0.026,
   "blocked": 0.218,
@@ -53,10 +56,11 @@
   "height": 0.435,
   "color": 112.5,
   "skyBright": 152,
-  "landscaping": 0.328
+  "landscaping": 0.328,
+  "year": 2023
  },
  {
-  "score": -1.199,
+  "score": -0.88,
   "file": "Templo_da_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_D\u00edas_-_Lisboa_-_Portugal_(53073146399).jpg",
   "building": 0.135,
   "blocked": 0.329,
@@ -67,10 +71,11 @@
   "height": 0.706,
   "color": 101.6,
   "skyBright": 154,
-  "landscaping": 0.512
+  "landscaping": 0.512,
+  "year": 2023
  },
  {
-  "score": -1.255,
+  "score": -0.936,
   "file": "Templo_da_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_D\u00edas_-_Lisboa_-_Portugal_(53072375317).jpg",
   "building": 0.046,
   "blocked": 0.211,
@@ -81,10 +86,11 @@
   "height": 0.204,
   "color": 141.9,
   "skyBright": 110,
-  "landscaping": 0.199
+  "landscaping": 0.199,
+  "year": 2023
  },
  {
-  "score": -2.641,
+  "score": -2.322,
   "file": "Templo_da_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_D\u00edas_-_Lisboa_-_Portugal_(53072375322).jpg",
   "building": 0.05,
   "blocked": 0.061,
@@ -95,6 +101,7 @@
   "height": 0.33,
   "color": 39.7,
   "skyBright": 52,
-  "landscaping": 0.14
+  "landscaping": 0.14,
+  "year": 2023
  }
 ]

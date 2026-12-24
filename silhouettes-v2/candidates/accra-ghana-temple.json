@@ -1,34 +1,6 @@
 [
  {
-  "score": 0.9,
-  "file": "Xtempleinside.jpg",
-  "building": 0.48,
-  "blocked": 0.003,
-  "edge": 0.129,
-  "sky": 0.243,
-  "interior": 0.0,
-  "bright": 154,
-  "height": 0.701,
-  "color": 19.3,
-  "skyBright": 210,
-  "landscaping": 0.001
- },
- {
-  "score": 0.782,
-  "file": "Xtyentsingwey.jpg",
-  "building": 0.133,
-  "blocked": 0.0,
-  "edge": 0.03,
-  "sky": 0.6,
-  "interior": 0.0,
-  "bright": 124,
-  "height": 0.541,
-  "color": 18.8,
-  "skyBright": 149,
-  "landscaping": 0.0
- },
- {
-  "score": 0.067,
+  "score": 0.354,
   "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
   "building": 0.094,
   "blocked": 0.137,
@@ -39,10 +11,11 @@
   "height": 0.56,
   "color": 24.8,
   "skyBright": 219,
-  "landscaping": 0.159
+  "landscaping": 0.159,
+  "year": 2022
  },
  {
-  "score": -0.039,
+  "score": 0.248,
   "file": "Church_of_the_Mommons_Accra_Ghana.jpg",
   "building": 0.178,
   "blocked": 0.086,
@@ -53,10 +26,26 @@
   "height": 0.72,
   "color": 35.0,
   "skyBright": 174,
-  "landscaping": 0.29
+  "landscaping": 0.29,
+  "year": 2022
  },
  {
-  "score": -2.032,
+  "score": -0.048,
+  "file": "Oxford1738.jpg",
+  "building": 0.272,
+  "blocked": 0.001,
+  "edge": 0.0,
+  "sky": 0.518,
+  "interior": 0.0,
+  "bright": 144,
+  "height": 0.552,
+  "color": 6.1,
+  "skyBright": 157,
+  "landscaping": 0.037,
+  "year": 2016
+ },
+ {
+  "score": -1.776,
   "file": "Iskcon_temple_in_ghana.jpg",
   "building": 0.588,
   "blocked": 0.039,
@@ -67,7 +56,8 @@
   "height": 0.909,
   "color": 90.0,
   "skyBright": 167,
-  "landscaping": 0.026
+  "landscaping": 0.026,
+  "year": 2021
  },
  {
   "score": -4.404,
@@ -82,7 +72,23 @@
   "color": 14.8,
   "skyBright": 4,
   "landscaping": 0.339,
-  "lead": true
+  "lead": true,
+  "year": 2007
+ },
+ {
+  "score": -4.578,
+  "file": "Xaccraghana.jpg",
+  "building": 0.639,
+  "blocked": 0.001,
+  "edge": 1.94,
+  "sky": 0.0,
+  "interior": 0.081,
+  "bright": 166,
+  "height": 1.0,
+  "color": 19.4,
+  "skyBright": 166,
+  "landscaping": 0.0,
+  "year": 2016
  },
  {
   "score": -4.673,
@@ -96,21 +102,23 @@
   "height": 0.192,
   "color": 18.8,
   "skyBright": 143,
-  "landscaping": 0.005
+  "landscaping": 0.005,
+  "year": 2007
  },
  {
-  "score": -4.828,
-  "file": "Xaccraghana.jpg",
-  "building": 0.639,
-  "blocked": 0.001,
-  "edge": 1.94,
-  "sky": 0.0,
-  "interior": 0.081,
-  "bright": 166,
+  "score": -4.95,
+  "file": "Xjavanese.jpg",
+  "building": 0.448,
+  "blocked": 0.0,
+  "edge": 2.0,
+  "sky": 0.007,
+  "interior": 0.538,
+  "bright": 162,
   "height": 1.0,
-  "color": 19.4,
-  "skyBright": 166,
-  "landscaping": 0.0
+  "color": 16.0,
+  "skyBright": 187,
+  "landscaping": 0.0,
+  "year": 2016
  },
  {
   "score": -5.27,
@@ -124,21 +132,8 @@
   "height": 0.931,
   "color": 23.8,
   "skyBright": 193,
-  "landscaping": 0.0
- },
- {
-  "score": -5.374,
-  "file": "Xtempleimages.jpg",
-  "building": 0.287,
-  "blocked": 0.05,
-  "edge": 1.996,
-  "sky": 0.0,
-  "interior": 0.68,
-  "bright": 163,
-  "height": 1.0,
-  "color": 19.0,
-  "skyBright": 163,
-  "landscaping": 0.009
+  "landscaping": 0.0,
+  "year": 2007
  },
  {
   "score": -5.467,
@@ -152,10 +147,26 @@
   "height": 0.885,
   "color": 39.5,
   "skyBright": 148,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2007
  },
  {
-  "score": -6.832,
+  "score": -6.454,
+  "file": "Xgreekpriests.jpg",
+  "building": 0.467,
+  "blocked": 0.001,
+  "edge": 2.0,
+  "sky": 0.001,
+  "interior": 0.526,
+  "bright": 160,
+  "height": 1.0,
+  "color": 7.5,
+  "skyBright": 174,
+  "landscaping": 0.0,
+  "year": 2016
+ },
+ {
+  "score": -6.582,
   "file": "Xamsterdam.jpg",
   "building": 0.432,
   "blocked": 0.028,
@@ -166,10 +177,11 @@
   "height": 1.0,
   "color": 10.0,
   "skyBright": 130,
-  "landscaping": 0.02
+  "landscaping": 0.02,
+  "year": 2016
  },
  {
-  "score": -6.943,
+  "score": -6.693,
   "file": "Xturks.jpg",
   "building": 0.483,
   "blocked": 0.08,
@@ -180,11 +192,13 @@
   "height": 1.0,
   "color": 6.0,
   "skyBright": 138,
-  "landscaping": 0.001
+  "landscaping": 0.001,
+  "year": 2016
  },
  {
   "score": -9.0,
   "file": "Cochin1729.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2007
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.724,
+  "score": 1.074,
   "file": "Auckland_New_Zealand_Temple_-_2025-03-10.jpg",
   "building": 0.263,
   "blocked": 0.067,
@@ -12,10 +12,11 @@
   "color": 75.3,
   "skyBright": 111,
   "landscaping": 0.092,
-  "lead": true
+  "lead": true,
+  "year": 2025
  },
  {
-  "score": -0.637,
+  "score": -0.287,
   "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Auckland_New_Zealand_Temple_IMG_6522.jpg",
   "building": 0.177,
   "blocked": 0.297,
@@ -26,10 +27,11 @@
   "height": 0.719,
   "color": 46.8,
   "skyBright": 171,
-  "landscaping": 0.4
+  "landscaping": 0.4,
+  "year": 2025
  },
  {
-  "score": -0.725,
+  "score": -0.375,
   "file": "Goodwood_Heights_2024_3_PA.jpg",
   "building": 0.128,
   "blocked": 0.055,
@@ -40,10 +42,11 @@
   "height": 0.648,
   "color": 18.1,
   "skyBright": 111,
-  "landscaping": 0.036
+  "landscaping": 0.036,
+  "year": 2024
  },
  {
-  "score": -1.654,
+  "score": -1.304,
   "file": "Goodwood_Heights_2024_2_PA.jpg",
   "building": 0.221,
   "blocked": 0.177,
@@ -54,10 +57,11 @@
   "height": 0.616,
   "color": 17.9,
   "skyBright": 115,
-  "landscaping": 0.293
+  "landscaping": 0.293,
+  "year": 2024
  },
  {
-  "score": -2.508,
+  "score": -2.158,
   "file": "Goodwood_Heights_2024_1_PA.jpg",
   "building": 0.537,
   "blocked": 0.172,
@@ -68,10 +72,11 @@
   "height": 0.859,
   "color": 15.3,
   "skyBright": 106,
-  "landscaping": 0.177
+  "landscaping": 0.177,
+  "year": 2024
  },
  {
-  "score": -3.05,
+  "score": -2.7,
   "file": "Goodwood_Heights_2024_4_PA.jpg",
   "building": 0.447,
   "blocked": 0.0,
@@ -82,6 +87,7 @@
   "height": 0.776,
   "color": 18.7,
   "skyBright": 116,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2024
  }
 ]

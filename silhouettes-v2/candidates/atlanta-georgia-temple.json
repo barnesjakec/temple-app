@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.545,
+  "score": 0.801,
   "file": "Atlanta_Georgia_Temple_1.jpg",
   "building": 0.174,
   "blocked": 0.047,
@@ -11,7 +11,23 @@
   "height": 0.669,
   "color": 42.4,
   "skyBright": 109,
-  "landscaping": 0.221
+  "landscaping": 0.221,
+  "year": 2021
+ },
+ {
+  "score": -0.891,
+  "file": "Atlanta_Georgia_Temple_33.jpg",
+  "building": 0.106,
+  "blocked": 0.291,
+  "edge": 0.0,
+  "sky": 0.667,
+  "interior": 0.0,
+  "bright": 134,
+  "height": 0.449,
+  "color": 43.3,
+  "skyBright": 155,
+  "landscaping": 0.482,
+  "year": 2021
  },
  {
   "score": -0.974,
@@ -26,24 +42,26 @@
   "color": 50.1,
   "skyBright": 218,
   "landscaping": 0.349,
-  "lead": true
+  "lead": true,
+  "year": 2007
  },
  {
-  "score": -1.147,
-  "file": "Atlanta_Georgia_Temple_33.jpg",
-  "building": 0.106,
-  "blocked": 0.291,
+  "score": -1.316,
+  "file": "Atlanta_Georgia_Temple_30.jpg",
+  "building": 0.046,
+  "blocked": 0.267,
   "edge": 0.0,
-  "sky": 0.667,
+  "sky": 0.674,
   "interior": 0.0,
-  "bright": 134,
-  "height": 0.449,
-  "color": 43.3,
-  "skyBright": 155,
-  "landscaping": 0.482
+  "bright": 136,
+  "height": 0.308,
+  "color": 50.9,
+  "skyBright": 159,
+  "landscaping": 0.425,
+  "year": 2021
  },
  {
-  "score": -2.241,
+  "score": -1.985,
   "file": "Atlanta_Georgia_Temple_10.jpg",
   "building": 0.047,
   "blocked": 0.166,
@@ -54,24 +72,41 @@
   "height": 0.16,
   "color": 37.6,
   "skyBright": 85,
-  "landscaping": 0.517
+  "landscaping": 0.517,
+  "year": 2021
  },
  {
-  "score": -2.474,
-  "file": "Atlanta_Georgia_Temple_14.jpg",
-  "building": 0.068,
-  "blocked": 0.103,
-  "edge": 0.0,
-  "sky": 0.516,
+  "score": -2.158,
+  "file": "Atlanta_Georgia_Temple_23.jpg",
+  "building": 0.072,
+  "blocked": 0.115,
+  "edge": 0.159,
+  "sky": 0.337,
   "interior": 0.0,
-  "bright": 68,
-  "height": 0.278,
-  "color": 75.6,
-  "skyBright": 87,
-  "landscaping": 0.575
+  "bright": 102,
+  "height": 0.225,
+  "color": 21.3,
+  "skyBright": 139,
+  "landscaping": 0.638,
+  "year": 2021
  },
  {
-  "score": -2.858,
+  "score": -2.465,
+  "file": "Atlanta_Georgia_Temple_26.jpg",
+  "building": 0.025,
+  "blocked": 0.03,
+  "edge": 0.491,
+  "sky": 0.031,
+  "interior": 0.0,
+  "bright": 104,
+  "height": 0.181,
+  "color": 85.6,
+  "skyBright": 174,
+  "landscaping": 0.254,
+  "year": 2021
+ },
+ {
+  "score": -2.602,
   "file": "Atlanta_Georgia_Temple_34.jpg",
   "building": 0.192,
   "blocked": 0.0,
@@ -82,10 +117,11 @@
   "height": 0.494,
   "color": 52.2,
   "skyBright": 58,
-  "landscaping": 0.109
+  "landscaping": 0.109,
+  "year": 2021
  },
  {
-  "score": -3.093,
+  "score": -2.837,
   "file": "Atlanta_Georgia_Temple_32.jpg",
   "building": 0.091,
   "blocked": 0.502,
@@ -96,10 +132,11 @@
   "height": 0.466,
   "color": 26.6,
   "skyBright": 200,
-  "landscaping": 0.836
+  "landscaping": 0.836,
+  "year": 2021
  },
  {
-  "score": -3.655,
+  "score": -3.399,
   "file": "Atlanta_Georgia_Temple_12.jpg",
   "building": 0.112,
   "blocked": 0.245,
@@ -110,49 +147,37 @@
   "height": 0.599,
   "color": 15.7,
   "skyBright": 31,
-  "landscaping": 0.552
+  "landscaping": 0.552,
+  "year": 2021
  },
  {
-  "score": -4.722,
-  "file": "Atlanta_Georgia_Temple_17.jpg",
-  "building": 0.029,
-  "blocked": 0.259,
-  "edge": 0.0,
-  "sky": 0.145,
-  "interior": 0.145,
-  "bright": 114,
-  "height": 0.17,
-  "color": 30.8,
-  "skyBright": 186,
-  "landscaping": 0.638
- },
- {
-  "score": -5.879,
-  "file": "Atlanta_Georgia_Temple_2.jpg",
-  "building": 0.028,
-  "blocked": 0.591,
-  "edge": 0.986,
-  "sky": 0.132,
-  "interior": 0.0,
-  "bright": 101,
-  "height": 0.297,
-  "color": 58.9,
-  "skyBright": 156,
-  "landscaping": 0.917
- },
- {
-  "score": -8.85,
+  "score": -8.594,
   "file": "Atlanta_Georgia_Temple_15.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2021
  },
  {
-  "score": -8.85,
+  "score": -8.594,
+  "file": "Atlanta_Georgia_Temple_6.jpg",
+  "why": "building too small",
+  "year": 2021
+ },
+ {
+  "score": -8.594,
   "file": "Atlanta_Georgia_Temple_21.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2021
  },
  {
-  "score": -8.85,
+  "score": -8.594,
+  "file": "Atlanta_Georgia_Temple_7.jpg",
+  "why": "building too small",
+  "year": 2021
+ },
+ {
+  "score": -8.594,
   "file": "Atlanta_Georgia_Temple_16.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2021
  }
 ]

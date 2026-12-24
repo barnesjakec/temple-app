@@ -1,6 +1,36 @@
 [
  {
-  "score": 0.999,
+  "score": 0.892,
+  "file": "Ft_Collins_Colorado_Temple.jpg",
+  "building": 0.243,
+  "blocked": 0.082,
+  "edge": 0.037,
+  "sky": 0.531,
+  "interior": 0.0,
+  "bright": 182,
+  "height": 0.61,
+  "color": 15.5,
+  "skyBright": 221,
+  "landscaping": 0.158,
+  "year": 2019
+ },
+ {
+  "score": 0.861,
+  "file": "Ft_Collins_Colorado_Temple_2.jpg",
+  "building": 0.244,
+  "blocked": 0.082,
+  "edge": 0.032,
+  "sky": 0.545,
+  "interior": 0.0,
+  "bright": 184,
+  "height": 0.607,
+  "color": 15.3,
+  "skyBright": 223,
+  "landscaping": 0.177,
+  "year": 2019
+ },
+ {
+  "score": 0.699,
   "file": "Fort_Collins_LDS_Temple.jpg",
   "building": 0.451,
   "blocked": 0.008,
@@ -13,52 +43,11 @@
   "skyBright": 102,
   "landscaping": 0.018,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2016
  },
  {
-  "score": 0.667,
-  "file": "Ft_Collins_Colorado_Temple_2.jpg",
-  "building": 0.244,
-  "blocked": 0.082,
-  "edge": 0.032,
-  "sky": 0.545,
-  "interior": 0.0,
-  "bright": 184,
-  "height": 0.607,
-  "color": 15.3,
-  "skyBright": 223,
-  "landscaping": 0.177
- },
- {
-  "score": 0.501,
-  "file": "Ft_Collins_Colorado_Temple_17.jpg",
-  "building": 0.133,
-  "blocked": 0.042,
-  "edge": 0.074,
-  "sky": 0.374,
-  "interior": 0.0,
-  "bright": 145,
-  "height": 0.435,
-  "color": 18.6,
-  "skyBright": 209,
-  "landscaping": 0.082
- },
- {
-  "score": 0.461,
-  "file": "Ft_Collins_Colorado_Temple_16.jpg",
-  "building": 0.12,
-  "blocked": 0.068,
-  "edge": 0.0,
-  "sky": 0.414,
-  "interior": 0.0,
-  "bright": 153,
-  "height": 0.44,
-  "color": 17.9,
-  "skyBright": 211,
-  "landscaping": 0.133
- },
- {
-  "score": 0.361,
+  "score": 0.555,
   "file": "Ft_Collins_Colorado_Temple_14.jpg",
   "building": 0.288,
   "blocked": 0.08,
@@ -69,10 +58,11 @@
   "height": 0.667,
   "color": 19.5,
   "skyBright": 238,
-  "landscaping": 0.339
+  "landscaping": 0.339,
+  "year": 2019
  },
  {
-  "score": 0.322,
+  "score": 0.516,
   "file": "Ft_Collins_Colorado_Temple_13.jpg",
   "building": 0.291,
   "blocked": 0.089,
@@ -83,24 +73,41 @@
   "height": 0.685,
   "color": 19.4,
   "skyBright": 235,
-  "landscaping": 0.344
+  "landscaping": 0.344,
+  "year": 2019
  },
  {
-  "score": -0.339,
-  "file": "Fort_Collins_LDS_Temple_2.jpg",
-  "building": 0.094,
-  "blocked": 0.173,
+  "score": 0.164,
+  "file": "Ft_Collins_Colorado_Temple_8.jpg",
+  "building": 0.28,
+  "blocked": 0.19,
   "edge": 0.0,
-  "sky": 0.386,
+  "sky": 0.606,
   "interior": 0.0,
-  "bright": 103,
-  "height": 0.464,
-  "color": 59.9,
-  "skyBright": 152,
-  "landscaping": 0.28
+  "bright": 192,
+  "height": 0.796,
+  "color": 18.7,
+  "skyBright": 224,
+  "landscaping": 0.364,
+  "year": 2019
  },
  {
-  "score": -0.403,
+  "score": -0.204,
+  "file": "Ft_Collins_Colorado_Temple_9.jpg",
+  "building": 0.294,
+  "blocked": 0.184,
+  "edge": 0.227,
+  "sky": 0.618,
+  "interior": 0.0,
+  "bright": 178,
+  "height": 0.628,
+  "color": 17.6,
+  "skyBright": 223,
+  "landscaping": 0.246,
+  "year": 2019
+ },
+ {
+  "score": -0.209,
   "file": "Ft_Collins_Colorado_Temple_10.jpg",
   "building": 0.142,
   "blocked": 0.0,
@@ -111,10 +118,11 @@
   "height": 0.586,
   "color": 13.2,
   "skyBright": 210,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2019
  },
  {
-  "score": -0.747,
+  "score": -0.553,
   "file": "Ft_Collins_Colorado_Temple_3.jpg",
   "building": 0.178,
   "blocked": 0.191,
@@ -125,10 +133,11 @@
   "height": 0.694,
   "color": 16.3,
   "skyBright": 238,
-  "landscaping": 0.494
+  "landscaping": 0.494,
+  "year": 2019
  },
  {
-  "score": -0.954,
+  "score": -0.76,
   "file": "Ft_Collins_Colorado_Temple_4.jpg",
   "building": 0.23,
   "blocked": 0.197,
@@ -139,10 +148,11 @@
   "height": 0.823,
   "color": 17.8,
   "skyBright": 231,
-  "landscaping": 0.497
+  "landscaping": 0.497,
+  "year": 2019
  },
  {
-  "score": -0.964,
+  "score": -0.77,
   "file": "Ft_Collins_Colorado_Temple_12.jpg",
   "building": 0.336,
   "blocked": 0.149,
@@ -153,24 +163,11 @@
   "height": 0.646,
   "color": 22.7,
   "skyBright": 234,
-  "landscaping": 0.395
+  "landscaping": 0.395,
+  "year": 2019
  },
  {
-  "score": -0.985,
-  "file": "Ft_Collins_Colorado_Temple_15.jpg",
-  "building": 0.13,
-  "blocked": 0.063,
-  "edge": 0.0,
-  "sky": 0.407,
-  "interior": 0.0,
-  "bright": 163,
-  "height": 0.437,
-  "color": 0.0,
-  "skyBright": 229,
-  "landscaping": 0.135
- },
- {
-  "score": -1.263,
+  "score": -1.069,
   "file": "Ft_Collins_Colorado_Temple_11.jpg",
   "building": 0.359,
   "blocked": 0.15,
@@ -181,20 +178,52 @@
   "height": 0.67,
   "color": 22.5,
   "skyBright": 233,
-  "landscaping": 0.31
+  "landscaping": 0.31,
+  "year": 2019
  },
  {
-  "score": -4.186,
-  "file": "Ft_Collins_Colorado_Temple_18.jpg",
-  "building": 0.114,
-  "blocked": 0.597,
+  "score": -1.842,
+  "file": "Ft_Collins_Colorado_Temple_7.jpg",
+  "building": 0.123,
+  "blocked": 0.348,
   "edge": 0.0,
-  "sky": 0.263,
+  "sky": 0.645,
   "interior": 0.0,
-  "bright": 166,
-  "height": 0.853,
-  "color": 0.0,
-  "skyBright": 242,
-  "landscaping": 0.745
+  "bright": 183,
+  "height": 0.565,
+  "color": 21.4,
+  "skyBright": 215,
+  "landscaping": 0.801,
+  "year": 2019
+ },
+ {
+  "score": -1.95,
+  "file": "Ft_Collins_Colorado_Temple_6.jpg",
+  "building": 0.152,
+  "blocked": 0.38,
+  "edge": 0.0,
+  "sky": 0.638,
+  "interior": 0.0,
+  "bright": 180,
+  "height": 0.643,
+  "color": 22.3,
+  "skyBright": 213,
+  "landscaping": 0.857,
+  "year": 2019
+ },
+ {
+  "score": -2.488,
+  "file": "Ft_Collins_Colorado_Temple_5.jpg",
+  "building": 0.144,
+  "blocked": 0.282,
+  "edge": 0.043,
+  "sky": 0.642,
+  "interior": 0.0,
+  "bright": 183,
+  "height": 0.658,
+  "color": 14.2,
+  "skyBright": 218,
+  "landscaping": 0.524,
+  "year": 2019
  }
 ]

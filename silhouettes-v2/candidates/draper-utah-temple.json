@@ -1,20 +1,6 @@
 [
  {
-  "score": 0.965,
-  "file": "Draper_Utah_Temple_Entrance.jpg",
-  "building": 0.185,
-  "blocked": 0.026,
-  "edge": 0.0,
-  "sky": 0.557,
-  "interior": 0.0,
-  "bright": 121,
-  "height": 0.672,
-  "color": 59.7,
-  "skyBright": 106,
-  "landscaping": 0.039
- },
- {
-  "score": 0.449,
+  "score": 0.73,
   "file": "Draper_Utah_Temple_(35081419543).jpg",
   "building": 0.267,
   "blocked": 0.126,
@@ -25,24 +11,26 @@
   "height": 0.763,
   "color": 60.0,
   "skyBright": 156,
-  "landscaping": 0.19
+  "landscaping": 0.19,
+  "year": 2017
  },
  {
-  "score": 0.333,
-  "file": "Draper_Utah_Temple,_Aged.jpg",
-  "building": 0.178,
-  "blocked": 0.0,
-  "edge": 0.243,
-  "sky": 0.437,
+  "score": 0.457,
+  "file": "Templo_de_Draper.JPG",
+  "building": 0.192,
+  "blocked": 0.099,
+  "edge": 0.0,
+  "sky": 0.632,
   "interior": 0.0,
-  "bright": 113,
-  "height": 0.69,
-  "color": 30.2,
-  "skyBright": 135,
-  "landscaping": 0.0
+  "bright": 141,
+  "height": 0.758,
+  "color": 22.1,
+  "skyBright": 173,
+  "landscaping": 0.204,
+  "year": 2011
  },
  {
-  "score": -0.024,
+  "score": -0.08,
   "file": "Draper_LDS_Temple.jpg",
   "building": 0.244,
   "blocked": 0.14,
@@ -54,24 +42,26 @@
   "color": 54.7,
   "skyBright": 159,
   "landscaping": 0.324,
-  "lead": true
+  "lead": true,
+  "year": 2011
  },
  {
-  "score": -0.161,
-  "file": "Draper_utah_Temple_in_March_2008.JPG",
-  "building": 0.143,
-  "blocked": 0.081,
-  "edge": 0.237,
-  "sky": 0.358,
+  "score": -0.178,
+  "file": "Utah_Draper_Temple.JPG",
+  "building": 0.258,
+  "blocked": 0.002,
+  "edge": 0.022,
+  "sky": 0.583,
   "interior": 0.0,
-  "bright": 160,
-  "height": 0.512,
-  "color": 19.2,
-  "skyBright": 235,
-  "landscaping": 0.062
+  "bright": 136,
+  "height": 0.804,
+  "color": 8.9,
+  "skyBright": 169,
+  "landscaping": 0.0,
+  "year": 2011
  },
  {
-  "score": -0.585,
+  "score": -0.304,
   "file": "Draper_Utah_Temple_(35721303412).jpg",
   "building": 0.336,
   "blocked": 0.247,
@@ -82,10 +72,26 @@
   "height": 0.816,
   "color": 57.4,
   "skyBright": 189,
-  "landscaping": 0.456
+  "landscaping": 0.456,
+  "year": 2017
  },
  {
-  "score": -1.177,
+  "score": -0.492,
+  "file": "Draper1.jpg",
+  "building": 0.152,
+  "blocked": 0.037,
+  "edge": 0.0,
+  "sky": 0.238,
+  "interior": 0.0,
+  "bright": 84,
+  "height": 0.627,
+  "color": 55.4,
+  "skyBright": 44,
+  "landscaping": 0.098,
+  "year": 2020
+ },
+ {
+  "score": -0.896,
   "file": "Draper_Utah_Temple_(35721341822).jpg",
   "building": 0.175,
   "blocked": 0.295,
@@ -96,38 +102,56 @@
   "height": 0.694,
   "color": 69.3,
   "skyBright": 143,
-  "landscaping": 0.555
+  "landscaping": 0.555,
+  "year": 2017
  },
  {
-  "score": -1.525,
-  "file": "Draper_Utah_Temple,_Dusk_2.jpg",
-  "building": 0.265,
-  "blocked": 0.0,
-  "edge": 0.431,
-  "sky": 0.194,
+  "score": -1.691,
+  "file": "Southeast_at_Mount_Timpanogos_on_FrontRunner,_Jul_16.jpg",
+  "building": 0.07,
+  "blocked": 0.003,
+  "edge": 0.492,
+  "sky": 0.351,
   "interior": 0.0,
-  "bright": 85,
-  "height": 0.479,
-  "color": 7.7,
-  "skyBright": 194,
-  "landscaping": 0.0
+  "bright": 141,
+  "height": 0.16,
+  "color": 35.9,
+  "skyBright": 166,
+  "landscaping": 0.007,
+  "year": 2016
  },
  {
-  "score": -1.845,
-  "file": "Draper_Utah_Temple,_Aged_with_Smoke.jpg",
-  "building": 0.124,
-  "blocked": 0.314,
+  "score": -2.36,
+  "file": "Draper2.jpg",
+  "building": 0.085,
+  "blocked": 0.129,
   "edge": 0.0,
-  "sky": 0.364,
-  "interior": 0.0,
-  "bright": 85,
-  "height": 0.678,
-  "color": 36.3,
-  "skyBright": 117,
-  "landscaping": 0.708
+  "sky": 0.0,
+  "interior": 0.001,
+  "bright": 104,
+  "height": 0.515,
+  "color": 12.9,
+  "skyBright": 104,
+  "landscaping": 0.004,
+  "year": 2020
  },
  {
-  "score": -2.908,
+  "score": -2.37,
+  "file": "Drapertemple.jpg",
+  "building": 0.199,
+  "blocked": 0.27,
+  "edge": 0.085,
+  "sky": 0.483,
+  "interior": 0.0,
+  "bright": 53,
+  "height": 0.796,
+  "color": 30.5,
+  "skyBright": 64,
+  "landscaping": 0.153,
+  "year": 2020
+ },
+ {
+  "score": -2.877,
   "file": "Draper_Temple.jpg",
   "building": 0.195,
   "blocked": 0.016,
@@ -138,10 +162,11 @@
   "height": 0.683,
   "color": 14.3,
   "skyBright": 1,
-  "landscaping": 0.018
+  "landscaping": 0.018,
+  "year": 2009
  },
  {
-  "score": -5.104,
+  "score": -4.823,
   "file": "Draper_Utah_Temple_(35051083664).jpg",
   "building": 0.845,
   "blocked": 0.034,
@@ -152,11 +177,7 @@
   "height": 1.0,
   "color": 29.8,
   "skyBright": 129,
-  "landscaping": 0.0
- },
- {
-  "score": -9.0,
-  "file": "Draper_Utah_Temple_site.jpg",
-  "why": "building too small"
+  "landscaping": 0.0,
+  "year": 2017
  }
 ]

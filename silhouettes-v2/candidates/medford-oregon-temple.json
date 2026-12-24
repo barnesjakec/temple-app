@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.539,
+  "score": 0.727,
   "file": "Foggy_Medford_temple.jpeg",
   "building": 0.12,
   "blocked": 0.008,
@@ -11,10 +11,11 @@
   "height": 0.41,
   "color": 24.9,
   "skyBright": 225,
-  "landscaping": 0.113
+  "landscaping": 0.113,
+  "year": 2014
  },
  {
-  "score": 0.532,
+  "score": 0.507,
   "file": "Rainy_Medford_Oregon_Temple.JPG",
   "building": 0.108,
   "blocked": 0.023,
@@ -25,10 +26,11 @@
   "height": 0.416,
   "color": 19.1,
   "skyBright": 210,
-  "landscaping": 0.013
+  "landscaping": 0.013,
+  "year": 2012
  },
  {
-  "score": -1.118,
+  "score": -0.931,
   "file": "Elk's_Temple,_Medford_-_DPLA_-_4dd1df6ae27550d2471b4eb79258e113.jpg",
   "building": 0.443,
   "blocked": 0.085,
@@ -39,10 +41,11 @@
   "height": 0.665,
   "color": 80.3,
   "skyBright": 72,
-  "landscaping": 0.076
+  "landscaping": 0.076,
+  "year": 2014
  },
  {
-  "score": -1.137,
+  "score": -0.95,
   "file": "Medford_temple_sun_clouds.jpeg",
   "building": 0.217,
   "blocked": 0.246,
@@ -53,10 +56,11 @@
   "height": 0.592,
   "color": 17.7,
   "skyBright": 197,
-  "landscaping": 0.503
+  "landscaping": 0.503,
+  "year": 2014
  },
  {
-  "score": -1.186,
+  "score": -0.998,
   "file": "Elk's_Temple,_Medford_-_DPLA_-_6ce80234bd533c58dec0857dee8eacaa.jpg",
   "building": 0.395,
   "blocked": 0.095,
@@ -67,7 +71,8 @@
   "height": 0.614,
   "color": 80.9,
   "skyBright": 68,
-  "landscaping": 0.104
+  "landscaping": 0.104,
+  "year": 2014
  },
  {
   "score": -1.315,
@@ -82,10 +87,11 @@
   "color": 33.0,
   "skyBright": 218,
   "landscaping": 0.368,
-  "lead": true
+  "lead": true,
+  "year": 2008
  },
  {
-  "score": -1.626,
+  "score": -1.651,
   "file": "Medford_OR_Temple.JPG",
   "building": 0.054,
   "blocked": 0.237,
@@ -96,10 +102,11 @@
   "height": 0.328,
   "color": 34.3,
   "skyBright": 183,
-  "landscaping": 0.529
+  "landscaping": 0.529,
+  "year": 2012
  },
  {
-  "score": -6.568,
+  "score": -7.718,
   "file": "Top_Engineering_Colleges_in_North_America.webp",
   "building": 0.232,
   "blocked": 0.004,
@@ -110,6 +117,7 @@
   "height": 0.582,
   "color": 1.6,
   "skyBright": 70,
-  "landscaping": 0.003
+  "landscaping": 0.003,
+  "year": 2025
  }
 ]

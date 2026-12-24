@@ -1,6 +1,21 @@
 [
  {
-  "score": -0.246,
+  "score": 0.793,
+  "file": "Jordan_River_Temple_distribution_center_(29317285888).jpg",
+  "building": 0.458,
+  "blocked": 0.028,
+  "edge": 0.235,
+  "sky": 0.197,
+  "interior": 0.0,
+  "bright": 117,
+  "height": 0.616,
+  "color": 44.8,
+  "skyBright": 184,
+  "landscaping": 0.012,
+  "year": 2018
+ },
+ {
+  "score": 0.067,
   "file": "Jordan_River_Temple_(28319466367).jpg",
   "building": 0.055,
   "blocked": 0.125,
@@ -11,24 +26,11 @@
   "height": 0.602,
   "color": 65.5,
   "skyBright": 182,
-  "landscaping": 0.167
+  "landscaping": 0.167,
+  "year": 2018
  },
  {
-  "score": -0.264,
-  "file": "Jordan_River_Temple_(29317310678).jpg",
-  "building": 0.329,
-  "blocked": 0.167,
-  "edge": 0.12,
-  "sky": 0.513,
-  "interior": 0.0,
-  "bright": 123,
-  "height": 0.852,
-  "color": 72.8,
-  "skyBright": 150,
-  "landscaping": 0.281
- },
- {
-  "score": -0.633,
+  "score": -0.321,
   "file": "Jordan_River_Temple_(43139186882).jpg",
   "building": 0.552,
   "blocked": 0.021,
@@ -39,10 +41,11 @@
   "height": 0.84,
   "color": 55.2,
   "skyBright": 179,
-  "landscaping": 0.17
+  "landscaping": 0.17,
+  "year": 2018
  },
  {
-  "score": -0.841,
+  "score": -0.553,
   "file": "11172022JordanUtahTempleDroneDay-15.jpg",
   "building": 0.082,
   "blocked": 0.038,
@@ -53,10 +56,11 @@
   "height": 0.53,
   "color": 38.3,
   "skyBright": 184,
-  "landscaping": 0.041
+  "landscaping": 0.041,
+  "year": 2022
  },
  {
-  "score": -1.423,
+  "score": -1.111,
   "file": "Jordan_River_Temple_(42470762654).jpg",
   "building": 0.195,
   "blocked": 0.109,
@@ -67,24 +71,56 @@
   "height": 0.716,
   "color": 65.6,
   "skyBright": 64,
-  "landscaping": 0.182
+  "landscaping": 0.182,
+  "year": 2018
  },
  {
-  "score": -1.559,
-  "file": "Jordan_River_Temple_3.jpg",
-  "building": 0.031,
-  "blocked": 0.179,
-  "edge": 0.0,
-  "sky": 0.447,
+  "score": -1.562,
+  "file": "Jordan_River_Temple_(41378329610).jpg",
+  "building": 0.412,
+  "blocked": 0.271,
+  "edge": 0.913,
+  "sky": 0.148,
   "interior": 0.0,
-  "bright": 80,
-  "height": 0.539,
-  "color": 49.8,
-  "skyBright": 128,
-  "landscaping": 0.585
+  "bright": 133,
+  "height": 0.763,
+  "color": 21.4,
+  "skyBright": 222,
+  "landscaping": 0.344,
+  "year": 2018
  },
  {
-  "score": -1.719,
+  "score": -1.809,
+  "file": "Jordan_River_Temple_(42284544535).jpg",
+  "building": 0.319,
+  "blocked": 0.246,
+  "edge": 0.047,
+  "sky": 0.531,
+  "interior": 0.0,
+  "bright": 98,
+  "height": 0.897,
+  "color": 57.2,
+  "skyBright": 59,
+  "landscaping": 0.418,
+  "year": 2018
+ },
+ {
+  "score": -2.031,
+  "file": "Jordan_River_Temple_fountain_(42284509985).jpg",
+  "building": 0.373,
+  "blocked": 0.103,
+  "edge": 0.102,
+  "sky": 0.303,
+  "interior": 0.018,
+  "bright": 133,
+  "height": 0.736,
+  "color": 58.1,
+  "skyBright": 152,
+  "landscaping": 0.347,
+  "year": 2018
+ },
+ {
+  "score": -2.119,
   "file": "Jordan_River_Temple_2.jpg",
   "building": 0.235,
   "blocked": 0.286,
@@ -97,38 +133,26 @@
   "skyBright": 79,
   "landscaping": 0.576,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2006
  },
  {
-  "score": -1.874,
-  "file": "Jordan_River_Temple_(41378329610).jpg",
-  "building": 0.412,
-  "blocked": 0.271,
-  "edge": 0.913,
-  "sky": 0.148,
+  "score": -2.459,
+  "file": "Jordanriveru.jpg",
+  "building": 0.107,
+  "blocked": 0.289,
+  "edge": 0.231,
+  "sky": 0.422,
   "interior": 0.0,
-  "bright": 133,
-  "height": 0.763,
-  "color": 21.4,
-  "skyBright": 222,
-  "landscaping": 0.344
+  "bright": 168,
+  "height": 0.553,
+  "color": 10.6,
+  "skyBright": 234,
+  "landscaping": 0.202,
+  "year": 2021
  },
  {
-  "score": -2.122,
-  "file": "Jordan_River_Temple_(42284544535).jpg",
-  "building": 0.319,
-  "blocked": 0.246,
-  "edge": 0.047,
-  "sky": 0.531,
-  "interior": 0.0,
-  "bright": 98,
-  "height": 0.897,
-  "color": 57.2,
-  "skyBright": 59,
-  "landscaping": 0.418
- },
- {
-  "score": -2.867,
+  "score": -2.554,
   "file": "Jordan_River_Temple_(42470749604).jpg",
   "building": 0.017,
   "blocked": 0.338,
@@ -139,10 +163,26 @@
   "height": 0.384,
   "color": 57.0,
   "skyBright": 196,
-  "landscaping": 0.868
+  "landscaping": 0.868,
+  "year": 2018
  },
  {
-  "score": -3.532,
+  "score": -2.561,
+  "file": "Jordanriver.jpg",
+  "building": 0.19,
+  "blocked": 0.026,
+  "edge": 0.0,
+  "sky": 0.39,
+  "interior": 0.0,
+  "bright": 59,
+  "height": 0.691,
+  "color": 13.9,
+  "skyBright": 67,
+  "landscaping": 0.008,
+  "year": 2020
+ },
+ {
+  "score": -3.244,
   "file": "11172022_JordanUtahTempleDroneDay-04.jpg",
   "building": 0.069,
   "blocked": 0.305,
@@ -153,20 +193,22 @@
   "height": 0.488,
   "color": 32.1,
   "skyBright": 195,
-  "landscaping": 0.703
+  "landscaping": 0.703,
+  "year": 2022
  },
  {
-  "score": -4.329,
-  "file": "Jordan_River_Temple_1.jpg",
-  "building": 0.196,
-  "blocked": 0.274,
-  "edge": 0.0,
-  "sky": 0.572,
-  "interior": 0.018,
-  "bright": 22,
-  "height": 0.445,
-  "color": 17.5,
-  "skyBright": 1,
-  "landscaping": 0.738
+  "score": -6.622,
+  "file": "Jordan_River_Temple_fountain_(29317304878).jpg",
+  "building": 0.386,
+  "blocked": 0.145,
+  "edge": 1.426,
+  "sky": 0.012,
+  "interior": 0.118,
+  "bright": 116,
+  "height": 0.479,
+  "color": 15.9,
+  "skyBright": 164,
+  "landscaping": 0.52,
+  "year": 2018
  }
 ]

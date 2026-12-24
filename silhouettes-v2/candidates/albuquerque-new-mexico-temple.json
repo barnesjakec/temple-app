@@ -11,7 +11,8 @@
   "height": 0.663,
   "color": 41.8,
   "skyBright": 100,
-  "landscaping": 0.071
+  "landscaping": 0.071,
+  "year": 2007
  },
  {
   "score": 0.412,
@@ -25,7 +26,8 @@
   "height": 0.527,
   "color": 19.2,
   "skyBright": 208,
-  "landscaping": 0.297
+  "landscaping": 0.297,
+  "year": 2008
  },
  {
   "score": 0.388,
@@ -39,7 +41,8 @@
   "height": 0.604,
   "color": 26.3,
   "skyBright": 131,
-  "landscaping": 0.204
+  "landscaping": 0.204,
+  "year": 2008
  },
  {
   "score": 0.27,
@@ -53,7 +56,8 @@
   "height": 0.774,
   "color": 34.2,
   "skyBright": 134,
-  "landscaping": 0.225
+  "landscaping": 0.225,
+  "year": 2008
  },
  {
   "score": 0.169,
@@ -67,23 +71,8 @@
   "height": 0.679,
   "color": 79.3,
   "skyBright": 93,
-  "landscaping": 0.188
- },
- {
-  "score": 0.092,
-  "file": "Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
-  "building": 0.454,
-  "blocked": 0.113,
-  "edge": 0.2,
-  "sky": 0.335,
-  "interior": 0.0,
-  "bright": 108,
-  "height": 0.708,
-  "color": 70.8,
-  "skyBright": 133,
-  "landscaping": 0.427,
-  "lead": true,
-  "oldGood": true
+  "landscaping": 0.188,
+  "year": 2008
  },
  {
   "score": 0.072,
@@ -97,7 +86,8 @@
   "height": 0.724,
   "color": 50.3,
   "skyBright": 202,
-  "landscaping": 0.288
+  "landscaping": 0.288,
+  "year": 2008
  },
  {
   "score": -0.074,
@@ -111,10 +101,28 @@
   "height": 0.753,
   "color": 29.8,
   "skyBright": 204,
-  "landscaping": 0.307
+  "landscaping": 0.307,
+  "year": 2008
  },
  {
-  "score": -0.486,
+  "score": -0.308,
+  "file": "Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
+  "building": 0.454,
+  "blocked": 0.113,
+  "edge": 0.2,
+  "sky": 0.335,
+  "interior": 0.0,
+  "bright": 108,
+  "height": 0.708,
+  "color": 70.8,
+  "skyBright": 133,
+  "landscaping": 0.427,
+  "lead": true,
+  "oldGood": true,
+  "year": 2007
+ },
+ {
+  "score": -0.511,
   "file": "Albuquerque_New_Mexico_Temple,_Albuquerque_NM.jpg",
   "building": 0.277,
   "blocked": 0.146,
@@ -125,7 +133,8 @@
   "height": 0.808,
   "color": 79.1,
   "skyBright": 100,
-  "landscaping": 0.217
+  "landscaping": 0.217,
+  "year": 2012
  },
  {
   "score": -0.734,
@@ -139,7 +148,8 @@
   "height": 0.589,
   "color": 0.0,
   "skyBright": 215,
-  "landscaping": 0.158
+  "landscaping": 0.158,
+  "year": 2008
  },
  {
   "score": -2.031,
@@ -153,7 +163,8 @@
   "height": 1.0,
   "color": 28.8,
   "skyBright": 122,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2008
  },
  {
   "score": -3.595,
@@ -167,6 +178,7 @@
   "height": 0.772,
   "color": 17.4,
   "skyBright": 117,
-  "landscaping": 0.118
+  "landscaping": 0.118,
+  "year": 2008
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.787,
+  "score": 1.068,
   "file": "Ramesses_II_and_the_god_Ptah,_from_the_Temple_of_Ptah_at_Memphis,_ca,_1250-24_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(1)_(35612989213).jpg",
   "building": 0.262,
   "blocked": 0.081,
@@ -11,10 +11,26 @@
   "height": 0.759,
   "color": 45.8,
   "skyBright": 172,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2017
  },
  {
-  "score": -1.158,
+  "score": 0.087,
+  "file": "C._W._Eckersberg,_Vesta_Temple_in_Rome,_1814-1816,0204NMK,_Nivaagaards_Malerisamling.jpg",
+  "building": 0.429,
+  "blocked": 0.009,
+  "edge": 0.498,
+  "sky": 0.312,
+  "interior": 0.0,
+  "bright": 163,
+  "height": 0.661,
+  "color": 62.4,
+  "skyBright": 200,
+  "landscaping": 0.002,
+  "year": 2018
+ },
+ {
+  "score": -0.877,
   "file": "A_king_and_a_ram-headed_god,_from_the_Temple_of_Isis_at_Behbeit_el-Hagar,_Ptolemaic_period,_ca._285-21_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(1)_(36376134656).jpg",
   "building": 0.254,
   "blocked": 0.002,
@@ -25,10 +41,11 @@
   "height": 1.0,
   "color": 19.2,
   "skyBright": 133,
-  "landscaping": 0.003
+  "landscaping": 0.003,
+  "year": 2017
  },
  {
-  "score": -3.233,
+  "score": -2.952,
   "file": "A_king_and_a_ram-headed_god,_from_the_Temple_of_Isis_at_Behbeit_el-Hagar,_Ptolemaic_period,_ca._285-21_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(2)_(36376126136).jpg",
   "building": 0.517,
   "blocked": 0.011,
@@ -39,10 +56,11 @@
   "height": 1.0,
   "color": 24.2,
   "skyBright": 150,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2017
  },
  {
-  "score": -5.2,
+  "score": -4.919,
   "file": "Hieronymus_Bosch,_Christ_Driving_the_Traders_from_the_Temple,_after_1570,_Statens_Museum_for_Kunst,_Copenhagen_(7)_(36009939160).jpg",
   "building": 0.375,
   "blocked": 0.0,
@@ -53,10 +71,11 @@
   "height": 0.997,
   "color": 53.0,
   "skyBright": 105,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2017
  },
  {
-  "score": -6.127,
+  "score": -5.846,
   "file": "Anubis,_from_the_Temple_of_Luxor,_ca._1403-1365_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(1)_(36024289930).jpg",
   "building": 0.718,
   "blocked": 0.245,
@@ -67,10 +86,11 @@
   "height": 1.0,
   "color": 6.1,
   "skyBright": 123,
-  "landscaping": 0.267
+  "landscaping": 0.267,
+  "year": 2017
  },
  {
-  "score": -6.228,
+  "score": -5.947,
   "file": "Hieronymus_Bosch,_Christ_Driving_the_Traders_from_the_Temple,_after_1570,_Statens_Museum_for_Kunst,_Copenhagen_(5)_(35571188414).jpg",
   "building": 0.311,
   "blocked": 0.193,
@@ -81,10 +101,11 @@
   "height": 1.0,
   "color": 45.1,
   "skyBright": 96,
-  "landscaping": 0.18
+  "landscaping": 0.18,
+  "year": 2017
  },
  {
-  "score": -6.416,
+  "score": -6.135,
   "file": "Hieronymus_Bosch,_Christ_Driving_the_Traders_from_the_Temple,_after_1570,_Statens_Museum_for_Kunst,_Copenhagen_(8)_(35571105084).jpg",
   "building": 0.62,
   "blocked": 0.287,
@@ -95,24 +116,11 @@
   "height": 1.0,
   "color": 56.6,
   "skyBright": 99,
-  "landscaping": 0.287
+  "landscaping": 0.287,
+  "year": 2017
  },
  {
-  "score": -6.45,
-  "file": "Goddess_Sekhmet_from_the_Temple_of_Mut_at_Luxor,_14th_century_BCE,_National_Museum,_Copenhagen_(36267315351).jpg",
-  "building": 0.615,
-  "blocked": 0.342,
-  "edge": 1.834,
-  "sky": 0.0,
-  "interior": 0.063,
-  "bright": 125,
-  "height": 1.0,
-  "color": 36.5,
-  "skyBright": 125,
-  "landscaping": 0.388
- },
- {
-  "score": -6.537,
+  "score": -6.256,
   "file": "Gebu,_Master_of_the_Royal_Treasury,_from_the_Temple_of_Karnak,_ca._1700_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(1)_(36284322061).jpg",
   "building": 0.483,
   "blocked": 0.516,
@@ -123,10 +131,11 @@
   "height": 1.0,
   "color": 24.9,
   "skyBright": 112,
-  "landscaping": 0.715
+  "landscaping": 0.715,
+  "year": 2017
  },
  {
-  "score": -6.638,
+  "score": -6.357,
   "file": "Gebu,_Master_of_the_Royal_Treasury,_from_the_Temple_of_Karnak,_ca._1700_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(2)_(36375945426).jpg",
   "building": 0.263,
   "blocked": 0.233,
@@ -137,10 +146,11 @@
   "height": 0.625,
   "color": 29.6,
   "skyBright": 112,
-  "landscaping": 0.287
+  "landscaping": 0.287,
+  "year": 2017
  },
  {
-  "score": -6.779,
+  "score": -6.498,
   "file": "Middle-aged_man,_from_the_Temple_of_Ptah_at_Memphis,_Ptolemaic_period,_3rd_cent._BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420952995).jpg",
   "building": 0.437,
   "blocked": 0.011,
@@ -151,10 +161,11 @@
   "height": 0.852,
   "color": 14.6,
   "skyBright": 123,
-  "landscaping": 0.019
+  "landscaping": 0.019,
+  "year": 2017
  },
  {
-  "score": -7.053,
+  "score": -6.772,
   "file": "Hieronymus_Bosch,_Christ_Driving_the_Traders_from_the_Temple,_after_1570,_Statens_Museum_for_Kunst,_Copenhagen_(6)_(35598613753).jpg",
   "building": 0.368,
   "blocked": 0.278,
@@ -165,10 +176,11 @@
   "height": 0.588,
   "color": 46.4,
   "skyBright": 106,
-  "landscaping": 0.408
+  "landscaping": 0.408,
+  "year": 2017
  },
  {
-  "score": -7.204,
+  "score": -6.923,
   "file": "Hieronymus_Bosch,_Christ_Driving_the_Traders_from_the_Temple,_after_1570,_Statens_Museum_for_Kunst,_Copenhagen_(9)_(36361645376).jpg",
   "building": 0.405,
   "blocked": 0.41,
@@ -179,10 +191,11 @@
   "height": 0.898,
   "color": 49.5,
   "skyBright": 109,
-  "landscaping": 0.309
+  "landscaping": 0.309,
+  "year": 2017
  },
  {
-  "score": -7.741,
+  "score": -7.46,
   "file": "Anubis,_from_the_Temple_of_Luxor,_ca._1403-1365_BCE,_Ny_Carlsberg_Glyptotek,_Copenhagen_(2)_(36024283320).jpg",
   "building": 0.589,
   "blocked": 0.378,
@@ -193,6 +206,7 @@
   "height": 1.0,
   "color": 9.2,
   "skyBright": 118,
-  "landscaping": 0.532
+  "landscaping": 0.532,
+  "year": 2017
  }
 ]

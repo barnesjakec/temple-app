@@ -11,23 +11,8 @@
   "height": 0.848,
   "color": 68.0,
   "skyBright": 142,
-  "landscaping": 0.041
- },
- {
-  "score": 0.099,
-  "file": "BismarkTemple7.jpg",
-  "building": 0.14,
-  "blocked": 0.251,
-  "edge": 0.0,
-  "sky": 0.519,
-  "interior": 0.0,
-  "bright": 131,
-  "height": 0.485,
-  "color": 65.8,
-  "skyBright": 148,
-  "landscaping": 0.354,
-  "lead": true,
-  "oldGood": true
+  "landscaping": 0.041,
+  "year": 2004
  },
  {
   "score": 0.065,
@@ -41,7 +26,25 @@
   "height": 0.315,
   "color": 68.1,
   "skyBright": 148,
-  "landscaping": 0.054
+  "landscaping": 0.054,
+  "year": 2004
+ },
+ {
+  "score": -0.301,
+  "file": "BismarkTemple7.jpg",
+  "building": 0.14,
+  "blocked": 0.251,
+  "edge": 0.0,
+  "sky": 0.519,
+  "interior": 0.0,
+  "bright": 131,
+  "height": 0.485,
+  "color": 65.8,
+  "skyBright": 148,
+  "landscaping": 0.354,
+  "lead": true,
+  "oldGood": true,
+  "year": 2004
  },
  {
   "score": -0.636,
@@ -55,7 +58,8 @@
   "height": 0.779,
   "color": 54.6,
   "skyBright": 157,
-  "landscaping": 0.358
+  "landscaping": 0.358,
+  "year": 2004
  },
  {
   "score": -0.707,
@@ -69,7 +73,8 @@
   "height": 0.216,
   "color": 67.3,
   "skyBright": 155,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2004
  },
  {
   "score": -1.497,
@@ -83,6 +88,7 @@
   "height": 0.472,
   "color": 64.6,
   "skyBright": 173,
-  "landscaping": 0.489
+  "landscaping": 0.489,
+  "year": 2004
  }
 ]

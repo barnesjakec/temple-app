@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.153,
+  "score": -0.24,
   "file": "Brisbane_Australia_Temple_exterior.jpg",
   "building": 0.154,
   "blocked": 0.173,
@@ -12,7 +12,8 @@
   "color": 50.2,
   "skyBright": 143,
   "landscaping": 0.289,
-  "lead": true
+  "lead": true,
+  "year": 2010
  },
  {
   "score": -1.783,
@@ -26,10 +27,11 @@
   "height": 0.781,
   "color": 72.6,
   "skyBright": 154,
-  "landscaping": 0.509
+  "landscaping": 0.509,
+  "year": 2007
  },
  {
-  "score": -2.144,
+  "score": -1.982,
   "file": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_03.jpg",
   "building": 0.122,
   "blocked": 0.325,
@@ -40,10 +42,11 @@
   "height": 0.475,
   "color": 40.4,
   "skyBright": 171,
-  "landscaping": 0.597
+  "landscaping": 0.597,
+  "year": 2018
  },
  {
-  "score": -2.555,
+  "score": -2.393,
   "file": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_02.jpg",
   "building": 0.265,
   "blocked": 0.275,
@@ -54,6 +57,7 @@
   "height": 0.635,
   "color": 25.5,
   "skyBright": 144,
-  "landscaping": 0.663
+  "landscaping": 0.663,
+  "year": 2018
  }
 ]

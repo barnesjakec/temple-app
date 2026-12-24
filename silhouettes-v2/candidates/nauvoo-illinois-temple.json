@@ -1,62 +1,51 @@
 [
  {
-  "score": 1.082,
-  "file": "Nauvoo_Illinois_Temple,_At_Dusk.jpg",
-  "building": 0.294,
-  "blocked": 0.03,
+  "score": 1.49,
+  "file": "Nauvoo_Temple01.jpg",
+  "building": 0.369,
+  "blocked": 0.007,
   "edge": 0.0,
-  "sky": 0.566,
+  "sky": 0.467,
   "interior": 0.0,
-  "bright": 178,
-  "height": 0.802,
-  "color": 42.6,
-  "skyBright": 213,
-  "landscaping": 0.051
+  "bright": 93,
+  "height": 0.731,
+  "color": 66.4,
+  "skyBright": 96,
+  "landscaping": 0.016,
+  "year": 2016
  },
  {
-  "score": -0.119,
-  "file": "Nauvoo_Illinois_Temple,_Looking_Up_in_Color.jpg",
-  "building": 0.558,
-  "blocked": 0.0,
-  "edge": 0.473,
-  "sky": 0.442,
-  "interior": 0.0,
-  "bright": 165,
-  "height": 0.958,
-  "color": 39.0,
-  "skyBright": 205,
-  "landscaping": 0.0
- },
- {
-  "score": -1.614,
-  "file": "Nauvoo_Illinois_Temple,_Looking_Up.jpg",
-  "building": 0.559,
-  "blocked": 0.0,
-  "edge": 0.471,
-  "sky": 0.441,
-  "interior": 0.0,
-  "bright": 168,
-  "height": 0.96,
-  "color": 0.0,
-  "skyBright": 214,
-  "landscaping": 0.0
- },
- {
-  "score": -1.629,
-  "file": "Nauvoo_Illinois_Temple_2008.jpg",
-  "building": 0.032,
-  "blocked": 0.138,
+  "score": 1.171,
+  "file": "Sunny_afternoon_view_of_Nauvoo_Illinois_Temple.jpg",
+  "building": 0.221,
+  "blocked": 0.041,
   "edge": 0.0,
-  "sky": 0.458,
+  "sky": 0.699,
   "interior": 0.0,
-  "bright": 128,
-  "height": 0.345,
-  "color": 30.2,
-  "skyBright": 176,
-  "landscaping": 0.576
+  "bright": 144,
+  "height": 0.825,
+  "color": 54.7,
+  "skyBright": 145,
+  "landscaping": 0.077,
+  "year": 2014
  },
  {
-  "score": -3.251,
+  "score": -2.777,
+  "file": "Nauvoo,_Illinois_Temple.jpg",
+  "building": 0.399,
+  "blocked": 0.261,
+  "edge": 0.988,
+  "sky": 0.382,
+  "interior": 0.0,
+  "bright": 110,
+  "height": 1.0,
+  "color": 45.1,
+  "skyBright": 177,
+  "landscaping": 0.123,
+  "year": 2018
+ },
+ {
+  "score": -4.776,
   "file": "LDS_Temple_(Nauvoo)_P6081225.JPG",
   "building": 0.491,
   "blocked": 0.232,
@@ -67,10 +56,26 @@
   "height": 0.707,
   "color": 19.8,
   "skyBright": 158,
-  "landscaping": 0.402
+  "landscaping": 0.402,
+  "year": 2012
  },
  {
-  "score": -4.069,
+  "score": -5.056,
+  "file": "Nauvoo_Temple_P6081227.jpg",
+  "building": 0.631,
+  "blocked": 0.16,
+  "edge": 2.0,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 167,
+  "height": 1.0,
+  "color": 13.7,
+  "skyBright": 167,
+  "landscaping": 0.0,
+  "year": 2012
+ },
+ {
+  "score": -5.594,
   "file": "LDS_Temple_(Nauvoo)_P6081219.JPG",
   "building": 0.619,
   "blocked": 0.101,
@@ -81,10 +86,11 @@
   "height": 0.789,
   "color": 13.6,
   "skyBright": 253,
-  "landscaping": 0.285
+  "landscaping": 0.285,
+  "year": 2012
  },
  {
-  "score": -4.284,
+  "score": -5.809,
   "file": "LDS_Temple_(Nauvoo)_P6081226.JPG",
   "building": 0.901,
   "blocked": 0.047,
@@ -95,16 +101,37 @@
   "height": 1.0,
   "color": 7.9,
   "skyBright": 138,
-  "landscaping": 0.171
+  "landscaping": 0.171,
+  "year": 2012
  },
  {
-  "score": -8.85,
+  "score": -8.875,
   "file": "Nauvoo_Temple_from_Iowa.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2012
  },
  {
-  "score": -8.85,
-  "file": "Nauvoo_Temple_P6081215.jpg",
-  "why": "building too small"
+  "score": -8.875,
+  "file": "Iowa_Landing_of_Mormon_Pioneer_Trail_P6071023.jpg",
+  "why": "building too small",
+  "year": 2012
+ },
+ {
+  "score": -8.875,
+  "file": "Navoo_Temple_P6070959.jpg",
+  "why": "building too small",
+  "year": 2012
+ },
+ {
+  "score": -8.875,
+  "file": "Navoo_Temple_P6070960.jpg",
+  "why": "building too small",
+  "year": 2012
+ },
+ {
+  "score": -8.875,
+  "file": "Navoo_Temple_P6071022.jpg",
+  "why": "building too small",
+  "year": 2012
  }
 ]

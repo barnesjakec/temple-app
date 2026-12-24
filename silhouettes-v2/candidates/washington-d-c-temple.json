@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.76,
+  "score": 1.047,
   "file": "Mormon_Temple_in_DC.jpeg",
   "building": 0.316,
   "blocked": 0.071,
@@ -11,10 +11,11 @@
   "height": 0.648,
   "color": 62.4,
   "skyBright": 158,
-  "landscaping": 0.191
+  "landscaping": 0.191,
+  "year": 2022
  },
  {
-  "score": 0.581,
+  "score": 0.625,
   "file": "Washington_D.C._Temple_At_Dusk.jpg",
   "building": 0.165,
   "blocked": 0.108,
@@ -27,24 +28,11 @@
   "skyBright": 142,
   "landscaping": 0.238,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2011
  },
  {
-  "score": 0.073,
-  "file": "Washington_DC_Temple.JPG",
-  "building": 0.285,
-  "blocked": 0.101,
-  "edge": 0.0,
-  "sky": 0.542,
-  "interior": 0.0,
-  "bright": 113,
-  "height": 0.675,
-  "color": 41.5,
-  "skyBright": 141,
-  "landscaping": 0.369
- },
- {
-  "score": 0.051,
+  "score": 0.245,
   "file": "Washington_Temple_renovation_2019.jpg",
   "building": 0.085,
   "blocked": 0.104,
@@ -55,7 +43,23 @@
   "height": 0.4,
   "color": 35.5,
   "skyBright": 200,
-  "landscaping": 0.189
+  "landscaping": 0.189,
+  "year": 2019
+ },
+ {
+  "score": -0.234,
+  "file": "DC_Mormon_Temple.jpg",
+  "building": 0.115,
+  "blocked": 0.238,
+  "edge": 0.0,
+  "sky": 0.377,
+  "interior": 0.0,
+  "bright": 132,
+  "height": 0.464,
+  "color": 19.1,
+  "skyBright": 203,
+  "landscaping": 0.337,
+  "year": 2025
  },
  {
   "score": -0.241,
@@ -69,10 +73,11 @@
   "height": 0.688,
   "color": 22.4,
   "skyBright": 112,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2008
  },
  {
-  "score": -0.541,
+  "score": -0.416,
   "file": "Washdctemplehighsmith13341u.jpg",
   "building": 0.18,
   "blocked": 0.199,
@@ -83,66 +88,41 @@
   "height": 0.549,
   "color": 78.1,
   "skyBright": 81,
-  "landscaping": 0.426
+  "landscaping": 0.426,
+  "year": 2012
  },
  {
-  "score": -0.734,
-  "file": "DC_Mormon_Temple.jpg",
-  "building": 0.115,
-  "blocked": 0.238,
-  "edge": 0.0,
-  "sky": 0.377,
+  "score": -0.825,
+  "file": "Surrender_Donald_(50569799903).jpg",
+  "building": 0.283,
+  "blocked": 0.098,
+  "edge": 0.64,
+  "sky": 0.233,
   "interior": 0.0,
-  "bright": 132,
-  "height": 0.464,
-  "color": 19.1,
-  "skyBright": 203,
-  "landscaping": 0.337
+  "bright": 129,
+  "height": 0.4,
+  "color": 32.9,
+  "skyBright": 218,
+  "landscaping": 0.264,
+  "year": 2020
  },
  {
-  "score": -2.045,
-  "file": "Washington_D.C._Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_located_along_the_Capital_Beltway_in_Kensington,_Maryland_LCCN2011631535.tif",
-  "building": 0.182,
-  "blocked": 0.212,
-  "edge": 0.0,
-  "sky": 0.428,
+  "score": -1.704,
+  "file": "Surrender_Dorothy_02.jpg",
+  "building": 0.025,
+  "blocked": 0.136,
+  "edge": 0.245,
+  "sky": 0.306,
   "interior": 0.0,
-  "bright": 70,
-  "height": 0.566,
-  "color": 52.3,
-  "skyBright": 77,
-  "landscaping": 0.414
+  "bright": 121,
+  "height": 0.141,
+  "color": 19.6,
+  "skyBright": 199,
+  "landscaping": 0.062,
+  "year": 2018
  },
  {
-  "score": -2.515,
-  "file": "Washington_Temple_1974.jpg",
-  "building": 0.165,
-  "blocked": 0.132,
-  "edge": 0.0,
-  "sky": 0.514,
-  "interior": 0.0,
-  "bright": 164,
-  "height": 0.56,
-  "color": 0.0,
-  "skyBright": 208,
-  "landscaping": 0.348
- },
- {
-  "score": -2.524,
-  "file": "DC-Temple-3.jpg",
-  "building": 0.041,
-  "blocked": 0.146,
-  "edge": 0.0,
-  "sky": 0.422,
-  "interior": 0.0,
-  "bright": 118,
-  "height": 0.202,
-  "color": 29.7,
-  "skyBright": 172,
-  "landscaping": 0.712
- },
- {
-  "score": -3.05,
+  "score": -2.925,
   "file": "Washdctemplehighsmithabove17320u.jpg",
   "building": 0.204,
   "blocked": 0.452,
@@ -153,11 +133,49 @@
   "height": 0.426,
   "color": 39.1,
   "skyBright": 240,
-  "landscaping": 0.771
+  "landscaping": 0.771,
+  "year": 2012
  },
  {
-  "score": -9.0,
-  "file": "Mormon_Temple_from_the_Beltway.jpg",
-  "why": "building too small"
+  "score": -3.107,
+  "file": "Surrender_Dorothy_01.jpg",
+  "building": 0.041,
+  "blocked": 0.0,
+  "edge": 0.418,
+  "sky": 0.246,
+  "interior": 0.0,
+  "bright": 119,
+  "height": 0.227,
+  "color": 14.8,
+  "skyBright": 200,
+  "landscaping": 0.0,
+  "year": 2018
+ },
+ {
+  "score": -5.813,
+  "file": "Mini_Surrender_Graffiti.jpg",
+  "building": 0.828,
+  "blocked": 0.171,
+  "edge": 2.0,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 106,
+  "height": 1.0,
+  "color": 8.7,
+  "skyBright": 106,
+  "landscaping": 0.0,
+  "year": 2007
+ },
+ {
+  "score": -8.688,
+  "file": "Surrender_Dorothy_03.jpg",
+  "why": "building too small",
+  "year": 2018
+ },
+ {
+  "score": -8.688,
+  "file": "Surrender_Dorothy_04.jpg",
+  "why": "building too small",
+  "year": 2018
  }
 ]

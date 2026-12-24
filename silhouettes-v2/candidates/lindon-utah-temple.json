@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.753,
+  "score": -0.466,
   "file": "11172022LindonUtahTempleDroneDay-04.jpg",
   "building": 0.065,
   "blocked": 0.0,
@@ -12,6 +12,19 @@
   "color": 29.0,
   "skyBright": 130,
   "landscaping": 0.0,
-  "lead": true
+  "lead": true,
+  "year": 2022
+ },
+ {
+  "score": -9.0,
+  "file": "Mount_Timpanogos_and_Utah_Valley,_Utah_(67181503).jpg",
+  "why": "building too small",
+  "year": 2004
+ },
+ {
+  "score": -9.0,
+  "file": "Mount_Timpanogos_and_Utah_Valley,_Utah_(73262881).jpg",
+  "why": "building too small",
+  "year": 2004
  }
 ]

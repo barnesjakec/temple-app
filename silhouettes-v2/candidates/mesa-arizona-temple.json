@@ -11,10 +11,11 @@
   "height": 0.608,
   "color": 37.9,
   "skyBright": 168,
-  "landscaping": 0.005
+  "landscaping": 0.005,
+  "year": 2008
  },
  {
-  "score": 0.033,
+  "score": 0.039,
   "file": "Mesa-Mesa_Arizona_Temple-1919.jpg",
   "building": 0.125,
   "blocked": 0.068,
@@ -25,7 +26,8 @@
   "height": 0.328,
   "color": 56.2,
   "skyBright": 158,
-  "landscaping": 0.113
+  "landscaping": 0.113,
+  "year": 2013
  },
  {
   "score": -0.406,
@@ -40,7 +42,8 @@
   "color": 24.6,
   "skyBright": 211,
   "landscaping": 0.381,
-  "lead": true
+  "lead": true,
+  "year": 2006
  },
  {
   "score": -0.721,
@@ -54,7 +57,23 @@
   "height": 0.885,
   "color": 40.0,
   "skyBright": 241,
-  "landscaping": 0.194
+  "landscaping": 0.194,
+  "year": 2008
+ },
+ {
+  "score": -1.273,
+  "file": "Mesapageantpanoramic.jpg",
+  "building": 0.139,
+  "blocked": 0.075,
+  "edge": 0.33,
+  "sky": 0.411,
+  "interior": 0.0,
+  "bright": 134,
+  "height": 0.352,
+  "color": 42.4,
+  "skyBright": 207,
+  "landscaping": 0.319,
+  "year": 2007
  },
  {
   "score": -2.166,
@@ -68,24 +87,11 @@
   "height": 0.567,
   "color": 7.6,
   "skyBright": 135,
-  "landscaping": 0.136
+  "landscaping": 0.136,
+  "year": 1921
  },
  {
-  "score": -2.19,
-  "file": "Mesa_Temple_-_panoramio.jpg",
-  "building": 0.14,
-  "blocked": 0.341,
-  "edge": 0.0,
-  "sky": 0.395,
-  "interior": 0.0,
-  "bright": 151,
-  "height": 0.438,
-  "color": 29.4,
-  "skyBright": 241,
-  "landscaping": 0.842
- },
- {
-  "score": -3.628,
+  "score": -4.872,
   "file": "CNR_5941-Nicole-Carson-Bonilla.jpg",
   "building": 0.203,
   "blocked": 0.0,
@@ -96,10 +102,11 @@
   "height": 0.518,
   "color": 36.1,
   "skyBright": 131,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2021
  },
  {
-  "score": -4.152,
+  "score": -5.652,
   "file": "2008-12-22-mesa-temple-reflec-66163.jpg",
   "building": 0.121,
   "blocked": 0.2,
@@ -110,6 +117,7 @@
   "height": 0.64,
   "color": 57.6,
   "skyBright": 26,
-  "landscaping": 0.147
+  "landscaping": 0.147,
+  "year": 2008
  }
 ]

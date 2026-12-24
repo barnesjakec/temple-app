@@ -1,0 +1,75 @@
+[
+ {
+  "score": 1.239,
+  "file": "Templet_i_Stockholm_2017d.jpg",
+  "building": 0.25,
+  "blocked": 0.064,
+  "edge": 0.0,
+  "sky": 0.326,
+  "interior": 0.0,
+  "bright": 144,
+  "height": 0.546,
+  "color": 42.2,
+  "skyBright": 203,
+  "landscaping": 0.06,
+  "year": 2017
+ },
+ {
+  "score": 0.084,
+  "file": "Templet_i_Stockholm_2017b.jpg",
+  "building": 0.05,
+  "blocked": 0.004,
+  "edge": 0.0,
+  "sky": 0.304,
+  "interior": 0.0,
+  "bright": 108,
+  "height": 0.228,
+  "color": 29.2,
+  "skyBright": 196,
+  "landscaping": 0.005,
+  "year": 2017
+ },
+ {
+  "score": -2.336,
+  "file": "Templet_i_Stockholm_2017a.jpg",
+  "building": 0.016,
+  "blocked": 0.109,
+  "edge": 0.0,
+  "sky": 0.289,
+  "interior": 0.0,
+  "bright": 118,
+  "height": 0.147,
+  "color": 31.3,
+  "skyBright": 221,
+  "landscaping": 0.661,
+  "lead": true,
+  "year": 2017
+ },
+ {
+  "score": -3.631,
+  "file": "Stockholm_Temple_guest_house.jpg",
+  "building": 0.538,
+  "blocked": 0.216,
+  "edge": 0.378,
+  "sky": 0.175,
+  "interior": 0.0,
+  "bright": 77,
+  "height": 0.864,
+  "color": 55.7,
+  "skyBright": 102,
+  "landscaping": 0.539,
+  "year": 2005
+ },
+ {
+  "score": -8.5,
+  "file": "Reconstruction_of_Stockholm_Sweden_Temple.jpg",
+  "why": "building too small",
+  "year": 2025
+ },
+ {
+  "score": -8.719,
+  "file": "Templet_i_Stockholm_2017c.jpg",
+  "why": "building too small",
+  "year": 2017
+ }
+]

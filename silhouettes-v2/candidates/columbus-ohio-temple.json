@@ -1,6 +1,36 @@
 [
  {
-  "score": 0.833,
+  "score": 0.773,
+  "file": "Guru_Nanak_Religious_Society-_Sikh_Temple_Columbus_Ohio_USA.jpg",
+  "building": 0.325,
+  "blocked": 0.064,
+  "edge": 0.175,
+  "sky": 0.212,
+  "interior": 0.0,
+  "bright": 144,
+  "height": 0.641,
+  "color": 35.6,
+  "skyBright": 210,
+  "landscaping": 0.086,
+  "year": 2021
+ },
+ {
+  "score": 0.61,
+  "file": "Sri_Lakshmi_Ganapathi_Temple_Columbus_Ohio_USA.jpg",
+  "building": 0.249,
+  "blocked": 0.058,
+  "edge": 0.112,
+  "sky": 0.319,
+  "interior": 0.0,
+  "bright": 148,
+  "height": 0.489,
+  "color": 54.0,
+  "skyBright": 192,
+  "landscaping": 0.234,
+  "year": 2021
+ },
+ {
+  "score": 0.564,
   "file": "Columbus_Ohio_Temple_2017.jpg",
   "building": 0.277,
   "blocked": 0.068,
@@ -13,7 +43,53 @@
   "skyBright": 127,
   "landscaping": 0.187,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2017
+ },
+ {
+  "score": 0.441,
+  "file": "Sai_Baba_Temple_Columbus_Ohio_USA.jpg",
+  "building": 0.386,
+  "blocked": 0.1,
+  "edge": 0.0,
+  "sky": 0.275,
+  "interior": 0.0,
+  "bright": 121,
+  "height": 0.615,
+  "color": 19.0,
+  "skyBright": 219,
+  "landscaping": 0.373,
+  "year": 2020
+ },
+ {
+  "score": 0.356,
+  "file": "Sri_Lakshmi_Ganapathi_Temple_Columbus_Ohio_USA_2022.jpg",
+  "building": 0.295,
+  "blocked": 0.008,
+  "edge": 0.45,
+  "sky": 0.358,
+  "interior": 0.0,
+  "bright": 122,
+  "height": 0.429,
+  "color": 81.8,
+  "skyBright": 135,
+  "landscaping": 0.002,
+  "year": 2022
+ },
+ {
+  "score": 0.181,
+  "file": "Sri_Sai_Baba_Temple,_Lewis_Center,_Ohio.jpg",
+  "building": 0.339,
+  "blocked": 0.154,
+  "edge": 0.0,
+  "sky": 0.357,
+  "interior": 0.0,
+  "bright": 128,
+  "height": 0.586,
+  "color": 41.9,
+  "skyBright": 202,
+  "landscaping": 0.438,
+  "year": 2022
  },
  {
   "score": -0.218,
@@ -27,7 +103,23 @@
   "height": 0.6,
   "color": 16.1,
   "skyBright": 232,
-  "landscaping": 0.399
+  "landscaping": 0.399,
+  "year": 2006
+ },
+ {
+  "score": -0.492,
+  "file": "Bharatiya_Hindu_Temple_Columbus_Ohio_USA.jpg",
+  "building": 0.209,
+  "blocked": 0.18,
+  "edge": 0.121,
+  "sky": 0.413,
+  "interior": 0.0,
+  "bright": 124,
+  "height": 0.456,
+  "color": 38.1,
+  "skyBright": 200,
+  "landscaping": 0.459,
+  "year": 2018
  },
  {
   "score": -0.753,
@@ -41,7 +133,23 @@
   "height": 0.523,
   "color": 25.3,
   "skyBright": 91,
-  "landscaping": 0.475
+  "landscaping": 0.475,
+  "year": 2006
+ },
+ {
+  "score": -0.885,
+  "file": "BAPS_Shri_Swaminarayan_Mandir_Columbus_Ohio_USA.jpg",
+  "building": 0.346,
+  "blocked": 0.219,
+  "edge": 0.301,
+  "sky": 0.272,
+  "interior": 0.0,
+  "bright": 126,
+  "height": 0.669,
+  "color": 23.5,
+  "skyBright": 229,
+  "landscaping": 0.4,
+  "year": 2020
  },
  {
   "score": -1.181,
@@ -55,6 +163,52 @@
   "height": 0.457,
   "color": 36.5,
   "skyBright": 188,
-  "landscaping": 0.516
+  "landscaping": 0.516,
+  "year": 2008
+ },
+ {
+  "score": -2.963,
+  "file": "Masonic_Temple_\u2014_Columbus,_Ohio.jpg",
+  "building": 0.649,
+  "blocked": 0.187,
+  "edge": 0.917,
+  "sky": 0.093,
+  "interior": 0.0,
+  "bright": 113,
+  "height": 0.907,
+  "color": 57.5,
+  "skyBright": 215,
+  "landscaping": 0.261,
+  "year": 2016
+ },
+ {
+  "score": -5.173,
+  "file": "Aladdin_Temple,_Columbus,_Ohio,_5-6-23_LCCN2016847661.jpg",
+  "building": 0.359,
+  "blocked": 0.151,
+  "edge": 0.663,
+  "sky": 0.262,
+  "interior": 0.0,
+  "bright": 138,
+  "height": 0.83,
+  "color": 0.0,
+  "skyBright": 186,
+  "landscaping": 0.168,
+  "year": 1923
+ },
+ {
+  "score": -6.12,
+  "file": "Birds_eye_view_of_Columbus,_Ohio_LOC_84690606.jpg",
+  "building": 0.137,
+  "blocked": 0.0,
+  "edge": 1.987,
+  "sky": 0.0,
+  "interior": 0.589,
+  "bright": 98,
+  "height": 0.186,
+  "color": 26.5,
+  "skyBright": 98,
+  "landscaping": 0.0,
+  "year": 2018
  }
 ]

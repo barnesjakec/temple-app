@@ -1,6 +1,21 @@
 [
  {
-  "score": 1.308,
+  "score": 1.572,
+  "file": "David_Roberts_-_Ruins_of_the_Eastern_Portico_of_the_Temple_of_Baalbec_-_1927.82_-_Cleveland_Museum_of_Art.tif",
+  "building": 0.322,
+  "blocked": 0.0,
+  "edge": 0.024,
+  "sky": 0.346,
+  "interior": 0.0,
+  "bright": 172,
+  "height": 0.601,
+  "color": 18.6,
+  "skyBright": 186,
+  "landscaping": 0.0,
+  "year": 2019
+ },
+ {
+  "score": 1.258,
   "file": "Cleveland_Ohio_Temple_2026-1.jpg",
   "building": 0.261,
   "blocked": 0.066,
@@ -13,10 +28,11 @@
   "skyBright": 110,
   "landscaping": 0.297,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2026
  },
  {
-  "score": 0.9,
+  "score": 1.25,
   "file": "Cleveland_Temple_east_1.jpg",
   "building": 0.313,
   "blocked": 0.046,
@@ -27,10 +43,11 @@
   "height": 0.824,
   "color": 83.8,
   "skyBright": 109,
-  "landscaping": 0.007
+  "landscaping": 0.007,
+  "year": 2026
  },
  {
-  "score": 0.361,
+  "score": 0.711,
   "file": "Cleveland_Temple_east_2.jpg",
   "building": 0.364,
   "blocked": 0.015,
@@ -41,10 +58,56 @@
   "height": 0.84,
   "color": 79.2,
   "skyBright": 114,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2026
  },
  {
-  "score": -0.25,
+  "score": 0.651,
+  "file": "David_Roberts_-_Circular_Temple_at_Baalbec_-_1927.130_-_Cleveland_Museum_of_Art.jpg",
+  "building": 0.112,
+  "blocked": 0.009,
+  "edge": 0.0,
+  "sky": 0.483,
+  "interior": 0.0,
+  "bright": 166,
+  "height": 0.282,
+  "color": 15.5,
+  "skyBright": 180,
+  "landscaping": 0.0,
+  "year": 2019
+ },
+ {
+  "score": 0.63,
+  "file": "The_Temple_-_Cleveland,_OH.jpg",
+  "building": 0.25,
+  "blocked": 0.1,
+  "edge": 0.105,
+  "sky": 0.47,
+  "interior": 0.0,
+  "bright": 172,
+  "height": 0.632,
+  "color": 32.6,
+  "skyBright": 226,
+  "landscaping": 0.16,
+  "year": 2019
+ },
+ {
+  "score": 0.6,
+  "file": "David_Roberts_-_Circular_Temple_at_Baalbec_-_1927.130_-_Cleveland_Museum_of_Art.tif",
+  "building": 0.097,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.478,
+  "interior": 0.0,
+  "bright": 166,
+  "height": 0.279,
+  "color": 15.3,
+  "skyBright": 180,
+  "landscaping": 0.0,
+  "year": 2019
+ },
+ {
+  "score": 0.1,
   "file": "Cleveland_Temple_aux_2026.jpg",
   "building": 0.165,
   "blocked": 0.079,
@@ -55,10 +118,11 @@
   "height": 0.288,
   "color": 62.1,
   "skyBright": 123,
-  "landscaping": 0.095
+  "landscaping": 0.095,
+  "year": 2026
  },
  {
-  "score": -0.53,
+  "score": -0.18,
   "file": "Cleveland_Temple_southwest.jpg",
   "building": 0.229,
   "blocked": 0.182,
@@ -69,10 +133,11 @@
   "height": 0.68,
   "color": 78.0,
   "skyBright": 137,
-  "landscaping": 0.52
+  "landscaping": 0.52,
+  "year": 2026
  },
  {
-  "score": -0.671,
+  "score": -0.321,
   "file": "Cleveland_Temple_southeast.jpg",
   "building": 0.317,
   "blocked": 0.317,
@@ -83,10 +148,11 @@
   "height": 0.883,
   "color": 77.8,
   "skyBright": 94,
-  "landscaping": 0.468
+  "landscaping": 0.468,
+  "year": 2026
  },
  {
-  "score": -1.027,
+  "score": -0.677,
   "file": "Cleveland_Ohio_Temple_west_2026.jpg",
   "building": 0.083,
   "blocked": 0.179,
@@ -97,6 +163,52 @@
   "height": 0.456,
   "color": 63.1,
   "skyBright": 142,
-  "landscaping": 0.526
+  "landscaping": 0.526,
+  "year": 2026
+ },
+ {
+  "score": -3.487,
+  "file": "Cleveland_Masonic_Lodge,_Midtown,_Cleveland,_OH_(28611277458).jpg",
+  "building": 1.0,
+  "blocked": 0.0,
+  "edge": 2.0,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 143,
+  "height": 1.0,
+  "color": 22.0,
+  "skyBright": 143,
+  "landscaping": 0.0,
+  "year": 2018
+ },
+ {
+  "score": -3.487,
+  "file": "Cleveland_Masonic_Lodge,_Midtown,_Cleveland,_OH_(28611281968).jpg",
+  "building": 0.767,
+  "blocked": 0.0,
+  "edge": 1.979,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 142,
+  "height": 0.776,
+  "color": 23.1,
+  "skyBright": 142,
+  "landscaping": 0.0,
+  "year": 2018
+ },
+ {
+  "score": -3.487,
+  "file": "Cleveland_Masonic_Lodge,_Midtown,_Cleveland,_OH_(28611279178).jpg",
+  "building": 0.989,
+  "blocked": 0.0,
+  "edge": 1.733,
+  "sky": 0.011,
+  "interior": 0.0,
+  "bright": 144,
+  "height": 1.0,
+  "color": 22.1,
+  "skyBright": 251,
+  "landscaping": 0.0,
+  "year": 2018
  }
 ]

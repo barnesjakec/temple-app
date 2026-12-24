@@ -11,7 +11,8 @@
   "height": 0.619,
   "color": 24.6,
   "skyBright": 117,
-  "landscaping": 0.283
+  "landscaping": 0.283,
+  "year": 2008
  },
  {
   "score": -0.621,
@@ -26,7 +27,8 @@
   "color": 37.2,
   "skyBright": 154,
   "landscaping": 0.35,
-  "lead": true
+  "lead": true,
+  "year": 2008
  },
  {
   "score": -1.658,
@@ -40,10 +42,11 @@
   "height": 0.669,
   "color": 39.4,
   "skyBright": 167,
-  "landscaping": 0.597
+  "landscaping": 0.597,
+  "year": 2006
  },
  {
-  "score": -2.12,
+  "score": -2.089,
   "file": "Nanaksar_Gurdwara_Edmonton.jpg",
   "building": 0.204,
   "blocked": 0.215,
@@ -54,6 +57,7 @@
   "height": 0.65,
   "color": 4.3,
   "skyBright": 207,
-  "landscaping": 0.481
+  "landscaping": 0.481,
+  "year": 2009
  }
 ]

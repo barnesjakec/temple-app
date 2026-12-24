@@ -1,0 +1,17 @@
+[
+ {
+  "score": 0.945,
+  "file": "Vancouver_Temple.jpg",
+  "building": 0.288,
+  "blocked": 0.022,
+  "edge": 0.029,
+  "sky": 0.438,
+  "interior": 0.0,
+  "bright": 120,
+  "height": 0.646,
+  "color": 66.2,
+  "skyBright": 115,
+  "landscaping": 0.093,
+  "year": 2009
+ }
+]

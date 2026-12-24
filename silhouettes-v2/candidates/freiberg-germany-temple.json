@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.597,
+  "score": 0.728,
   "file": "Freiberg-Temple.jpg",
   "building": 0.206,
   "blocked": 0.057,
@@ -11,10 +11,11 @@
   "height": 0.505,
   "color": 58.9,
   "skyBright": 151,
-  "landscaping": 0.093
+  "landscaping": 0.093,
+  "year": 2017
  },
  {
-  "score": -0.121,
+  "score": -0.09,
   "file": "20090523335DR_Freiberg_Mormonentempel.jpg",
   "building": 0.173,
   "blocked": 0.099,
@@ -25,7 +26,8 @@
   "height": 0.398,
   "color": 59.7,
   "skyBright": 181,
-  "landscaping": 0.302
+  "landscaping": 0.302,
+  "year": 2009
  },
  {
   "score": -0.14,
@@ -40,7 +42,8 @@
   "color": 63.0,
   "skyBright": 116,
   "landscaping": 0.325,
-  "lead": true
+  "lead": true,
+  "year": 2006
  },
  {
   "score": -0.61,
@@ -54,10 +57,11 @@
   "height": 0.84,
   "color": 28.2,
   "skyBright": 218,
-  "landscaping": 0.012
+  "landscaping": 0.012,
+  "year": 1985
  },
  {
-  "score": -1.258,
+  "score": -1.227,
   "file": "20090523330DR_Freiberg_Mormonentempel.jpg",
   "building": 0.103,
   "blocked": 0.25,
@@ -68,10 +72,11 @@
   "height": 0.534,
   "color": 58.9,
   "skyBright": 180,
-  "landscaping": 0.328
+  "landscaping": 0.328,
+  "year": 2009
  },
  {
-  "score": -1.33,
+  "score": -2.13,
   "file": "Bundesarchiv_Bild_183-1985-0617-304,_Freiberg,_Mormonen-Tempel.jpg",
   "building": 0.177,
   "blocked": 0.0,
@@ -82,10 +87,11 @@
   "height": 0.366,
   "color": 0.0,
   "skyBright": 153,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 1985
  },
  {
-  "score": -3.022,
+  "score": -3.047,
   "file": "33571-Freiberg-2012-Mehteilig-Br\u00fcck_&_Sohn_Kunstverlag.jpg",
   "building": 0.526,
   "blocked": 0.195,
@@ -96,11 +102,13 @@
   "height": 0.98,
   "color": 49.9,
   "skyBright": 175,
-  "landscaping": 0.235
+  "landscaping": 0.235,
+  "year": 2012
  },
  {
   "score": -9.8,
   "file": "19850611010NR_Freiberg_Mormonentempel.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 1985
  }
 ]

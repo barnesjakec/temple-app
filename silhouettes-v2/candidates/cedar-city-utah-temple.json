@@ -1,6 +1,6 @@
 [
  {
-  "score": -1.519,
+  "score": -1.238,
   "file": "Cedar_City_Pioneer_Day_Parade.jpg",
   "building": 0.239,
   "blocked": 0.15,
@@ -11,6 +11,19 @@
   "height": 0.504,
   "color": 55.1,
   "skyBright": 149,
-  "landscaping": 0.352
+  "landscaping": 0.352,
+  "year": 2017
+ },
+ {
+  "score": -9.0,
+  "file": "Mount_Timpanogos_and_Utah_Valley,_Utah_(67181503).jpg",
+  "why": "building too small",
+  "year": 2004
+ },
+ {
+  "score": -9.0,
+  "file": "Mount_Timpanogos_and_Utah_Valley,_Utah_(73262881).jpg",
+  "why": "building too small",
+  "year": 2004
  }
 ]

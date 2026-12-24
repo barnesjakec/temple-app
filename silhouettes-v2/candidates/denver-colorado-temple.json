@@ -1,6 +1,36 @@
 [
  {
-  "score": 0.652,
+  "score": 1.365,
+  "file": "Greeley_Masonic_Temple_(7940365792).jpg",
+  "building": 0.357,
+  "blocked": 0.001,
+  "edge": 0.0,
+  "sky": 0.274,
+  "interior": 0.0,
+  "bright": 149,
+  "height": 0.733,
+  "color": 29.7,
+  "skyBright": 240,
+  "landscaping": 0.023,
+  "year": 2012
+ },
+ {
+  "score": 0.748,
+  "file": "Colorado_Colleges.webp",
+  "building": 0.058,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.118,
+  "interior": 0.0,
+  "bright": 143,
+  "height": 0.362,
+  "color": 17.0,
+  "skyBright": 142,
+  "landscaping": 0.0,
+  "year": 2026
+ },
+ {
+  "score": 0.683,
   "file": "Denver_LDSTemple.JPG",
   "building": 0.1,
   "blocked": 0.004,
@@ -12,24 +42,11 @@
   "color": 80.8,
   "skyBright": 102,
   "landscaping": 0.036,
-  "lead": true
+  "lead": true,
+  "year": 2009
  },
  {
-  "score": 0.535,
-  "file": "Temple_Emanuel_Pearl.JPG",
-  "building": 0.389,
-  "blocked": 0.053,
-  "edge": 0.0,
-  "sky": 0.402,
-  "interior": 0.0,
-  "bright": 130,
-  "height": 0.848,
-  "color": 30.1,
-  "skyBright": 209,
-  "landscaping": 0.242
- },
- {
-  "score": 0.513,
+  "score": 0.638,
   "file": "Sanctuary_of_Temple_Emanuel,_Denver,_CO.jpg",
   "building": 0.265,
   "blocked": 0.132,
@@ -40,10 +57,26 @@
   "height": 0.58,
   "color": 71.7,
   "skyBright": 234,
-  "landscaping": 0.156
+  "landscaping": 0.156,
+  "year": 2012
  },
  {
-  "score": 0.362,
+  "score": 0.625,
+  "file": "Temple_on_16th_(5188606135).jpg",
+  "building": 0.349,
+  "blocked": 0.062,
+  "edge": 0.0,
+  "sky": 0.248,
+  "interior": 0.0,
+  "bright": 132,
+  "height": 0.629,
+  "color": 45.9,
+  "skyBright": 188,
+  "landscaping": 0.221,
+  "year": 2010
+ },
+ {
+  "score": 0.368,
   "file": "Temple_Sinai_(Denver,_Colorado).JPG",
   "building": 0.249,
   "blocked": 0.072,
@@ -54,66 +87,11 @@
   "height": 0.609,
   "color": 32.8,
   "skyBright": 195,
-  "landscaping": 0.13
+  "landscaping": 0.13,
+  "year": 2013
  },
  {
-  "score": 0.272,
-  "file": "TEMPLE_EMANUEL-2400_Curtis.JPG",
-  "building": 0.674,
-  "blocked": 0.0,
-  "edge": 0.343,
-  "sky": 0.292,
-  "interior": 0.0,
-  "bright": 147,
-  "height": 0.893,
-  "color": 29.0,
-  "skyBright": 246,
-  "landscaping": 0.0
- },
- {
-  "score": 0.271,
-  "file": "Denver_Colorado_Mormon_Temple_2.jpg",
-  "building": 0.17,
-  "blocked": 0.08,
-  "edge": 0.065,
-  "sky": 0.572,
-  "interior": 0.0,
-  "bright": 77,
-  "height": 0.687,
-  "color": 23.3,
-  "skyBright": 80,
-  "landscaping": 0.146
- },
- {
-  "score": 0.092,
-  "file": "Temple_Emanuel_Curtis.JPG",
-  "building": 0.606,
-  "blocked": 0.03,
-  "edge": 0.312,
-  "sky": 0.318,
-  "interior": 0.0,
-  "bright": 132,
-  "height": 0.909,
-  "color": 30.1,
-  "skyBright": 162,
-  "landscaping": 0.072
- },
- {
-  "score": -0.129,
-  "file": "Denver_Colorado_Mormon_Temple_1.jpg",
-  "building": 0.108,
-  "blocked": 0.177,
-  "edge": 0.0,
-  "sky": 0.714,
-  "interior": 0.0,
-  "bright": 104,
-  "height": 0.69,
-  "color": 27.9,
-  "skyBright": 106,
-  "landscaping": 0.157
- },
- {
-  "score": -0.538,
+  "score": -0.507,
   "file": "Denver_LDSTemple2.JPG",
   "building": 0.109,
   "blocked": 0.193,
@@ -124,10 +102,11 @@
   "height": 0.752,
   "color": 71.7,
   "skyBright": 97,
-  "landscaping": 0.302
+  "landscaping": 0.302,
+  "year": 2009
  },
  {
-  "score": -1.142,
+  "score": -0.923,
   "file": "Mimes_Mikki_Weber,_left,_and_Joseph_A._Temple_emote_in_the_mile-long_16th_Street_mainly_pedestrian_mall_in_downtown_Denver,_Colorado_LCCN2015633442.tif",
   "building": 0.123,
   "blocked": 0.051,
@@ -138,10 +117,26 @@
   "height": 0.452,
   "color": 45.9,
   "skyBright": 203,
-  "landscaping": 0.166
+  "landscaping": 0.166,
+  "year": 2015
  },
  {
-  "score": -3.915,
+  "score": -3.438,
+  "file": "Temple_Hoyne_Buell_Theatre_(5186028903).jpg",
+  "building": 0.605,
+  "blocked": 0.031,
+  "edge": 1.932,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 130,
+  "height": 0.664,
+  "color": 34.5,
+  "skyBright": 130,
+  "landscaping": 0.084,
+  "year": 2010
+ },
+ {
+  "score": -3.696,
   "file": "Mimes_Joseph_A._Temple_(upright)_and_Mikki_Weber_emote_in_the_mile-long_16th_Street_mainly_pedestrian_mall_in_downtown_Denver,_Colorado_LCCN2015633444.tif",
   "building": 0.115,
   "blocked": 0.008,
@@ -152,10 +147,11 @@
   "height": 0.506,
   "color": 43.1,
   "skyBright": 175,
-  "landscaping": 0.018
+  "landscaping": 0.018,
+  "year": 2015
  },
  {
-  "score": -4.159,
+  "score": -3.94,
   "file": "Mimes_Joseph_A._Temple_(the_\"strangler\")_and_Mikki_Weber_(the_\"stranglee\")_emote_in_the_mile-long_16th_Street_mainly_pedestrian_mall_in_downtown_Denver,_Colorado_LCCN2015633443.tif",
   "building": 0.107,
   "blocked": 0.028,
@@ -166,10 +162,11 @@
   "height": 0.473,
   "color": 48.0,
   "skyBright": 97,
-  "landscaping": 0.076
+  "landscaping": 0.076,
+  "year": 2015
  },
  {
-  "score": -4.53,
+  "score": -4.461,
   "file": "Masonic_Temple_Building_Denver_Arch.JPG",
   "building": 0.718,
   "blocked": 0.168,
@@ -180,6 +177,22 @@
   "height": 0.864,
   "color": 53.4,
   "skyBright": 107,
-  "landscaping": 0.391
+  "landscaping": 0.391,
+  "year": 2015
+ },
+ {
+  "score": -5.214,
+  "file": "Satya.WhatsApp_Image_2026-08-25_at_12.37.59_AM.jpg",
+  "building": 0.502,
+  "blocked": 0.166,
+  "edge": 1.322,
+  "sky": 0.0,
+  "interior": 0.297,
+  "bright": 120,
+  "height": 0.749,
+  "color": 44.1,
+  "skyBright": 120,
+  "landscaping": 0.006,
+  "year": 2026
  }
 ]

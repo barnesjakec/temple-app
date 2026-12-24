@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.03,
+  "score": 0.289,
   "file": "Bentonville_Arkansas_Temple_20230619_0926.jpg",
   "building": 0.082,
   "blocked": 0.093,
@@ -11,10 +11,11 @@
   "height": 0.392,
   "color": 77.2,
   "skyBright": 107,
-  "landscaping": 0.216
+  "landscaping": 0.216,
+  "year": 2023
  },
  {
-  "score": -0.18,
+  "score": 0.139,
   "file": "Bentonville_Arkansas_Temple_20230619_0927b.jpg",
   "building": 0.167,
   "blocked": 0.138,
@@ -25,10 +26,11 @@
   "height": 0.533,
   "color": 78.6,
   "skyBright": 103,
-  "landscaping": 0.391
+  "landscaping": 0.391,
+  "year": 2023
  },
  {
-  "score": -0.274,
+  "score": 0.045,
   "file": "Bentonville_Arkansas_Temple_20230619_0928.jpg",
   "building": 0.155,
   "blocked": 0.118,
@@ -39,10 +41,11 @@
   "height": 0.499,
   "color": 83.3,
   "skyBright": 97,
-  "landscaping": 0.43
+  "landscaping": 0.43,
+  "year": 2023
  },
  {
-  "score": -0.523,
+  "score": -0.604,
   "file": "Bentonville_Arkansas_Temple_20230619_0927.jpg",
   "building": 0.223,
   "blocked": 0.342,
@@ -55,6 +58,7 @@
   "skyBright": 123,
   "landscaping": 0.497,
   "lead": true,
-  "oldGood": true
+  "oldGood": true,
+  "year": 2023
  }
 ]

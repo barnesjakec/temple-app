@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.045,
+  "score": 1.145,
   "file": "MasonicLodge1_(1_of_1).jpg",
   "building": 0.249,
   "blocked": 0.003,
@@ -11,24 +11,11 @@
   "height": 0.511,
   "color": 53.9,
   "skyBright": 108,
-  "landscaping": 0.005
+  "landscaping": 0.005,
+  "year": 2016
  },
  {
-  "score": 0.843,
-  "file": "Masonic_Temple,_angle_1,_Henderson_Street,_Fort_Worth,_Texas_LCCN2017702986.tif",
-  "building": 0.39,
-  "blocked": 0.052,
-  "edge": 0.0,
-  "sky": 0.289,
-  "interior": 0.0,
-  "bright": 100,
-  "height": 0.643,
-  "color": 41.8,
-  "skyBright": 88,
-  "landscaping": 0.121
- },
- {
-  "score": 0.083,
+  "score": 0.058,
   "file": "The_Fort_Worth_Masonic_Temple,_designed_by_Wiley_G._Clarkson_and_built_in_1931,_sits_on_a_dominant_hillside_on_the_southwest_end_of_downtown_Fort_Worth,_Texas_LCCN2013650778.tif",
   "building": 0.39,
   "blocked": 0.121,
@@ -39,10 +26,11 @@
   "height": 0.82,
   "color": 57.4,
   "skyBright": 97,
-  "landscaping": 0.256
+  "landscaping": 0.256,
+  "year": 2012
  },
  {
-  "score": -0.207,
+  "score": 0.043,
   "file": "Fort_Worth_Masonic_Temple.jpg",
   "building": 0.628,
   "blocked": 0.066,
@@ -53,10 +41,11 @@
   "height": 0.932,
   "color": 15.7,
   "skyBright": 240,
-  "landscaping": 0.076
+  "landscaping": 0.076,
+  "year": 2016
  },
  {
-  "score": -0.447,
+  "score": -0.316,
   "file": "FortWorthMasonicLodge_(1_of_1).jpg",
   "building": 0.531,
   "blocked": 0.107,
@@ -67,20 +56,7 @@
   "height": 0.847,
   "color": 70.9,
   "skyBright": 106,
-  "landscaping": 0.171
- },
- {
-  "score": -3.094,
-  "file": "Texas_colleges_2.webp",
-  "building": 0.691,
-  "blocked": 0.011,
-  "edge": 1.992,
-  "sky": 0.003,
-  "interior": 0.001,
-  "bright": 141,
-  "height": 1.0,
-  "color": 41.5,
-  "skyBright": 143,
-  "landscaping": 0.0
+  "landscaping": 0.171,
+  "year": 2017
  }
 ]

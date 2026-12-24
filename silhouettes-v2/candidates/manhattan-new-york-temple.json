@@ -1,0 +1,32 @@
+[
+ {
+  "score": -2.708,
+  "file": "Manhattan_New_York_Temple_August_2022.jpg",
+  "building": 0.713,
+  "blocked": 0.11,
+  "edge": 0.882,
+  "sky": 0.199,
+  "interior": 0.0,
+  "bright": 111,
+  "height": 1.0,
+  "color": 43.4,
+  "skyBright": 122,
+  "landscaping": 0.326,
+  "year": 2022
+ },
+ {
+  "score": -3.188,
+  "file": "Manhattan_New_York_Temple.jpg",
+  "building": 0.623,
+  "blocked": 0.149,
+  "edge": 0.788,
+  "sky": 0.096,
+  "interior": 0.0,
+  "bright": 103,
+  "height": 0.96,
+  "color": 27.6,
+  "skyBright": 210,
+  "landscaping": 0.297,
+  "year": 2008
+ }
+]

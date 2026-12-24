@@ -1,6 +1,6 @@
 [
  {
-  "score": -2.173,
+  "score": -2.142,
   "file": "Gila_Valley_Temple_lightning_by_Dale_&_Janice_Holladay.jpg",
   "building": 0.038,
   "blocked": 0.0,
@@ -11,11 +11,13 @@
   "height": 0.212,
   "color": 15.6,
   "skyBright": 92,
-  "landscaping": 0.0
+  "landscaping": 0.0,
+  "year": 2009
  },
  {
-  "score": -9.0,
+  "score": -8.969,
   "file": "Gila_Valley_Temple_site.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2009
  }
 ]

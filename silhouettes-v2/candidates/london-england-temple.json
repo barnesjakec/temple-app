@@ -11,10 +11,11 @@
   "height": 0.894,
   "color": 13.3,
   "skyBright": 199,
-  "landscaping": 0.073
+  "landscaping": 0.073,
+  "year": 2008
  },
  {
-  "score": -1.713,
+  "score": -1.707,
   "file": "The_Church_of_Jesus_Christ_of_Latter_Day_Saints_-_geograph.org.uk_-_3691240.jpg",
   "building": 0.1,
   "blocked": 0.219,
@@ -25,7 +26,8 @@
   "height": 0.476,
   "color": 19.6,
   "skyBright": 207,
-  "landscaping": 0.387
+  "landscaping": 0.387,
+  "year": 2013
  },
  {
   "score": -1.876,
@@ -39,10 +41,11 @@
   "height": 0.907,
   "color": 8.9,
   "skyBright": 252,
-  "landscaping": 0.353
+  "landscaping": 0.353,
+  "year": 2008
  },
  {
-  "score": -2.119,
+  "score": -2.113,
   "file": "The_Church_of_Jesus_Christ_of_Latter_Day_Saints_-_geograph.org.uk_-_3691241.jpg",
   "building": 0.114,
   "blocked": 0.295,
@@ -53,6 +56,7 @@
   "height": 0.325,
   "color": 50.8,
   "skyBright": 241,
-  "landscaping": 0.704
+  "landscaping": 0.704,
+  "year": 2013
  }
 ]

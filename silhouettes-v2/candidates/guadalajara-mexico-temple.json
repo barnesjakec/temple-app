@@ -12,7 +12,8 @@
   "color": 15.4,
   "skyBright": 190,
   "landscaping": 0.255,
-  "lead": true
+  "lead": true,
+  "year": 2007
  },
  {
   "score": -2.607,
@@ -26,6 +27,7 @@
   "height": 0.795,
   "color": 12.7,
   "skyBright": 202,
-  "landscaping": 0.396
+  "landscaping": 0.396,
+  "year": 2007
  }
 ]

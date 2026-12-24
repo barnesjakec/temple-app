@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.289,
+  "score": 1.639,
   "file": "Frankfurt-Germany-Temple-msu-0888-0913.jpg",
   "building": 0.192,
   "blocked": 0.004,
@@ -11,10 +11,11 @@
   "height": 0.511,
   "color": 51.9,
   "skyBright": 164,
-  "landscaping": 0.008
+  "landscaping": 0.008,
+  "year": 2024
  },
  {
-  "score": 1.186,
+  "score": 1.536,
   "file": "Frankfurt-Germany-Temple-msu-1463-0845.jpg",
   "building": 0.418,
   "blocked": 0.001,
@@ -25,10 +26,11 @@
   "height": 0.901,
   "color": 68.1,
   "skyBright": 149,
-  "landscaping": 0.037
+  "landscaping": 0.037,
+  "year": 2024
  },
  {
-  "score": 0.768,
+  "score": 1.118,
   "file": "Frankfurt-Germany-Temple-msu-1463-0853.jpg",
   "building": 0.275,
   "blocked": 0.068,
@@ -39,10 +41,11 @@
   "height": 0.492,
   "color": 103.7,
   "skyBright": 136,
-  "landscaping": 0.122
+  "landscaping": 0.122,
+  "year": 2024
  },
  {
-  "score": 0.424,
+  "score": 0.774,
   "file": "Frankfurt-Germany-Temple-msu-1463-0859.jpg",
   "building": 0.166,
   "blocked": 0.022,
@@ -53,7 +56,8 @@
   "height": 0.285,
   "color": 99.8,
   "skyBright": 128,
-  "landscaping": 0.026
+  "landscaping": 0.026,
+  "year": 2024
  },
  {
   "score": -2.083,
@@ -67,7 +71,8 @@
   "height": 0.573,
   "color": 25.6,
   "skyBright": 191,
-  "landscaping": 0.594
+  "landscaping": 0.594,
+  "year": 2005
  },
  {
   "score": -2.932,
@@ -81,7 +86,8 @@
   "height": 0.88,
   "color": 24.5,
   "skyBright": 255,
-  "landscaping": 0.095
+  "landscaping": 0.095,
+  "year": 2007
  },
  {
   "score": -4.935,
@@ -95,6 +101,7 @@
   "height": 0.28,
   "color": 51.9,
   "skyBright": 228,
-  "landscaping": 0.541
+  "landscaping": 0.541,
+  "year": 2007
  }
 ]

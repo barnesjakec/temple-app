@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.34,
+  "score": 0.84,
   "file": "Columbia_River_Washington_Temple_edge.jpg",
   "building": 0.197,
   "blocked": 0.086,
@@ -11,24 +11,11 @@
   "height": 0.521,
   "color": 43.6,
   "skyBright": 175,
-  "landscaping": 0.239
+  "landscaping": 0.239,
+  "year": 2026
  },
  {
-  "score": -0.134,
-  "file": "Columbia_River_Washington_Temple_rear.jpg",
-  "building": 0.085,
-  "blocked": 0.065,
-  "edge": 0.0,
-  "sky": 0.418,
-  "interior": 0.0,
-  "bright": 132,
-  "height": 0.304,
-  "color": 23.0,
-  "skyBright": 209,
-  "landscaping": 0.096
- },
- {
-  "score": -0.434,
+  "score": 0.066,
   "file": "Columbia_River_Washington_Temple_from_parking_lot.jpg",
   "building": 0.207,
   "blocked": 0.187,
@@ -39,66 +26,26 @@
   "height": 0.727,
   "color": 59.6,
   "skyBright": 157,
-  "landscaping": 0.383
+  "landscaping": 0.383,
+  "year": 2026
  },
  {
-  "score": -0.588,
-  "file": "Columbia_River_Washington_Temple_front_view.jpg",
-  "building": 0.295,
-  "blocked": 0.185,
-  "edge": 0.203,
-  "sky": 0.573,
+  "score": -0.508,
+  "file": "Columbia_River_Washington_Temple_pathway.jpg",
+  "building": 0.21,
+  "blocked": 0.32,
+  "edge": 0.269,
+  "sky": 0.238,
   "interior": 0.0,
-  "bright": 143,
-  "height": 0.821,
-  "color": 21.3,
-  "skyBright": 181,
-  "landscaping": 0.289
+  "bright": 107,
+  "height": 0.713,
+  "color": 21.5,
+  "skyBright": 196,
+  "landscaping": 0.198,
+  "year": 2026
  },
  {
-  "score": -0.873,
-  "file": "Columbia_River_Temple_at_Kennewick,_Washington.jpg",
-  "building": 0.147,
-  "blocked": 0.177,
-  "edge": 0.06,
-  "sky": 0.631,
-  "interior": 0.0,
-  "bright": 132,
-  "height": 0.709,
-  "color": 65.4,
-  "skyBright": 141,
-  "landscaping": 0.453
- },
- {
-  "score": -0.929,
-  "file": "Columbia_River_Washington_Temple_2021.jpg",
-  "building": 0.249,
-  "blocked": 0.263,
-  "edge": 0.193,
-  "sky": 0.481,
-  "interior": 0.0,
-  "bright": 140,
-  "height": 0.765,
-  "color": 15.8,
-  "skyBright": 209,
-  "landscaping": 0.345
- },
- {
-  "score": -1.069,
-  "file": "Columbia_River_Washington_temple_front.jpg",
-  "building": 0.244,
-  "blocked": 0.332,
-  "edge": 0.046,
-  "sky": 0.563,
-  "interior": 0.0,
-  "bright": 116,
-  "height": 0.904,
-  "color": 59.0,
-  "skyBright": 122,
-  "landscaping": 0.493
- },
- {
-  "score": -1.142,
+  "score": -0.642,
   "file": "Columbia_River_Washington_Temple_side_ramp.jpg",
   "building": 0.234,
   "blocked": 0.261,
@@ -109,6 +56,30 @@
   "height": 0.814,
   "color": 27.4,
   "skyBright": 179,
-  "landscaping": 0.319
+  "landscaping": 0.319,
+  "year": 2026
+ },
+ {
+  "score": -2.946,
+  "file": "Columbia_river_temple.jpg",
+  "building": 0.226,
+  "blocked": 0.133,
+  "edge": 0.401,
+  "sky": 0.464,
+  "interior": 0.0,
+  "bright": 26,
+  "height": 0.496,
+  "color": 24.9,
+  "skyBright": 21,
+  "landscaping": 0.218,
+  "lead": true,
+  "oldGood": true,
+  "year": 2005
+ },
+ {
+  "score": -8.5,
+  "file": "Grupo_y_novia_en_el_templo_de_Columbia_River_Washington.jpg",
+  "why": "building too small",
+  "year": 2026
  }
 ]

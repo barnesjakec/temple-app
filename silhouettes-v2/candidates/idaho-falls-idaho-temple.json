@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.81,
+  "score": 1.06,
   "file": "Idaho_Falls_temple,_fall_2016.jpg",
   "building": 0.272,
   "blocked": 0.043,
@@ -11,10 +11,11 @@
   "height": 0.858,
   "color": 62.3,
   "skyBright": 145,
-  "landscaping": 0.045
+  "landscaping": 0.045,
+  "year": 2016
  },
  {
-  "score": 0.533,
+  "score": 0.783,
   "file": "Entrance_to_the_Idaho_Falls_temple,_fall_2016.jpg",
   "building": 0.393,
   "blocked": 0.021,
@@ -25,21 +26,8 @@
   "height": 0.918,
   "color": 57.5,
   "skyBright": 150,
-  "landscaping": 0.012
- },
- {
-  "score": 0.283,
-  "file": "Idaho_Falls_ID_-_\"Mormon\"_Temple_(NBY_430720).jpg",
-  "building": 0.191,
-  "blocked": 0.016,
-  "edge": 0.0,
-  "sky": 0.61,
-  "interior": 0.0,
-  "bright": 175,
-  "height": 0.704,
-  "color": 51.9,
-  "skyBright": 187,
-  "landscaping": 0.015
+  "landscaping": 0.012,
+  "year": 2016
  },
  {
   "score": -0.746,
@@ -53,7 +41,8 @@
   "height": 0.524,
   "color": 39.2,
   "skyBright": 139,
-  "landscaping": 0.301
+  "landscaping": 0.301,
+  "year": 2005
  },
  {
   "score": -0.867,
@@ -67,36 +56,88 @@
   "height": 0.674,
   "color": 61.7,
   "skyBright": 145,
-  "landscaping": 0.376
+  "landscaping": 0.376,
+  "year": 2006
  },
  {
-  "score": -8.85,
+  "score": -1.845,
+  "file": "TFTempleFar.jpg",
+  "building": 0.045,
+  "blocked": 0.338,
+  "edge": 0.0,
+  "sky": 0.472,
+  "interior": 0.0,
+  "bright": 144,
+  "height": 0.571,
+  "color": 44.6,
+  "skyBright": 220,
+  "landscaping": 0.479,
+  "year": 2004
+ },
+ {
+  "score": -2.553,
+  "file": "LDS_Temple_near_Snake_River.jpg",
+  "building": 0.056,
+  "blocked": 0.469,
+  "edge": 0.0,
+  "sky": 0.432,
+  "interior": 0.0,
+  "bright": 93,
+  "height": 0.677,
+  "color": 67.7,
+  "skyBright": 146,
+  "landscaping": 0.68,
+  "year": 2007
+ },
+ {
+  "score": -2.876,
+  "file": "TFTemple.jpg",
+  "building": 0.1,
+  "blocked": 0.102,
+  "edge": 0.0,
+  "sky": 0.439,
+  "interior": 0.0,
+  "bright": 27,
+  "height": 0.744,
+  "color": 28.4,
+  "skyBright": 6,
+  "landscaping": 0.342,
+  "year": 2009
+ },
+ {
+  "score": -8.656,
   "file": "Idaho_Falls_Idaho_Temple_sm865.jpg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2019
  },
  {
-  "score": -8.85,
+  "score": -8.719,
+  "file": "Idaho_Falls_Temple_1616.jpg",
+  "why": "building too small",
+  "year": 2017
+ },
+ {
+  "score": -8.719,
+  "file": "Idaho_Falls_Temple_1694.jpg",
+  "why": "building too small",
+  "year": 2017
+ },
+ {
+  "score": -8.812,
   "file": "IF_Falls_and_Temple.JPG",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2014
  },
  {
   "score": -9.0,
-  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(2).jpg",
-  "why": "building too small"
- },
- {
-  "score": -9.0,
-  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(3).jpg",
-  "why": "building too small"
- },
- {
-  "score": -9.0,
-  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(1).jpg",
-  "why": "building too small"
+  "file": "Idaho-Falls.jpg",
+  "why": "building too small",
+  "year": 2007
  },
  {
   "score": -9.0,
   "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
-  "why": "building too small"
+  "why": "building too small",
+  "year": 2007
  }
 ]

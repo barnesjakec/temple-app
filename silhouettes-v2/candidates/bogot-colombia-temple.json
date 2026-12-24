@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.361,
+  "score": 0.673,
   "file": "Templo_3_Bog_jul_2018.jpeg",
   "building": 0.291,
   "blocked": 0.079,
@@ -11,10 +11,11 @@
   "height": 0.804,
   "color": 19.3,
   "skyBright": 233,
-  "landscaping": 0.171
+  "landscaping": 0.171,
+  "year": 2018
  },
  {
-  "score": 0.247,
+  "score": 0.559,
   "file": "Templo_Sud_de_Bogot\u00e1_jul_2018_-_1.jpg",
   "building": 0.257,
   "blocked": 0.069,
@@ -25,10 +26,11 @@
   "height": 0.733,
   "color": 24.3,
   "skyBright": 221,
-  "landscaping": 0.208
+  "landscaping": 0.208,
+  "year": 2018
  },
  {
-  "score": -0.077,
+  "score": 0.235,
   "file": "Templo_Sud_de_Bogot\u00e1_jul_2018_-_4.jpg",
   "building": 0.229,
   "blocked": 0.223,
@@ -39,24 +41,11 @@
   "height": 0.675,
   "color": 24.2,
   "skyBright": 221,
-  "landscaping": 0.239
+  "landscaping": 0.239,
+  "year": 2018
  },
  {
-  "score": -0.183,
-  "file": "Iglesia_SUD_en_Bogot\u00e1_2.jpg",
-  "building": 0.211,
-  "blocked": 0.17,
-  "edge": 0.134,
-  "sky": 0.408,
-  "interior": 0.0,
-  "bright": 145,
-  "height": 0.723,
-  "color": 32.9,
-  "skyBright": 206,
-  "landscaping": 0.272
- },
- {
-  "score": -0.347,
+  "score": -0.034,
   "file": "Templo_Sud_de_Bogot\u00e1_jul_2018_-_2.jpg",
   "building": 0.235,
   "blocked": 0.143,
@@ -67,10 +56,26 @@
   "height": 0.696,
   "color": 29.6,
   "skyBright": 220,
-  "landscaping": 0.384
+  "landscaping": 0.384,
+  "year": 2018
  },
  {
-  "score": -0.559,
+  "score": -0.052,
+  "file": "Iglesia_SUD_en_Bogot\u00e1_2.jpg",
+  "building": 0.211,
+  "blocked": 0.17,
+  "edge": 0.134,
+  "sky": 0.408,
+  "interior": 0.0,
+  "bright": 145,
+  "height": 0.723,
+  "color": 32.9,
+  "skyBright": 206,
+  "landscaping": 0.272,
+  "year": 2017
+ },
+ {
+  "score": -0.247,
   "file": "Templo_Bogot\u00e1_jul_2018.jpeg",
   "building": 0.151,
   "blocked": 0.17,
@@ -81,10 +86,11 @@
   "height": 0.581,
   "color": 28.1,
   "skyBright": 201,
-  "landscaping": 0.414
+  "landscaping": 0.414,
+  "year": 2018
  },
  {
-  "score": -0.57,
+  "score": -0.439,
   "file": "Iglesia_SUD_en_Bogot\u00e1.jpg",
   "building": 0.184,
   "blocked": 0.299,
@@ -96,10 +102,11 @@
   "color": 33.9,
   "skyBright": 213,
   "landscaping": 0.339,
-  "lead": true
+  "lead": true,
+  "year": 2017
  },
  {
-  "score": -0.709,
+  "score": -0.546,
   "file": "Mormones_Iglesia_Bogot\u00e1_may_2018_-_2.jpeg",
   "building": 0.19,
   "blocked": 0.335,
@@ -110,10 +117,11 @@
   "height": 0.672,
   "color": 26.8,
   "skyBright": 214,
-  "landscaping": 0.383
+  "landscaping": 0.383,
+  "year": 2018
  },
  {
-  "score": -0.867,
+  "score": -0.704,
   "file": "Igle_Templo_Bt\u00e1.jpg",
   "building": 0.077,
   "blocked": 0.124,
@@ -124,7 +132,23 @@
   "height": 0.336,
   "color": 26.2,
   "skyBright": 229,
-  "landscaping": 0.415
+  "landscaping": 0.415,
+  "year": 2018
+ },
+ {
+  "score": -1.605,
+  "file": "Templo_2_Bogot\u00e1_jul_2018.jpeg",
+  "building": 0.088,
+  "blocked": 0.404,
+  "edge": 0.0,
+  "sky": 0.428,
+  "interior": 0.0,
+  "bright": 154,
+  "height": 0.539,
+  "color": 25.7,
+  "skyBright": 213,
+  "landscaping": 0.563,
+  "year": 2018
  },
  {
   "score": -1.89,
@@ -138,24 +162,11 @@
   "height": 0.753,
   "color": 18.3,
   "skyBright": 9,
-  "landscaping": 0.029
+  "landscaping": 0.029,
+  "year": 2006
  },
  {
-  "score": -1.918,
-  "file": "Templo_2_Bogot\u00e1_jul_2018.jpeg",
-  "building": 0.088,
-  "blocked": 0.404,
-  "edge": 0.0,
-  "sky": 0.428,
-  "interior": 0.0,
-  "bright": 154,
-  "height": 0.539,
-  "color": 25.7,
-  "skyBright": 213,
-  "landscaping": 0.563
- },
- {
-  "score": -2.566,
+  "score": -2.253,
   "file": "Templo_Sud_de_Bogot\u00e1_jul_2018_-_3.jpg",
   "building": 0.042,
   "blocked": 0.365,
@@ -166,10 +177,11 @@
   "height": 0.427,
   "color": 34.6,
   "skyBright": 210,
-  "landscaping": 0.785
+  "landscaping": 0.785,
+  "year": 2018
  },
  {
-  "score": -3.036,
+  "score": -2.905,
   "file": "Iglesia_SUD_en_Bogot\u00e1_3.jpg",
   "building": 0.064,
   "blocked": 0.578,
@@ -180,10 +192,11 @@
   "height": 0.681,
   "color": 27.5,
   "skyBright": 214,
-  "landscaping": 0.817
+  "landscaping": 0.817,
+  "year": 2017
  },
  {
-  "score": -4.381,
+  "score": -4.069,
   "file": "En_la_calle_Bogot\u00e1_may_2018_-_4.jpg",
   "building": 0.19,
   "blocked": 0.402,
@@ -194,6 +207,7 @@
   "height": 0.6,
   "color": 23.0,
   "skyBright": 47,
-  "landscaping": 0.63
+  "landscaping": 0.63,
+  "year": 2018
  }
 ]

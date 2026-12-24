@@ -1,13 +1,173 @@
-68 silhouettes
+201 silhouettes
+Detail photos: 164 changed, 37 kept
+Newest usable photo older than 2022 or undated: 134
+  Aba Nigeria Temple (2005)
+  Adelaide Australia Temple (2009)
+  Albuquerque New Mexico Temple (2008)
+  Anchorage Alaska Temple (2005)
+  Anchorage Alaska Temple (New) (2005)
+  Asunción Paraguay Temple (2014)
+  Atlanta Georgia Temple (2021)
+  Baton Rouge Louisiana Temple (2009)
+  Belo Horizonte Brazil Temple (2008)
+  Bern Switzerland Temple (2018)
+  Billings Montana Temple (2004)
+  Birmingham Alabama Temple (2010)
+  Bismarck North Dakota Temple (2004)
+  Bogotá Colombia Temple (2018)
+  Boise Idaho Temple (2007)
+  Boston Massachusetts Temple (2017)
+  Bountiful Utah Temple (2008)
+  Brasília Brazil Temple (2020)
+  Brigham City Utah Temple (2011)
+  Brisbane Australia Temple (2010)
+  Calgary Alberta Temple (2021)
+  Campinas Brazil Temple (2018)
+  Caracas Venezuela Temple (2007)
+  Casper Wyoming Temple (2012)
+  Cedar City Utah Temple (2017)
+  Chicago Illinois Temple (2013)
+  Ciudad Juárez Mexico Temple (2019)
+  Cochabamba Bolivia Temple (2019)
+  Cody Wyoming Temple (2016)
+  Copenhagen Denmark Temple (2017)
+  Curitiba Brazil Temple (2016)
+  Dallas Texas Temple (2009)
+  Davao Philippines Temple (2015)
+  Denver Colorado Temple (2012)
+  Detroit Michigan Temple (2021)
+  Draper Utah Temple (2017)
+  Durban South Africa Temple (1988)
+  Edmonton Alberta Temple (2008)
+  Fort Collins Colorado Temple (2019)
+  Fort Lauderdale Florida Temple (2016)
+  Fort Worth Texas Temple (2016)
+  Fortaleza Brazil Temple (2019)
+  Freiberg Germany Temple (2017)
+  Fresno California Temple (2007)
+  Gila Valley Arizona Temple (2009)
+  Gilbert Arizona Temple (2014)
+  Guadalajara Mexico Temple (2007)
+  Guatemala City Guatemala Temple (2015)
+  Guayaquil Ecuador Temple (2006)
+  Hartford Connecticut Temple (2013)
+  Helsinki Finland Temple (2007)
+  Idaho Falls Idaho Temple (2016)
+  Indianapolis Indiana Temple (2019)
+  Jordan River Utah Temple (2018)
+  Kansas City Missouri Temple (2011)
+  Knoxville Tennessee Temple (2014)
+  Kona Hawaii Temple (2010)
+  Kyiv Ukraine Temple (2018)
+  Laie Hawaii Temple (2016)
+  Las Vegas Nevada Temple (2013)
+  Lima Peru Temple (1987)
+  Logan Utah Temple (2016)
+  London England Temple (2008)
+  Los Angeles California Temple (2008)
+  Louisville Kentucky Temple (2012)
+  Lubbock Texas Temple (2007)
+  Madrid Spain Temple (2014)
+  Manaus Brazil Temple (2020)
+  Medford Oregon Temple (2014)
+  Melbourne Australia Temple (2013)
+  Mendoza Argentina Temple (2017)
+  Meridian Idaho Temple (2018)
+  Mesa Arizona Temple (2008)
+  Miraflores Guatemala City Guatemala Temple (2011)
+  Monterrey Mexico Temple (2019)
+  Monticello Utah Temple (2007)
+  Mount Timpanogos Utah Temple (2006)
+  Mérida Mexico Temple (2020)
+  Nairobi Kenya Temple (2013)
+  Nauvoo Illinois Temple (2016)
+  Newport Beach California Temple (2008)
+  Oakland California Temple (2017)
+  Oaxaca Mexico Temple (2013)
+  Oquirrh Mountain Utah Temple (2021)
+  Orlando Florida Temple (2008)
+  Palmyra New York Temple (2012)
+  Papeete Tahiti Temple (2019)
+  Paris France Temple (2017)
+  Payson Utah Temple (2020)
+  Perth Australia Temple (2010)
+  Philadelphia Pennsylvania Temple (2019)
+  Phoenix Arizona Temple (2014)
+  Pittsburgh Pennsylvania Temple (2021)
+  Port Moresby Papua New Guinea Temple (1975)
+  Port-au-Prince Haiti Temple (2010)
+  Portland Oregon Temple (2013)
+  Preston England Temple (2005)
+  Puebla Mexico Temple (2016)
+  Quetzaltenango Guatemala Temple (2015)
+  Raleigh North Carolina Temple (2021)
+  Regina Saskatchewan Temple (2021)
+  Reno Nevada Temple (2008)
+  Rexburg Idaho Temple (2009)
+  Richmond Virginia Temple (2011)
+  Rio de Janeiro Brazil Temple (2021)
+  Rome Italy Temple (2013)
+  Sacramento California Temple (2010)
+  Salt Lake Temple (2018)
+  Salvador Brazil Temple (2017)
+  San Antonio Texas Temple (2007)
+  San Diego California Temple (2019)
+  San Luis Potosí Mexico Temple (2018)
+  San Salvador El Salvador Temple (2013)
+  Santo Domingo Dominican Republic Temple (2003)
+  Seattle Washington Temple (2009)
+  Seoul Korea Temple (2019)
+  Snowflake Arizona Temple (2005)
+  St. Louis Missouri Temple (2018)
+  St. Paul Minnesota Temple (2018)
+  Star Valley Wyoming Temple (2016)
+  Stockholm Sweden Temple (2017)
+  Suva Fiji Temple (2007)
+  Tegucigalpa Honduras Temple (2011)
+  The Hague Netherlands Temple (2017)
+  Tokyo Japan Temple (2021)
+  Toronto Ontario Temple (2007)
+  Torreón Mexico Temple (2013)
+  Trujillo Peru Temple (2007)
+  Tuxtla Gutiérrez Mexico Temple (2011)
+  Twin Falls Idaho Temple (2016)
+  Urdaneta Philippines Temple (2019)
+  Vancouver British Columbia Temple (2009)
+  Vernal Utah Temple (2017)
+  Winter Quarters Nebraska Temple (2006)
+Skipped: Apia Samoa Temple: no usable free photo
+Skipped: Cobán Guatemala Temple: no usable free photo
+Skipped: Colonia Juárez Chihuahua Mexico Temple: no usable free photo
+Skipped: Farmington New Mexico Temple: no usable free photo
+Skipped: Harare Zimbabwe Temple: no usable free photo
+Skipped: Johannesburg South Africa Temple: no usable free photo
+Skipped: Kinshasa Democratic Republic of the Congo Temple: no usable free photo
+Skipped: Montevideo Uruguay Temple: no usable free photo
+Skipped: Okinawa Japan Temple: no usable free photo
+Skipped: Praia Cape Verde Temple: no usable free photo
+Skipped: San Juan Puerto Rico Temple: no usable free photo
+Skipped: Tampico Mexico Temple: no usable free photo
 Skipped: Alabang Philippines Temple: no usable free photo
 Skipped: Arequipa Peru Temple: no usable free photo
-Skipped: Boston Massachusetts Temple: no usable free photo
 Skipped: Concepción Chile Temple: no usable free photo
 Skipped: Córdoba Argentina Temple: no usable free photo
 Skipped: Feather River California Temple: no usable free photo
 Skipped: Hermosillo Sonora Mexico Temple: no usable free photo
 Skipped: Lima Peru Los Olivos Temple: no usable free photo
+Skipped: Panama City Panama Temple: no usable free photo
+Skipped: Phnom Penh Cambodia Temple: no usable free photo
+Skipped: Pocatello Idaho Temple: no usable free photo
+Skipped: Salta Argentina Temple: no usable free photo
+Skipped: Villahermosa Mexico Temple: no usable free photo
 Skipped: Antofagasta Chile Temple: no usable free photo
 Skipped: Barranquilla Colombia Temple: no usable free photo
 Skipped: Belém Brazil Temple: no usable free photo
-Skipped: Ephraim Utah Temple: no usable free photo
+Skipped: Managua Nicaragua Temple: no usable free photo
+Skipped: Montpelier Idaho Temple: no usable free photo
+Skipped: Nuku'alofa Tonga Temple: no usable free photo
+Skipped: Pago Pago American Samoa Temple: no usable free photo
+Skipped: Recife Brazil Temple: no usable free photo
+Skipped: San José Costa Rica Temple: no usable free photo
+Skipped: San Pedro Sula Honduras Temple: no usable free photo
+Skipped: Veracruz Mexico Temple: no usable free photo
+Skipped: Yorba Linda California Temple: no usable free photo
