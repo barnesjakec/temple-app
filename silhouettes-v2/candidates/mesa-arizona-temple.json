@@ -1,0 +1,103 @@
+[
+ {
+  "score": 1.117,
+  "file": "Arizona_Temple_at_Mesa_(Mormon_settlement_in_Arizona,_1921).jpg",
+  "building": 0.285,
+  "blocked": 0.061,
+  "edge": 0.0,
+  "sky": 0.48,
+  "interior": 0.0,
+  "bright": 122
+ },
+ {
+  "score": 0.869,
+  "file": "Mesa_Arizona_Temple.jpg",
+  "building": 0.126,
+  "blocked": 0.001,
+  "edge": 0.0,
+  "sky": 0.461,
+  "interior": 0.0,
+  "bright": 114
+ },
+ {
+  "score": 0.597,
+  "file": "Mesa_Temple.jpg",
+  "building": 0.191,
+  "blocked": 0.19,
+  "edge": 0.0,
+  "sky": 0.288,
+  "interior": 0.0,
+  "bright": 118,
+  "lead": true
+ },
+ {
+  "score": 0.498,
+  "file": "Mesa-Mesa_Arizona_Temple-1919.jpg",
+  "building": 0.112,
+  "blocked": 0.062,
+  "edge": 0.0,
+  "sky": 0.389,
+  "interior": 0.006,
+  "bright": 163
+ },
+ {
+  "score": -0.115,
+  "file": "Mesa_Temple_-_panoramio.jpg",
+  "building": 0.14,
+  "blocked": 0.351,
+  "edge": 0.0,
+  "sky": 0.393,
+  "interior": 0.0,
+  "bright": 151
+ },
+ {
+  "score": -0.305,
+  "file": "Mesapageantpanoramic.jpg",
+  "building": 0.086,
+  "blocked": 0.015,
+  "edge": 0.317,
+  "sky": 0.396,
+  "interior": 0.0,
+  "bright": 134
+ },
+ {
+  "score": -0.331,
+  "file": "TempleMesaArizona.JPG",
+  "building": 0.262,
+  "blocked": 0.358,
+  "edge": 0.139,
+  "sky": 0.082,
+  "interior": 0.0,
+  "bright": 131
+ },
+ {
+  "score": -1.322,
+  "file": "Mesa,_Arizona_Temple_-_panoramio.jpg",
+  "building": 0.728,
+  "blocked": 0.041,
+  "edge": 0.741,
+  "sky": 0.241,
+  "interior": 0.0,
+  "bright": 57
+ },
+ {
+  "score": -3.102,
+  "file": "2008-12-22-mesa-temple-reflec-66163.jpg",
+  "building": 0.041,
+  "blocked": 0.195,
+  "edge": 0.554,
+  "sky": 0.096,
+  "interior": 0.01,
+  "bright": 38
+ },
+ {
+  "score": -3.923,
+  "file": "CNR_5941-Nicole-Carson-Bonilla.jpg",
+  "building": 0.171,
+  "blocked": 0.0,
+  "edge": 0.749,
+  "sky": 0.0,
+  "interior": 0.489,
+  "bright": 131
+ }
+]

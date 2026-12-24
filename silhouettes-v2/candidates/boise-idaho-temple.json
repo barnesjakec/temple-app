@@ -1,0 +1,133 @@
+[
+ {
+  "score": 0.546,
+  "file": "Boise_temple_2.jpeg",
+  "building": 0.154,
+  "blocked": 0.151,
+  "edge": 0.0,
+  "sky": 0.397,
+  "interior": 0.0,
+  "bright": 95
+ },
+ {
+  "score": 0.438,
+  "file": "Boise,_ID,_USA_-_panoramio_(12).jpg",
+  "building": 0.086,
+  "blocked": 0.085,
+  "edge": 0.0,
+  "sky": 0.439,
+  "interior": 0.0,
+  "bright": 133
+ },
+ {
+  "score": 0.414,
+  "file": "Boise,_ID,_USA_-_panoramio_(10).jpg",
+  "building": 0.109,
+  "blocked": 0.128,
+  "edge": 0.0,
+  "sky": 0.665,
+  "interior": 0.0,
+  "bright": 148
+ },
+ {
+  "score": 0.363,
+  "file": "Boise_Idaho_Temple_at_front.jpg",
+  "building": 0.196,
+  "blocked": 0.146,
+  "edge": 0.129,
+  "sky": 0.58,
+  "interior": 0.0,
+  "bright": 165
+ },
+ {
+  "score": 0.35,
+  "file": "Boise_temple_2_rotate_crop.jpeg",
+  "building": 0.189,
+  "blocked": 0.206,
+  "edge": 0.064,
+  "sky": 0.384,
+  "interior": 0.0,
+  "bright": 98,
+  "lead": true
+ },
+ {
+  "score": 0.143,
+  "file": "Boise_Temple_-_panoramio.jpg",
+  "building": 0.046,
+  "blocked": 0.122,
+  "edge": 0.0,
+  "sky": 0.596,
+  "interior": 0.0,
+  "bright": 104
+ },
+ {
+  "score": -0.085,
+  "file": "Boise_Idaho_Temple_side_view.jpg",
+  "building": 0.106,
+  "blocked": 0.288,
+  "edge": 0.0,
+  "sky": 0.225,
+  "interior": 0.0,
+  "bright": 117
+ },
+ {
+  "score": -0.203,
+  "file": "Boise_Idaho_Temple_entrance_view.jpg",
+  "building": 0.084,
+  "blocked": 0.295,
+  "edge": 0.0,
+  "sky": 0.317,
+  "interior": 0.0,
+  "bright": 143
+ },
+ {
+  "score": -0.216,
+  "file": "Boise_temple_1.jpeg",
+  "building": 0.27,
+  "blocked": 0.263,
+  "edge": 0.142,
+  "sky": 0.27,
+  "interior": 0.0,
+  "bright": 82
+ },
+ {
+  "score": -0.756,
+  "file": "Boise,_ID,_USA_-_panoramio_(11).jpg",
+  "building": 0.203,
+  "blocked": 0.161,
+  "edge": 0.498,
+  "sky": 0.284,
+  "interior": 0.0,
+  "bright": 132
+ },
+ {
+  "score": -1.575,
+  "file": "Boise_Idaho_Temple_roof_repair.jpg",
+  "building": 0.303,
+  "blocked": 0.451,
+  "edge": 0.408,
+  "sky": 0.235,
+  "interior": 0.0,
+  "bright": 116
+ },
+ {
+  "score": -1.656,
+  "file": "Boise_Idaho_Temple_flowers_view.jpg",
+  "building": 0.199,
+  "blocked": 0.223,
+  "edge": 0.157,
+  "sky": 0.366,
+  "interior": 0.086,
+  "bright": 135
+ },
+ {
+  "score": -9.0,
+  "file": "Boise_Idaho_Temple_crane.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "BoiseTempleRd.jpg",
+  "why": "building too small"
+ }
+]

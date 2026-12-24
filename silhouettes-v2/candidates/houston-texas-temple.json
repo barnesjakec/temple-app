@@ -1,0 +1,33 @@
+[
+ {
+  "score": 0.879,
+  "file": "Houston_Temple-a.png",
+  "building": 0.289,
+  "blocked": 0.14,
+  "edge": 0.0,
+  "sky": 0.633,
+  "interior": 0.0,
+  "bright": 163,
+  "lead": true
+ },
+ {
+  "score": 0.714,
+  "file": "Houston_Temple.jpg",
+  "building": 0.205,
+  "blocked": 0.125,
+  "edge": 0.0,
+  "sky": 0.516,
+  "interior": 0.007,
+  "bright": 147
+ },
+ {
+  "score": 0.559,
+  "file": "HoustonTemple.jpg",
+  "building": 0.322,
+  "blocked": 0.093,
+  "edge": 0.154,
+  "sky": 0.526,
+  "interior": 0.0,
+  "bright": 209
+ }
+]

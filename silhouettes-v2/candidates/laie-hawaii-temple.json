@@ -1,0 +1,118 @@
+[
+ {
+  "score": 0.348,
+  "file": "Laie_Hawaii_Temple_(14080019683).jpg",
+  "building": 0.046,
+  "blocked": 0.014,
+  "edge": 0.0,
+  "sky": 0.251,
+  "interior": 0.006,
+  "bright": 134
+ },
+ {
+  "score": 0.309,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938843.jpg",
+  "building": 0.02,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.296,
+  "interior": 0.0,
+  "bright": 116
+ },
+ {
+  "score": 0.126,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938851.jpg",
+  "building": 0.011,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.292,
+  "interior": 0.0,
+  "bright": 151
+ },
+ {
+  "score": -0.046,
+  "file": "LDS_Laie_Hawaii_Temple_front_view.jpg",
+  "building": 0.033,
+  "blocked": 0.145,
+  "edge": 0.0,
+  "sky": 0.2,
+  "interior": 0.003,
+  "bright": 108,
+  "lead": true
+ },
+ {
+  "score": -0.052,
+  "file": "Laie_Hawaii_Temple_(14060439584).jpg",
+  "building": 0.23,
+  "blocked": 0.297,
+  "edge": 0.154,
+  "sky": 0.307,
+  "interior": 0.0,
+  "bright": 173
+ },
+ {
+  "score": -0.148,
+  "file": "2018_Laie_Hawaii_Temple.jpg",
+  "building": 0.102,
+  "blocked": 0.304,
+  "edge": 0.0,
+  "sky": 0.263,
+  "interior": 0.0,
+  "bright": 129
+ },
+ {
+  "score": -0.256,
+  "file": "Laie_Hawaii_Temple_(14060423494).jpg",
+  "building": 0.044,
+  "blocked": 0.0,
+  "edge": 0.214,
+  "sky": 0.254,
+  "interior": 0.0,
+  "bright": 134
+ },
+ {
+  "score": -0.378,
+  "file": "2023-04-20,_Laie_Hawaii_Temple,_01.jpg",
+  "building": 0.02,
+  "blocked": 0.257,
+  "edge": 0.0,
+  "sky": 0.245,
+  "interior": 0.0,
+  "bright": 118
+ },
+ {
+  "score": -1.516,
+  "file": "2023-04-20,_Laie_Hawaii_Temple,_02.jpg",
+  "building": 0.076,
+  "blocked": 0.313,
+  "edge": 0.407,
+  "sky": 0.227,
+  "interior": 0.0,
+  "bright": 113
+ },
+ {
+  "score": -9.0,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938841.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938845.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938849.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938853.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938847.jpg",
+  "why": "building too small"
+ }
+]

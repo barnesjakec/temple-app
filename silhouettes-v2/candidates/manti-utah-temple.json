@@ -1,0 +1,133 @@
+[
+ {
+  "score": 1.3,
+  "file": "US-UT(1891)_p837_MANTI,_MORMON_TEMPLE.jpg",
+  "building": 0.564,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.435,
+  "interior": 0.0,
+  "bright": 218
+ },
+ {
+  "score": 1.049,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_DISTANT_VIEW_FROM_SOUTH._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_UT_HABS_UTAH,20-MANT,1-3.tif",
+  "building": 0.208,
+  "blocked": 0.066,
+  "edge": 0.0,
+  "sky": 0.394,
+  "interior": 0.0,
+  "bright": 146
+ },
+ {
+  "score": 0.806,
+  "file": "East_at_Manti_Utah_Temple,_Jun_16.jpg",
+  "building": 0.293,
+  "blocked": 0.165,
+  "edge": 0.0,
+  "sky": 0.609,
+  "interior": 0.0,
+  "bright": 133
+ },
+ {
+  "score": 0.693,
+  "file": "Manti_Utah_Temple.jpg",
+  "building": 0.266,
+  "blocked": 0.086,
+  "edge": 0.117,
+  "sky": 0.486,
+  "interior": 0.0,
+  "bright": 83,
+  "lead": true
+ },
+ {
+  "score": 0.36,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_SOUTH_ELEVATION._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_UT_HABS_UTAH,20-MANT,1-4.tif",
+  "building": 0.08,
+  "blocked": 0.101,
+  "edge": 0.0,
+  "sky": 0.425,
+  "interior": 0.0,
+  "bright": 137
+ },
+ {
+  "score": 0.354,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_NORTH_ELEVATION._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_UT_HABS_UTAH,20-MANT,1-6.tif",
+  "building": 0.089,
+  "blocked": 0.116,
+  "edge": 0.0,
+  "sky": 0.376,
+  "interior": 0.0,
+  "bright": 132
+ },
+ {
+  "score": 0.338,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_EAST_(FRONT)_ELEVATION._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_UT_HABS_UTAH,20-MANT,1-7.tif",
+  "building": 0.158,
+  "blocked": 0.226,
+  "edge": 0.0,
+  "sky": 0.447,
+  "interior": 0.0,
+  "bright": 141
+ },
+ {
+  "score": 0.3,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_SOUTH_AND_WEST_ELEVATIONS._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_UT_HABS_UTAH,20-MANT,1-5.tif",
+  "building": 0.097,
+  "blocked": 0.147,
+  "edge": 0.0,
+  "sky": 0.368,
+  "interior": 0.0,
+  "bright": 122
+ },
+ {
+  "score": 0.248,
+  "file": "Manti_LDS_Temple.jpg",
+  "building": 0.094,
+  "blocked": 0.159,
+  "edge": 0.0,
+  "sky": 0.398,
+  "interior": 0.0,
+  "bright": 159
+ },
+ {
+  "score": -0.037,
+  "file": "Flagpole_Placard_Manti_Temple_-_Flagpole.jpg",
+  "building": 0.169,
+  "blocked": 0.01,
+  "edge": 0.301,
+  "sky": 0.142,
+  "interior": 0.0,
+  "bright": 134
+ },
+ {
+  "score": -0.708,
+  "file": "Manti_LDS_Temple_in_Sanpete_County,_Utah,_USA.jpg",
+  "building": 0.12,
+  "blocked": 0.018,
+  "edge": 0.0,
+  "sky": 0.002,
+  "interior": 0.0,
+  "bright": 89
+ },
+ {
+  "score": -2.845,
+  "file": "Flagpole_Placard_Manti_Temple_-_Base.jpg",
+  "building": 0.554,
+  "blocked": 0.382,
+  "edge": 1.954,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 115
+ },
+ {
+  "score": -9.0,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_DISTANT_VIEW_FROM_NORTH_ON_HIGHWAY_-71._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_HABS_UTAH,20-MANT,1-1.tif",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_August,_1968_VIEW_FROM_EAST_(QUARRY_SITE)._-_Manti_Temple,_Main_Street_(U.S._Route_89),_Manti,_Sanpete_County,_HABS_UTAH,20-MANT,1-2.tif",
+  "why": "building too small"
+ }
+]

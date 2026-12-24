@@ -1,0 +1,133 @@
+[
+ {
+  "score": 1.188,
+  "file": "Front_of_the_Nauvoo,_Illinois_Temple.jpg",
+  "building": 0.434,
+  "blocked": 0.037,
+  "edge": 0.0,
+  "sky": 0.468,
+  "interior": 0.0,
+  "bright": 152,
+  "lead": true
+ },
+ {
+  "score": 1.188,
+  "file": "Nauvoo_Illinois_Temple,_At_Dusk.jpg",
+  "building": 0.293,
+  "blocked": 0.037,
+  "edge": 0.0,
+  "sky": 0.566,
+  "interior": 0.0,
+  "bright": 178
+ },
+ {
+  "score": 1.115,
+  "file": "Mormon_Temple_Nauvoo_IL.jpg",
+  "building": 0.474,
+  "blocked": 0.062,
+  "edge": 0.0,
+  "sky": 0.43,
+  "interior": 0.0,
+  "bright": 115
+ },
+ {
+  "score": 0.813,
+  "file": "Modern_Nauvoo_Temple.jpg",
+  "building": 0.522,
+  "blocked": 0.029,
+  "edge": 0.033,
+  "sky": 0.355,
+  "interior": 0.0,
+  "bright": 154
+ },
+ {
+  "score": 0.533,
+  "file": "LDS_Temple_(Nauvoo)_P6081216.JPG",
+  "building": 0.081,
+  "blocked": 0.045,
+  "edge": 0.0,
+  "sky": 0.244,
+  "interior": 0.0,
+  "bright": 117
+ },
+ {
+  "score": -0.078,
+  "file": "LDS_Temple_(Nauvoo)_P6081217.JPG",
+  "building": 0.434,
+  "blocked": 0.286,
+  "edge": 0.173,
+  "sky": 0.332,
+  "interior": 0.0,
+  "bright": 124
+ },
+ {
+  "score": -0.117,
+  "file": "Nauvoo_Illinois_Temple,_Looking_Up.jpg",
+  "building": 0.558,
+  "blocked": 0.0,
+  "edge": 0.472,
+  "sky": 0.442,
+  "interior": 0.0,
+  "bright": 168
+ },
+ {
+  "score": -0.119,
+  "file": "Nauvoo_Illinois_Temple,_Looking_Up_in_Color.jpg",
+  "building": 0.557,
+  "blocked": 0.0,
+  "edge": 0.473,
+  "sky": 0.443,
+  "interior": 0.0,
+  "bright": 165
+ },
+ {
+  "score": -1.978,
+  "file": "LDS_Temple_(Nauvoo)_P6081219.JPG",
+  "building": 0.628,
+  "blocked": 0.093,
+  "edge": 1.415,
+  "sky": 0.007,
+  "interior": 0.0,
+  "bright": 139
+ },
+ {
+  "score": -2.353,
+  "file": "Nauvoo_Illinois_Temple_2008.jpg",
+  "building": 0.401,
+  "blocked": 0.218,
+  "edge": 1.083,
+  "sky": 0.026,
+  "interior": 0.0,
+  "bright": 128
+ },
+ {
+  "score": -2.507,
+  "file": "LDS_Temple_(Nauvoo)_P6081226.JPG",
+  "building": 0.885,
+  "blocked": 0.064,
+  "edge": 1.809,
+  "sky": 0.0,
+  "interior": 0.001,
+  "bright": 138
+ },
+ {
+  "score": -2.649,
+  "file": "LDS_Temple_(Nauvoo)_P6081225.JPG",
+  "building": 0.443,
+  "blocked": 0.316,
+  "edge": 1.013,
+  "sky": 0.001,
+  "interior": 0.0,
+  "bright": 128
+ },
+ {
+  "score": -9.0,
+  "file": "Nauvoo_Temple_from_Iowa.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Nauvoo_Temple_P6081215.jpg",
+  "why": "building too small"
+ }
+]

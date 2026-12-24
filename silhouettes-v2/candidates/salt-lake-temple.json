@@ -1,0 +1,143 @@
+[
+ {
+  "score": 0.799,
+  "file": "Salt_Lake_Temple_UT2.jpg",
+  "building": 0.463,
+  "blocked": 0.082,
+  "edge": 0.085,
+  "sky": 0.386,
+  "interior": 0.0,
+  "bright": 114,
+  "lead": true
+ },
+ {
+  "score": 0.758,
+  "file": "2013_Salt_Lake_Temple_(1).jpg",
+  "building": 0.229,
+  "blocked": 0.181,
+  "edge": 0.0,
+  "sky": 0.483,
+  "interior": 0.0,
+  "bright": 98
+ },
+ {
+  "score": 0.667,
+  "file": "06-2021_Salt_Lake_Temple.jpg",
+  "building": 0.256,
+  "blocked": 0.011,
+  "edge": 0.2,
+  "sky": 0.652,
+  "interior": 0.0,
+  "bright": 117
+ },
+ {
+  "score": 0.624,
+  "file": "2013_Salt_Lake_Temple_(3).jpg",
+  "building": 0.308,
+  "blocked": 0.224,
+  "edge": 0.002,
+  "sky": 0.551,
+  "interior": 0.0,
+  "bright": 86
+ },
+ {
+  "score": 0.603,
+  "file": "2013_Salt_Lake_Temple_(2).jpg",
+  "building": 0.236,
+  "blocked": 0.232,
+  "edge": 0.0,
+  "sky": 0.362,
+  "interior": 0.0,
+  "bright": 96
+ },
+ {
+  "score": 0.252,
+  "file": "2012.10.01.181359_Salt_Lake_Temple_S_Main_Street_Salt_Lake_City_Utah.jpg",
+  "building": 0.358,
+  "blocked": 0.029,
+  "edge": 0.22,
+  "sky": 0.38,
+  "interior": 0.0,
+  "bright": 115
+ },
+ {
+  "score": 0.228,
+  "file": "2013_Salt_Lake_Temple_(6).jpg",
+  "building": 0.315,
+  "blocked": 0.279,
+  "edge": 0.078,
+  "sky": 0.495,
+  "interior": 0.0,
+  "bright": 125
+ },
+ {
+  "score": 0.175,
+  "file": "2019_Salt_Lake_Temple_05.jpg",
+  "building": 0.41,
+  "blocked": 0.328,
+  "edge": 0.047,
+  "sky": 0.294,
+  "interior": 0.0,
+  "bright": 110
+ },
+ {
+  "score": 0.127,
+  "file": "2013_Salt_Lake_Temple_(5).jpg",
+  "building": 0.156,
+  "blocked": 0.169,
+  "edge": 0.125,
+  "sky": 0.533,
+  "interior": 0.0,
+  "bright": 110
+ },
+ {
+  "score": -0.148,
+  "file": "2013_Salt_Lake_Temple_(4).jpg",
+  "building": 0.213,
+  "blocked": 0.472,
+  "edge": 0.0,
+  "sky": 0.377,
+  "interior": 0.0,
+  "bright": 112
+ },
+ {
+  "score": -0.8,
+  "file": "2019_Salt_Lake_Temple_03.jpg",
+  "building": 0.815,
+  "blocked": 0.0,
+  "edge": 0.724,
+  "sky": 0.185,
+  "interior": 0.0,
+  "bright": 118
+ },
+ {
+  "score": -0.88,
+  "file": "Temple_LCCN2003674477.jpg",
+  "building": 0.687,
+  "blocked": 0.022,
+  "edge": 1.845,
+  "sky": 0.254,
+  "interior": 0.016,
+  "bright": 196
+ },
+ {
+  "score": -1.791,
+  "file": "10172022SaltLakeUtahTemple-01.jpg",
+  "building": 0.568,
+  "blocked": 0.03,
+  "edge": 0.84,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 101
+ },
+ {
+  "score": -4.598,
+  "file": "Salt_Lake_Temple_miniature_4607.jpg",
+  "building": 0.088,
+  "blocked": 0.099,
+  "edge": 0.564,
+  "sky": 0.0,
+  "interior": 0.471,
+  "bright": 107
+ }
+]

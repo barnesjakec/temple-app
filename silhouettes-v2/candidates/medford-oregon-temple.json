@@ -1,0 +1,53 @@
+[
+ {
+  "score": 0.325,
+  "file": "Rainy_Medford_Oregon_Temple.JPG",
+  "building": 0.082,
+  "blocked": 0.116,
+  "edge": 0.0,
+  "sky": 0.446,
+  "interior": 0.0,
+  "bright": 133
+ },
+ {
+  "score": -0.022,
+  "file": "Medford_temple_sun_clouds.jpeg",
+  "building": 0.211,
+  "blocked": 0.275,
+  "edge": 0.152,
+  "sky": 0.405,
+  "interior": 0.0,
+  "bright": 115
+ },
+ {
+  "score": -0.03,
+  "file": "Foggy_Medford_temple.jpeg",
+  "building": 0.085,
+  "blocked": 0.239,
+  "edge": 0.0,
+  "sky": 0.355,
+  "interior": 0.0,
+  "bright": 140
+ },
+ {
+  "score": -0.398,
+  "file": "Medford_OR_Temple.JPG",
+  "building": 0.049,
+  "blocked": 0.308,
+  "edge": 0.0,
+  "sky": 0.246,
+  "interior": 0.0,
+  "bright": 97
+ },
+ {
+  "score": -0.742,
+  "file": "Templo_de_Medford_Oregon.jpg",
+  "building": 0.088,
+  "blocked": 0.481,
+  "edge": 0.0,
+  "sky": 0.41,
+  "interior": 0.0,
+  "bright": 156,
+  "lead": true
+ }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "score": 1.051,
+  "file": "LDS_Bern_Switzerland_Temple.jpg",
+  "building": 0.185,
+  "blocked": 0.03,
+  "edge": 0.0,
+  "sky": 0.573,
+  "interior": 0.0,
+  "bright": 121,
+  "lead": true
+ },
+ {
+  "score": 0.899,
+  "file": "Bern_Switzerland_Temple.jpg",
+  "building": 0.139,
+  "blocked": 0.003,
+  "edge": 0.008,
+  "sky": 0.482,
+  "interior": 0.0,
+  "bright": 128
+ },
+ {
+  "score": 0.512,
+  "file": "TempleSuisseHiv1.JPG",
+  "building": 0.075,
+  "blocked": 0.043,
+  "edge": 0.0,
+  "sky": 0.151,
+  "interior": 0.0,
+  "bright": 105
+ },
+ {
+  "score": -0.209,
+  "file": "TempleSuisse_drapeau.JPG",
+  "building": 0.444,
+  "blocked": 0.102,
+  "edge": 0.301,
+  "sky": 0.484,
+  "interior": 0.0,
+  "bright": 110
+ },
+ {
+  "score": -0.46,
+  "file": "TempleSuisse_maison_d'hotes.JPG",
+  "building": 0.029,
+  "blocked": 0.176,
+  "edge": 0.121,
+  "sky": 0.179,
+  "interior": 0.0,
+  "bright": 97
+ },
+ {
+  "score": -0.537,
+  "file": "TempleSuisseBernec\u00f4t\u00e9.JPG",
+  "building": 0.724,
+  "blocked": 0.012,
+  "edge": 0.832,
+  "sky": 0.267,
+  "interior": 0.0,
+  "bright": 110
+ },
+ {
+  "score": -0.591,
+  "file": "PorteTempleSuisse1.JPG",
+  "building": 0.569,
+  "blocked": 0.03,
+  "edge": 1.252,
+  "sky": 0.047,
+  "interior": 0.0,
+  "bright": 142
+ },
+ {
+  "score": -0.65,
+  "file": "PorteTempleSuisse4.JPG",
+  "building": 0.297,
+  "blocked": 0.05,
+  "edge": 0.67,
+  "sky": 0.141,
+  "interior": 0.0,
+  "bright": 110
+ },
+ {
+  "score": -0.964,
+  "file": "PorteTempleSuisse3.JPG",
+  "building": 0.435,
+  "blocked": 0.155,
+  "edge": 0.828,
+  "sky": 0.132,
+  "interior": 0.0,
+  "bright": 123
+ },
+ {
+  "score": -1.298,
+  "file": "PorteTempleSuisse2.JPG",
+  "building": 0.352,
+  "blocked": 0.266,
+  "edge": 0.696,
+  "sky": 0.124,
+  "interior": 0.0,
+  "bright": 131
+ },
+ {
+  "score": -1.898,
+  "file": "PorteTempleSuisse6.JPG",
+  "building": 0.453,
+  "blocked": 0.066,
+  "edge": 1.115,
+  "sky": 0.028,
+  "interior": 0.0,
+  "bright": 115
+ },
+ {
+  "score": -3.037,
+  "file": "PortesTempleSuisse7.JPG",
+  "building": 0.828,
+  "blocked": 0.015,
+  "edge": 1.525,
+  "sky": 0.012,
+  "interior": 0.035,
+  "bright": 131
+ },
+ {
+  "score": -3.212,
+  "file": "PorteTempleSuisse8.JPG",
+  "building": 0.932,
+  "blocked": 0.024,
+  "edge": 1.972,
+  "sky": 0.0,
+  "interior": 0.042,
+  "bright": 147
+ },
+ {
+  "score": -4.168,
+  "file": "JardinstempleSuisse.JPG",
+  "building": 0.024,
+  "blocked": 0.359,
+  "edge": 0.0,
+  "sky": 0.007,
+  "interior": 0.197,
+  "bright": 136
+ }
+]

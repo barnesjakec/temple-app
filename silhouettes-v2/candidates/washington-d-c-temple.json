@@ -1,0 +1,138 @@
+[
+ {
+  "score": 1.043,
+  "file": "Mormon_Temple_in_DC.jpeg",
+  "building": 0.313,
+  "blocked": 0.086,
+  "edge": 0.0,
+  "sky": 0.585,
+  "interior": 0.0,
+  "bright": 135
+ },
+ {
+  "score": 0.988,
+  "file": "Washington_DC_Temple.JPG",
+  "building": 0.279,
+  "blocked": 0.104,
+  "edge": 0.0,
+  "sky": 0.541,
+  "interior": 0.0,
+  "bright": 113
+ },
+ {
+  "score": 0.687,
+  "file": "Washington_D.C._Temple_At_Dusk.jpg",
+  "building": 0.163,
+  "blocked": 0.118,
+  "edge": 0.0,
+  "sky": 0.584,
+  "interior": 0.0,
+  "bright": 115,
+  "lead": true
+ },
+ {
+  "score": 0.666,
+  "file": "Washington_Temple_1974.jpg",
+  "building": 0.164,
+  "blocked": 0.127,
+  "edge": 0.0,
+  "sky": 0.518,
+  "interior": 0.0,
+  "bright": 164
+ },
+ {
+  "score": 0.487,
+  "file": "Washdctemplehighsmith13341u.jpg",
+  "building": 0.177,
+  "blocked": 0.206,
+  "edge": 0.0,
+  "sky": 0.428,
+  "interior": 0.0,
+  "bright": 77
+ },
+ {
+  "score": 0.471,
+  "file": "Washington_D.C._Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_located_along_the_Capital_Beltway_in_Kensington,_Maryland_LCCN2011631535.tif",
+  "building": 0.179,
+  "blocked": 0.214,
+  "edge": 0.0,
+  "sky": 0.432,
+  "interior": 0.0,
+  "bright": 70
+ },
+ {
+  "score": 0.387,
+  "file": "Washington_Temple_renovation_2019.jpg",
+  "building": 0.088,
+  "blocked": 0.104,
+  "edge": 0.0,
+  "sky": 0.409,
+  "interior": 0.0,
+  "bright": 140
+ },
+ {
+  "score": 0.327,
+  "file": "WashingtonMormonTemple.jpg",
+  "building": 0.1,
+  "blocked": 0.143,
+  "edge": 0.0,
+  "sky": 0.692,
+  "interior": 0.0,
+  "bright": 184
+ },
+ {
+  "score": 0.085,
+  "file": "DC_Mormon_Temple.jpg",
+  "building": 0.111,
+  "blocked": 0.24,
+  "edge": 0.0,
+  "sky": 0.375,
+  "interior": 0.0,
+  "bright": 132
+ },
+ {
+  "score": -0.136,
+  "file": "DC-Temple-3.jpg",
+  "building": 0.039,
+  "blocked": 0.205,
+  "edge": 0.0,
+  "sky": 0.422,
+  "interior": 0.0,
+  "bright": 118
+ },
+ {
+  "score": -0.214,
+  "file": "NWDCmormon.jpg",
+  "building": 0.238,
+  "blocked": 0.005,
+  "edge": 0.0,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 112
+ },
+ {
+  "score": -1.229,
+  "file": "Washdctemplehighsmithabove17320u.jpg",
+  "building": 0.117,
+  "blocked": 0.216,
+  "edge": 0.471,
+  "sky": 0.052,
+  "interior": 0.0,
+  "bright": 74
+ },
+ {
+  "score": -3.524,
+  "file": "Ford_A0720_NLGRF_photo_contact_sheet_(1974-09-11)(Gerald_Ford_Library).jpg",
+  "building": 0.875,
+  "blocked": 0.072,
+  "edge": 1.957,
+  "sky": 0.001,
+  "interior": 0.0,
+  "bright": 65
+ },
+ {
+  "score": -9.0,
+  "file": "Mormon_Temple_from_the_Beltway.jpg",
+  "why": "building too small"
+ }
+]

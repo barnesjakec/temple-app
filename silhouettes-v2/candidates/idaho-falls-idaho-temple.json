@@ -1,0 +1,107 @@
+[
+ {
+  "score": 0.982,
+  "file": "Idaho_Falls_ID_-_\"Mormon\"_Temple_(NBY_430720).jpg",
+  "building": 0.188,
+  "blocked": 0.057,
+  "edge": 0.0,
+  "sky": 0.582,
+  "interior": 0.0,
+  "bright": 175
+ },
+ {
+  "score": 0.901,
+  "file": "Idaho_Falls_temple,_fall_2016.jpg",
+  "building": 0.262,
+  "blocked": 0.079,
+  "edge": 0.054,
+  "sky": 0.495,
+  "interior": 0.0,
+  "bright": 131
+ },
+ {
+  "score": 0.794,
+  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(4).jpg",
+  "building": 0.307,
+  "blocked": 0.04,
+  "edge": 0.129,
+  "sky": 0.467,
+  "interior": 0.0,
+  "bright": 118
+ },
+ {
+  "score": 0.562,
+  "file": "Entrance_to_the_Idaho_Falls_temple,_fall_2016.jpg",
+  "building": 0.347,
+  "blocked": 0.053,
+  "edge": 0.193,
+  "sky": 0.479,
+  "interior": 0.0,
+  "bright": 133
+ },
+ {
+  "score": 0.04,
+  "file": "Idaho_Falls_Idaho_Temple_1.jpeg",
+  "building": 0.112,
+  "blocked": 0.257,
+  "edge": 0.0,
+  "sky": 0.28,
+  "interior": 0.0,
+  "bright": 89
+ },
+ {
+  "score": -0.067,
+  "file": "Idaho_Falls_Idaho_Temple_3.jpeg",
+  "building": 0.08,
+  "blocked": 0.243,
+  "edge": 0.0,
+  "sky": 0.656,
+  "interior": 0.0,
+  "bright": 120
+ },
+ {
+  "score": -0.093,
+  "file": "Idaho_Falls_LDS_Temple_-_panoramio.jpg",
+  "building": 0.114,
+  "blocked": 0.303,
+  "edge": 0.0,
+  "sky": 0.454,
+  "interior": 0.0,
+  "bright": 102
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(2).jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(3).jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_LDS_Temple_-_panoramio_(1).jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_Idaho_Temple_sm865.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_Temple_-_panoramio.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "IF_Falls_and_Temple.JPG",
+  "why": "building too small"
+ }
+]

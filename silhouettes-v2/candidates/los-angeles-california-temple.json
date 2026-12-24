@@ -1,0 +1,37 @@
+[
+ {
+  "score": 0.235,
+  "file": "Temple-tower3.jpg",
+  "building": 0.17,
+  "blocked": 0.0,
+  "edge": 0.279,
+  "sky": 0.799,
+  "interior": 0.0,
+  "bright": 194
+ },
+ {
+  "score": 0.079,
+  "file": "Temple-tower1.jpg",
+  "building": 0.518,
+  "blocked": 0.02,
+  "edge": 0.387,
+  "sky": 0.464,
+  "interior": 0.0,
+  "bright": 167
+ },
+ {
+  "score": -0.879,
+  "file": "Temple-ext1.jpg",
+  "building": 0.095,
+  "blocked": 0.537,
+  "edge": 0.0,
+  "sky": 0.553,
+  "interior": 0.0,
+  "bright": 159
+ },
+ {
+  "score": -9.0,
+  "file": "Flag_and_Moon.jpg",
+  "why": "building too small"
+ }
+]

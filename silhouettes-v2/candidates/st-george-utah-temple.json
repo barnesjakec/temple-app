@@ -1,0 +1,133 @@
+[
+ {
+  "score": 1.119,
+  "file": "Saint_George_Utah_Temple_(34491556240).jpg",
+  "building": 0.283,
+  "blocked": 0.06,
+  "edge": 0.0,
+  "sky": 0.517,
+  "interior": 0.0,
+  "bright": 139
+ },
+ {
+  "score": 1.076,
+  "file": "Plate_44\u2014St._George_Temple.png",
+  "building": 0.41,
+  "blocked": 0.001,
+  "edge": 0.073,
+  "sky": 0.532,
+  "interior": 0.0,
+  "bright": 196
+ },
+ {
+  "score": 1.072,
+  "file": "Saint_George_Utah_Temple_(34491557260).jpg",
+  "building": 0.443,
+  "blocked": 0.076,
+  "edge": 0.0,
+  "sky": 0.406,
+  "interior": 0.0,
+  "bright": 146
+ },
+ {
+  "score": 1.061,
+  "file": "Saint_George_Temple.jpg",
+  "building": 0.358,
+  "blocked": 0.037,
+  "edge": 0.043,
+  "sky": 0.482,
+  "interior": 0.0,
+  "bright": 232
+ },
+ {
+  "score": 1.016,
+  "file": "Saint_George_Utah_Temple_(34491557970).jpg",
+  "building": 0.383,
+  "blocked": 0.077,
+  "edge": 0.017,
+  "sky": 0.468,
+  "interior": 0.0,
+  "bright": 142
+ },
+ {
+  "score": 0.891,
+  "file": "St._George_Utah_Temple_2023-10-02.jpg",
+  "building": 0.318,
+  "blocked": 0.116,
+  "edge": 0.0,
+  "sky": 0.452,
+  "interior": 0.003,
+  "bright": 122,
+  "lead": true
+ },
+ {
+  "score": 0.656,
+  "file": "Southwest_View_of_The_St._George_Temple.jpg",
+  "building": 0.449,
+  "blocked": 0.162,
+  "edge": 0.053,
+  "sky": 0.293,
+  "interior": 0.0,
+  "bright": 125
+ },
+ {
+  "score": 0.498,
+  "file": "Saint_George_Utah_Temple_(34491554530).jpg",
+  "building": 0.267,
+  "blocked": 0.267,
+  "edge": 0.0,
+  "sky": 0.392,
+  "interior": 0.0,
+  "bright": 123
+ },
+ {
+  "score": 0.459,
+  "file": "Saint_George_Utah_Temple_Side_View.jpg",
+  "building": 0.273,
+  "blocked": 0.28,
+  "edge": 0.0,
+  "sky": 0.366,
+  "interior": 0.0,
+  "bright": 82
+ },
+ {
+  "score": 0.368,
+  "file": "St_George_Temple_(35).jpg",
+  "building": 0.189,
+  "blocked": 0.263,
+  "edge": 0.0,
+  "sky": 0.239,
+  "interior": 0.0,
+  "bright": 102
+ },
+ {
+  "score": -0.757,
+  "file": "Quarry_stones_for_the_Saint_George_Utah_Temple_1870s_02.jpg",
+  "building": 0.098,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 121
+ },
+ {
+  "score": -1.361,
+  "file": "New_Fenceline_St_George_Temple.jpg",
+  "building": 0.077,
+  "blocked": 0.228,
+  "edge": 0.442,
+  "sky": 0.299,
+  "interior": 0.0,
+  "bright": 93
+ },
+ {
+  "score": -9.0,
+  "file": "Quarry_stones_for_the_Saint_George_Utah_Temple_1870s_01.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Lava_Rocks_St._George_Temple.jpg",
+  "why": "building too small"
+ }
+]

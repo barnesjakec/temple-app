@@ -1,0 +1,128 @@
+[
+ {
+  "score": 0.897,
+  "file": "Atlanta_Georgia_Temple_1.jpg",
+  "building": 0.175,
+  "blocked": 0.066,
+  "edge": 0.0,
+  "sky": 0.628,
+  "interior": 0.0,
+  "bright": 103
+ },
+ {
+  "score": -0.05,
+  "file": "Atlanta_Georgia_Temple_04.07.07.jpg",
+  "building": 0.078,
+  "blocked": 0.234,
+  "edge": 0.0,
+  "sky": 0.478,
+  "interior": 0.0,
+  "bright": 151,
+  "lead": true
+ },
+ {
+  "score": -0.175,
+  "file": "Atlanta_Georgia_Temple_33.jpg",
+  "building": 0.103,
+  "blocked": 0.314,
+  "edge": 0.0,
+  "sky": 0.667,
+  "interior": 0.0,
+  "bright": 134
+ },
+ {
+  "score": -0.182,
+  "file": "Atlanta_Georgia_Temple_32.jpg",
+  "building": 0.076,
+  "blocked": 0.276,
+  "edge": 0.0,
+  "sky": 0.578,
+  "interior": 0.0,
+  "bright": 145
+ },
+ {
+  "score": -0.343,
+  "file": "Atlanta_Georgia_Temple_10.jpg",
+  "building": 0.042,
+  "blocked": 0.229,
+  "edge": 0.0,
+  "sky": 0.121,
+  "interior": 0.0,
+  "bright": 77
+ },
+ {
+  "score": -0.719,
+  "file": "Atlanta_Georgia_Temple_14.jpg",
+  "building": 0.089,
+  "blocked": 0.142,
+  "edge": 0.0,
+  "sky": 0.5,
+  "interior": 0.0,
+  "bright": 68
+ },
+ {
+  "score": -0.807,
+  "file": "Atlanta_Georgia_Temple_34.jpg",
+  "building": 0.136,
+  "blocked": 0.0,
+  "edge": 0.242,
+  "sky": 0.733,
+  "interior": 0.0,
+  "bright": 58
+ },
+ {
+  "score": -1.075,
+  "file": "Atlanta_Georgia_Temple_12.jpg",
+  "building": 0.114,
+  "blocked": 0.298,
+  "edge": 0.0,
+  "sky": 0.528,
+  "interior": 0.0,
+  "bright": 50
+ },
+ {
+  "score": -1.087,
+  "file": "Atlanta_Georgia_Temple_13.jpg",
+  "building": 0.324,
+  "blocked": 0.208,
+  "edge": 0.488,
+  "sky": 0.119,
+  "interior": 0.0,
+  "bright": 79
+ },
+ {
+  "score": -2.905,
+  "file": "Atlanta_Georgia_Temple_17.jpg",
+  "building": 0.028,
+  "blocked": 0.624,
+  "edge": 0.0,
+  "sky": 0.145,
+  "interior": 0.07,
+  "bright": 114
+ },
+ {
+  "score": -3.236,
+  "file": "Atlanta_Georgia_Temple_2.jpg",
+  "building": 0.028,
+  "blocked": 0.621,
+  "edge": 0.975,
+  "sky": 0.136,
+  "interior": 0.0,
+  "bright": 100
+ },
+ {
+  "score": -9.0,
+  "file": "Atlanta_Georgia_Temple_15.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Atlanta_Georgia_Temple_21.jpg",
+  "why": "building too small"
+ },
+ {
+  "score": -9.0,
+  "file": "Atlanta_Georgia_Temple_16.jpg",
+  "why": "building too small"
+ }
+]

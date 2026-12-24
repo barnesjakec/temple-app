@@ -1,0 +1,52 @@
+[
+ {
+  "score": 1.281,
+  "file": "Kansas_City_Missouri_Temple_7.JPG",
+  "building": 0.25,
+  "blocked": 0.006,
+  "edge": 0.0,
+  "sky": 0.623,
+  "interior": 0.0,
+  "bright": 166
+ },
+ {
+  "score": 1.151,
+  "file": "Kansas_City_Missouri_Temple_3.JPG",
+  "building": 0.52,
+  "blocked": 0.05,
+  "edge": 0.0,
+  "sky": 0.368,
+  "interior": 0.0,
+  "bright": 137
+ },
+ {
+  "score": 1.112,
+  "file": "Kansas_City_Missouri_Temple_2.JPG",
+  "building": 0.179,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.758,
+  "interior": 0.0,
+  "bright": 91
+ },
+ {
+  "score": 0.64,
+  "file": "Kansas_City_Temple_Exterior.jpg",
+  "building": 0.187,
+  "blocked": 0.17,
+  "edge": 0.0,
+  "sky": 0.407,
+  "interior": 0.0,
+  "bright": 102
+ },
+ {
+  "score": 0.101,
+  "file": "Kansas_City_Temple.jpg",
+  "building": 0.553,
+  "blocked": 0.136,
+  "edge": 0.264,
+  "sky": 0.36,
+  "interior": 0.0,
+  "bright": 80
+ }
+]
