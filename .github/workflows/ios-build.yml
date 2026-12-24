@@ -51,7 +51,7 @@ jobs:
         id: what
         run: |
           a="${{ inputs.action }}"
-          [ -n "$a" ] || a="$(tr -d '[:space:]' < .github/ios-request)"
+          [ -n "$a" ] || a="$(head -n1 .github/ios-request | tr -d '[:space:]')"
           case "$a" in build|submit) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
           echo "action=$a" >> "$GITHUB_OUTPUT"
 
@@ -101,7 +101,11 @@ jobs:
 
       - name: Build for iOS
         if: steps.what.outputs.action == 'build'
-        run: eas build --platform ios --profile production --non-interactive --no-wait
+        env:
+          EAS_BUILD_NO_EXPO_GO_WARNING: "true"
+        run: |
+          sudo apt-get install -y -qq expect >/dev/null
+          expect scripts/eas-build-interactive.exp
 
       - name: Send the latest build to TestFlight
         if: steps.what.outputs.action == 'submit'

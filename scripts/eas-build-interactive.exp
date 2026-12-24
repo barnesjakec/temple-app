@@ -1,0 +1,20 @@
+#!/usr/bin/expect -f
+# Runs `eas build` in interactive mode on CI so EAS can create the iOS
+# distribution certificate and provisioning profile the first time, using the
+# App Store Connect API key from the EXPO_ASC_* environment variables.
+# Answers EAS's yes/no questions with their defaults, except push notifications.
+set timeout 900
+log_user 1
+spawn eas build --platform ios --profile production --no-wait
+expect {
+  -re {Apple ID:|[Pp]assword} { puts "\nEAS asked for an Apple ID or password; the API key wasn't used. Stopping."; exit 2 }
+  -re {[Pp]ush [Nn]otifications.*\(y/N\)} { send "n\r"; exp_continue }
+  -re {[Pp]ush [Nn]otifications.*\(Y/n\)} { send "n\r"; exp_continue }
+  -re {\(Y/n\)} { send "y\r"; exp_continue }
+  -re {\(y/N\)} { send "\r"; exp_continue }
+  -re {› } { send "\r"; exp_continue }
+  timeout { puts "\nTimed out waiting for EAS."; exit 3 }
+  eof
+}
+lassign [wait] pid spawnid os_error value
+exit $value
