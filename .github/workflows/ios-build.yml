@@ -20,7 +20,7 @@ on:
       action:
         description: "build = make a new iOS build. submit = send the latest finished build to TestFlight."
         type: choice
-        options: [build, submit]
+        options: [build, submit, status]
         default: build
       team_type:
         description: "Apple team type"
@@ -52,7 +52,7 @@ jobs:
         run: |
           a="${{ inputs.action }}"
           [ -n "$a" ] || a="$(head -n1 .github/ios-request | tr -d '[:space:]')"
-          case "$a" in build|submit) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
+          case "$a" in build|submit|status) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
           echo "action=$a" >> "$GITHUB_OUTPUT"
 
       - name: Check the secrets are there
@@ -113,6 +113,10 @@ jobs:
           jq --arg p "$EXPO_ASC_API_KEY_PATH" --arg k "$EXPO_ASC_KEY_ID" --arg i "$EXPO_ASC_ISSUER_ID" \
             '.submit.production.ios += {ascApiKeyPath: $p, ascApiKeyId: $k, ascApiKeyIssuerId: $i}' eas.json > eas.tmp && mv eas.tmp eas.json
           eas submit --platform ios --profile production --latest --non-interactive --no-wait
+
+      - name: Show the latest submission
+        if: steps.what.outputs.action == 'status'
+        run: eas submit:list --platform ios --limit 2 --json --non-interactive | jq '[.[] | {id, status, createdAt, error}]' || eas submit:list --platform ios --limit 2 --non-interactive
 
       - name: Remove the key file
         if: always()
