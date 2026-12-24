@@ -10,6 +10,11 @@
 name: iOS build
 
 on:
+  # Also runs when .github/ios-request changes on the app branch; that file
+  # holds "build" or "submit".
+  push:
+    branches: [app-v1]
+    paths: ['.github/ios-request']
   workflow_dispatch:
     inputs:
       action:
@@ -38,9 +43,17 @@ jobs:
       EXPO_ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       EXPO_ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       EXPO_APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-      EXPO_APPLE_TEAM_TYPE: ${{ inputs.team_type }}
+      EXPO_APPLE_TEAM_TYPE: ${{ inputs.team_type || 'INDIVIDUAL' }}
     steps:
       - uses: actions/checkout@v5
+
+      - name: Work out what to do
+        id: what
+        run: |
+          a="${{ inputs.action }}"
+          [ -n "$a" ] || a="$(tr -d '[:space:]' < .github/ios-request)"
+          case "$a" in build|submit) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
+          echo "action=$a" >> "$GITHUB_OUTPUT"
 
       - name: Check the secrets are there
         run: |
@@ -87,11 +100,11 @@ jobs:
           fi
 
       - name: Build for iOS
-        if: inputs.action == 'build'
+        if: steps.what.outputs.action == 'build'
         run: eas build --platform ios --profile production --non-interactive --no-wait
 
       - name: Send the latest build to TestFlight
-        if: inputs.action == 'submit'
+        if: steps.what.outputs.action == 'submit'
         run: |
           jq --arg p "$EXPO_ASC_API_KEY_PATH" --arg k "$EXPO_ASC_KEY_ID" --arg i "$EXPO_ASC_ISSUER_ID" \
             '.submit.production.ios += {ascApiKeyPath: $p, ascApiKeyId: $k, ascApiKeyIssuerId: $i}' eas.json > eas.tmp && mv eas.tmp eas.json
