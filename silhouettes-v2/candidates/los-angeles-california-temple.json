@@ -1,33 +1,17 @@
 [
  {
-  "score": 0.235,
-  "file": "Temple-tower3.jpg",
-  "building": 0.17,
-  "blocked": 0.0,
-  "edge": 0.279,
-  "sky": 0.799,
-  "interior": 0.0,
-  "bright": 194
- },
- {
-  "score": 0.079,
-  "file": "Temple-tower1.jpg",
-  "building": 0.518,
-  "blocked": 0.02,
-  "edge": 0.387,
-  "sky": 0.464,
-  "interior": 0.0,
-  "bright": 167
- },
- {
-  "score": -0.879,
+  "score": -2.069,
   "file": "Temple-ext1.jpg",
-  "building": 0.095,
-  "blocked": 0.537,
+  "building": 0.125,
+  "blocked": 0.475,
   "edge": 0.0,
-  "sky": 0.553,
+  "sky": 0.556,
   "interior": 0.0,
-  "bright": 159
+  "bright": 159,
+  "height": 0.741,
+  "color": 33.9,
+  "skyBright": 205,
+  "landscaping": 0.606
  },
  {
   "score": -9.0,

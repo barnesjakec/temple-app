@@ -1,13 +1,17 @@
 [
  {
-  "score": -0.904,
+  "score": -3.096,
   "file": "Louisville_Kentucky_Temple_by_Foto71.jpeg",
   "building": 0.387,
-  "blocked": 0.124,
-  "edge": 0.277,
+  "blocked": 0.123,
+  "edge": 0.303,
   "sky": 0.502,
   "interior": 0.0,
   "bright": 41,
+  "height": 0.733,
+  "color": 23.5,
+  "skyBright": 2,
+  "landscaping": 0.246,
   "lead": true
  }
 ]
