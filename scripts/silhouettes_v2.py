@@ -223,12 +223,25 @@ def gather_names(t: dict, cat: str | None) -> list[str]:
     return out
 
 
+def photo_date(taken: str, uploaded: str | None) -> str | None:
+    """Date the photo was taken (YYYY-MM-DD or YYYY), else the upload date."""
+    m = re.search(r"(19|20)\d\d(-\d\d(-\d\d)?)?", taken or "")
+    if m:
+        return m.group(0)
+    return (uploaded or "")[:10] or None
+
+
+def year_of(p: dict) -> int | None:
+    d = p.get("date") or ""
+    return int(d[:4]) if d[:4].isdigit() else None
+
+
 def license_info(names: list[str], width: int) -> dict[str, dict]:
     out = {}
     for chunk in batched(names, 25):
         data = api_get(COMMONS_API, {
             "action": "query", "titles": "|".join("File:" + n for n in chunk), "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size|mime", "iiurlwidth": width,
+            "iiprop": "url|extmetadata|size|mime|timestamp", "iiurlwidth": width,
         })
         for page in data.get("query", {}).get("pages", []):
             if page.get("missing") or not page.get("imageinfo"):
@@ -249,7 +262,8 @@ def license_info(names: list[str], width: int) -> dict[str, dict]:
                 "author": clean(meta.get("Artist", {}).get("value", "")) or None,
                 "license": lic,
                 "licenseUrl": meta.get("LicenseUrl", {}).get("value"),
-                "date": clean(meta.get("DateTimeOriginal", {}).get("value", ""))[:10] or None,
+                "date": photo_date(clean(meta.get("DateTimeOriginal", {}).get("value", "")), ii.get("timestamp")),
+                "mime": ii.get("mime"),
             }
         time.sleep(1)
     return out
@@ -263,14 +277,18 @@ def candidates(t: dict, cat: str | None, picks: dict, blocked: set) -> list[dict
     lead = (t.get("photo") or {}).get("file")
     if lead:
         names = [lead.replace("_", " ")] + [n for n in names if n.replace(" ", "_") != lead]
-    names = [n for n in names if n.replace(" ", "_") not in blocked][:60]
+    names = [n for n in names if n.replace(" ", "_") not in blocked][:120]
     info = license_info(names, SCORE_W)
     usable = [p for p in info.values()
               if p["width"] >= 700 and p["height"] >= 450 and p["width"] >= p["height"] * 0.7]
-    # Keep category order (temple-named files first), prefer bigger originals among them.
-    order = {n.replace(" ", "_"): i for i, n in enumerate(names)}
-    usable.sort(key=lambda p: (order.get(p["file"], 999) // 15, -min(p["width"], 4000)))
-    return usable[:N_CANDIDATES]
+    # Newest photos first, so renovated and newly finished temples show their current look.
+    usable.sort(key=lambda p: (-(year_of(p) or 0), -min(p["width"], 4000)))
+    keep = usable[:N_CANDIDATES]
+    # Always also score Wikipedia's lead photo, to compare against.
+    for p in usable[N_CANDIDATES:]:
+        if p["file"] == lead:
+            keep.append(p)
+    return keep
 
 
 # ---------------------------------------------------------------- scene parsing
@@ -682,13 +700,14 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
             if p["file"] == (t.get("photo") or {}).get("file"):
                 info["lead"] = True
                 if OLD_GOOD.get(t["id"]) == "good":
-                    s += 0.8  # this photo already made a good silhouette in the first run (checked by eye)
+                    s += 0.4  # this photo already made a good silhouette in the first run (checked by eye)
                     info["oldGood"] = True
-            year = int(p["date"][:4]) if (p.get("date") or "")[:4].isdigit() else None
+            year = year_of(p)
             if year and year < 1990:
                 s -= 0.8  # old photo: scans are rough and many temples were renovated since
-            elif year and year >= 2010:
-                s += 0.15
+            elif year:
+                s += 0.5 * max(0.0, min(1.0, (year - 2008) / 16.0))  # up to +0.5 for this year's photos
+            info["year"] = year
             s = round(s, 3)
             small = img.copy()
             small.thumbnail((240, 240))
@@ -704,6 +723,10 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
     (out / "candidates" / f"{t['id']}.json").write_text(json.dumps(
         [{"score": s, "file": p["file"], **i} for s, p, i, _ in scored], indent=1) + "\n")
     s, p, info, _ = scored[0]
+    # Detail-page photo: the newest photo that is nearly as clean as the best one.
+    good_enough = [x for x in scored if x[0] >= max(0.0, s - 0.6)]
+    detail = max(good_enough, key=lambda x: (year_of(x[1]) or 0, x[0]))[1] if good_enough else p
+    lead_rec = next((x[1] for x in scored if x[1]["file"] == (t.get("photo") or {}).get("file")), None)
     size = FINAL_W if p["width"] > FINAL_W else 960 if p["width"] > 960 else None
     big_url = p["thumbUrl"].replace(f"/{SCORE_W}px-", f"/{size}px-") if size and f"/{SCORE_W}px-" in p["thumbUrl"] else p["thumbUrl"]
     try:
@@ -723,7 +746,25 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
         "license": p["license"], "licenseUrl": p["licenseUrl"],
         "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
         "photoScore": s, "photoChecks": info, "photosTried": len(scored),
-        "differentFromWikipediaPhoto": p["file"] != (t.get("photo") or {}).get("file"), **extra,
+        "differentFromWikipediaPhoto": p["file"] != (t.get("photo") or {}).get("file"),
+        "photoYear": year_of(p),
+        "detailPhoto": app_photo(detail),
+        "leadPhotoYear": year_of(lead_rec) if lead_rec else None,
+        **extra,
+    }
+
+
+def app_photo(p: dict) -> dict:
+    """Photo record in the shape data/temples.json uses, with a standard-size 960 px thumbnail."""
+    thumb = p["thumbUrl"]
+    if p["width"] > 960 and f"/{SCORE_W}px-" in thumb:
+        thumb = thumb.replace(f"/{SCORE_W}px-", "/960px-")
+    elif p["width"] <= 960:
+        thumb = p["url"]
+    return {
+        "file": p["file"], "pageUrl": p["pageUrl"], "url": p["url"], "thumbUrl": thumb,
+        "width": p["width"], "height": p["height"], "mime": p.get("mime"), "author": p["author"],
+        "license": p["license"], "licenseUrl": p["licenseUrl"], "date": p.get("date"),
     }
 
 
@@ -801,8 +842,31 @@ def sheets(temples: dict) -> None:
     problems = []
     for f in sorted((OUT / "parts").glob("problems-*.txt")):
         problems += [l for l in f.read_text().splitlines() if l.strip()]
+    picks = {c["id"]: c["detailPhoto"] for c in items if c.get("detailPhoto")}
+    (ROOT / "data" / "photo-picks.json").write_text(json.dumps(picks, ensure_ascii=False, indent=1) + "\n")
+    data = json.loads(DATA.read_text())
+    newer, same, recent_none = 0, 0, []
+    for t in data["temples"]:
+        if t["id"] not in picks:
+            continue
+        old = (t.get("photo") or {}).get("file")
+        t["photo"] = picks[t["id"]]
+        y = year_of(t["photo"])
+        if old != t["photo"]["file"]:
+            newer += 1
+        else:
+            same += 1
+        if not y or y < 2022:
+            recent_none.append(f"{t['name']} ({y or 'date unknown'})")
+        if t["status"] in GAME_STATUSES:
+            t["game"]["eligible"] = True
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     (OUT / "build-report.txt").write_text(
-        f"{len(items)} silhouettes\n" + "".join(f"Skipped: {p}\n" for p in problems))
+        f"{len(items)} silhouettes\n"
+        f"Detail photos: {newer} changed, {same} kept\n"
+        f"Newest usable photo older than 2022 or undated: {len(recent_none)}\n"
+        + "".join(f"  {r}\n" for r in recent_none)
+        + "".join(f"Skipped: {p}\n" for p in problems))
     (OUT / "review").mkdir(exist_ok=True)
     for old in (OUT / "review").glob("sheet-*.png"):
         old.unlink()
