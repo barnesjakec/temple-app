@@ -1,6 +1,6 @@
 [
  {
-  "score": -1.497,
+  "score": -1.097,
   "file": "BismarkTemple4.jpg",
   "building": 0.108,
   "blocked": 0.355,
@@ -12,6 +12,8 @@
   "color": 64.6,
   "skyBright": 173,
   "landscaping": 0.489,
+  "lead": true,
+  "oldGood": true,
   "year": 2004
  }
 ]

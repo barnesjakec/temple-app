@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.514,
+  "score": -0.114,
   "file": "Philadelphia_LDS_temple_1.jpg",
   "building": 0.511,
   "blocked": 0.108,
@@ -12,6 +12,8 @@
   "color": 64.9,
   "skyBright": 100,
   "landscaping": 0.274,
+  "lead": true,
+  "oldGood": true,
   "year": 2016
  }
 ]

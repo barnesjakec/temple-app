@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.289,
+  "score": 0.689,
   "file": "Bentonville_Arkansas_Temple_20230619_0926.jpg",
   "building": 0.082,
   "blocked": 0.093,
@@ -12,6 +12,8 @@
   "color": 77.2,
   "skyBright": 107,
   "landscaping": 0.216,
+  "lead": true,
+  "oldGood": true,
   "year": 2023
  }
 ]

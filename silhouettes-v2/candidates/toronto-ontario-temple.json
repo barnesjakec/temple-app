@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.249,
+  "score": 1.649,
   "file": "Toronto_temple1.jpg",
   "building": 0.284,
   "blocked": 0.0,
@@ -12,6 +12,8 @@
   "color": 28.6,
   "skyBright": 251,
   "landscaping": 0.021,
+  "lead": true,
+  "oldGood": true,
   "year": 2007
  }
 ]

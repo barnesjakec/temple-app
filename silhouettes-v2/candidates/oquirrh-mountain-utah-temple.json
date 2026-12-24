@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.405,
+  "score": 0.804,
   "file": "$EDC0235.jpg",
   "building": 0.147,
   "blocked": 0.089,
@@ -12,6 +12,8 @@
   "color": 47.1,
   "skyBright": 150,
   "landscaping": 0.144,
+  "lead": true,
+  "oldGood": true,
   "year": 2010
  }
 ]

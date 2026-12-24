@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.048,
+  "score": 0.449,
   "file": "Jordan_River_Temple_(29317310678).jpg",
   "building": 0.329,
   "blocked": 0.167,
@@ -12,6 +12,8 @@
   "color": 72.8,
   "skyBright": 150,
   "landscaping": 0.281,
+  "lead": true,
+  "oldGood": true,
   "year": 2018
  }
 ]

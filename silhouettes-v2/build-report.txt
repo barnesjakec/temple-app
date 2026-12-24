@@ -1,5 +1,5 @@
 177 silhouettes
-Detail photos: 0 changed, 177 kept, 24 removed (showed a different building)
+Detail photos: 0 changed, 180 kept, 24 removed (showed a different building)
   removed: Abidjan Ivory Coast Temple
   removed: Belo Horizonte Brazil Temple
   removed: Casper Wyoming Temple
@@ -24,7 +24,7 @@ Detail photos: 0 changed, 177 kept, 24 removed (showed a different building)
   removed: Trujillo Peru Temple
   removed: Urdaneta Philippines Temple
   removed: Winnipeg Manitoba Temple
-Newest usable photo older than 2022 or undated: 119
+Newest usable photo older than 2022 or undated: 121
   Adelaide Australia Temple (2009)
   Albuquerque New Mexico Temple (2012)
   Anchorage Alaska Temple (2005)
@@ -79,6 +79,7 @@ Newest usable photo older than 2022 or undated: 119
   Kona Hawaii Temple (2012)
   Laie Hawaii Temple (2018)
   Las Vegas Nevada Temple (2010)
+  Lima Peru Temple (1987)
   Logan Utah Temple (2017)
   London England Temple (2008)
   Louisville Kentucky Temple (2008)
@@ -110,6 +111,7 @@ Newest usable photo older than 2022 or undated: 119
   Perth Australia Temple (2008)
   Philadelphia Pennsylvania Temple (2016)
   Phoenix Arizona Temple (2014)
+  Pocatello Idaho Temple (2021)
   Preston England Temple (2017)
   Provo City Center Temple (2021)
   Quetzaltenango Guatemala Temple (2011)

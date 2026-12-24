@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.516,
+  "score": 0.916,
   "file": "Ft_Collins_Colorado_Temple_13.jpg",
   "building": 0.291,
   "blocked": 0.089,
@@ -12,6 +12,8 @@
   "color": 19.4,
   "skyBright": 235,
   "landscaping": 0.344,
+  "lead": true,
+  "oldGood": true,
   "year": 2019
  }
 ]

@@ -1,6 +1,6 @@
 [
  {
-  "score": -2.332,
+  "score": -1.932,
   "file": "Palacio_en_Merida.JPG",
   "building": 0.235,
   "blocked": 0.196,
@@ -12,6 +12,8 @@
   "color": 11.0,
   "skyBright": 195,
   "landscaping": 0.442,
+  "lead": true,
+  "oldGood": true,
   "year": 2011
  }
 ]

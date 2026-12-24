@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.047,
+  "score": 0.447,
   "file": "Templo_de_Cochabamba,_Bolivia.jpg",
   "building": 0.331,
   "blocked": 0.231,
@@ -12,6 +12,8 @@
   "color": 66.4,
   "skyBright": 176,
   "landscaping": 0.256,
+  "lead": true,
+  "oldGood": true,
   "year": 2025
  }
 ]

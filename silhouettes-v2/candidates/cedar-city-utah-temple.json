@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.245,
+  "score": 1.645,
   "file": "Cedar_City_Temple,_Utah.jpg",
   "building": 0.265,
   "blocked": 0.007,
@@ -12,6 +12,8 @@
   "color": 66.3,
   "skyBright": 111,
   "landscaping": 0.082,
+  "lead": true,
+  "oldGood": true,
   "year": 2021
  }
 ]

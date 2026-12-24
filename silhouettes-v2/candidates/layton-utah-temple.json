@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.63,
+  "score": 1.03,
   "file": "A_front_view_of_the_Layton_Utah_Temple.jpg",
   "building": 0.095,
   "blocked": 0.063,
@@ -12,6 +12,8 @@
   "color": 42.7,
   "skyBright": 182,
   "landscaping": 0.165,
+  "lead": true,
+  "oldGood": true,
   "year": 2024
  }
 ]

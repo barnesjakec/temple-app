@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.394,
+  "score": 1.794,
   "file": "Temple_of_San_Salvador_-_El_Salvador.JPG",
   "building": 0.292,
   "blocked": 0.0,
@@ -12,6 +12,8 @@
   "color": 71.9,
   "skyBright": 107,
   "landscaping": 0.0,
+  "lead": true,
+  "oldGood": true,
   "year": 2011
  }
 ]

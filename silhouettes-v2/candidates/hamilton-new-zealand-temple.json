@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.533,
+  "score": 0.133,
   "file": "LDSTempleHamiltonNewZealand.JPG",
   "building": 0.232,
   "blocked": 0.111,
@@ -12,8 +12,6 @@
   "color": 25.6,
   "skyBright": 177,
   "landscaping": 0.333,
-  "lead": true,
-  "oldGood": true,
   "year": 2006
  }
 ]

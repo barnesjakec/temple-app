@@ -1,6 +1,6 @@
 [
  {
-  "score": -1.153,
+  "score": -0.753,
   "file": "2019_San_Diego_LDS_Temple_4.jpg",
   "building": 0.293,
   "blocked": 0.127,
@@ -12,6 +12,8 @@
   "color": 94.1,
   "skyBright": 78,
   "landscaping": 0.224,
+  "lead": true,
+  "oldGood": true,
   "year": 2019
  }
 ]

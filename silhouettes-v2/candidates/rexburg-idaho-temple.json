@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.046,
+  "score": 1.446,
   "file": "Rexburg_idaho_temple_at_sunset.JPG",
   "building": 0.245,
   "blocked": 0.04,
@@ -12,6 +12,8 @@
   "color": 38.8,
   "skyBright": 138,
   "landscaping": 0.066,
+  "lead": true,
+  "oldGood": true,
   "year": 2009
  }
 ]

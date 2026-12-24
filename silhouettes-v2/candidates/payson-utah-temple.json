@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.891,
+  "score": -0.491,
   "file": "Payson_Utah_Temple_(35502618360).jpg",
   "building": 0.392,
   "blocked": 0.093,
@@ -12,6 +12,8 @@
   "color": 75.4,
   "skyBright": 58,
   "landscaping": 0.278,
+  "lead": true,
+  "oldGood": true,
   "year": 2017
  }
 ]

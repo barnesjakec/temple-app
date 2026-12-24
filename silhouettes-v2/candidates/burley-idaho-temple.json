@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.564,
+  "score": -0.164,
   "file": "Burley_Idaho_Temple_side_view.jpg",
   "building": 0.517,
   "blocked": 0.091,
@@ -12,6 +12,8 @@
   "color": 41.3,
   "skyBright": 196,
   "landscaping": 0.239,
+  "lead": true,
+  "oldGood": true,
   "year": 2025
  }
 ]
