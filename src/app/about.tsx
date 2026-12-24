@@ -20,7 +20,7 @@ export default function About() {
     </Pressable>
   );
   return (
-    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 40 }}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 40 }}>
       <T kind="h1">About Templepedia</T>
       <T kind="h3" style={{ marginTop: 12 }}>About the creator</T>
       <T>Templepedia was made for Luke by his dad.</T>

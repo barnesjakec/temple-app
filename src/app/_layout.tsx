@@ -41,6 +41,10 @@ function Nav() {
           headerTintColor: c.acc,
           headerTitleStyle: { fontFamily: fonts.head, color: c.ink },
           headerBackButtonDisplayMode: 'minimal',
+          // Solid header so page content starts below it, not under it.
+          headerTransparent: false,
+          headerStyle: { backgroundColor: c.bg },
+          headerShadowVisible: false,
         }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="temple/[id]" options={{ title: '' }} />

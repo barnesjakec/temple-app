@@ -15,7 +15,7 @@ export default function TempleDetail() {
   const c = usePalette();
   if (!t) return <T style={{ padding: 16 }}>Temple not found.</T>;
   return (
-    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ paddingBottom: 40 }}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.bg }} contentContainerStyle={{ paddingBottom: 40 }}>
       <Stack.Screen options={{ title: shortName(t) }} />
       <Hero t={t} />
       <View style={{ padding: 16 }}>

@@ -27,13 +27,13 @@ export default function TempleNumbers() {
 
   if (done) {
     return (
-      <View style={[styles.pad, { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: c.bg }]}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.bg }} contentContainerStyle={[styles.pad, { flexGrow: 1, justifyContent: 'center', alignItems: 'center' }]}>
         <Stack.Screen options={{ title: 'Temple Numbers' }} />
         <T kind="mut">Round complete</T>
         <T style={{ fontFamily: fonts.headBold, fontSize: 56, color: c.ink }}>{score} of {qs.length}</T>
         <T kind="mut">Best score: {Math.max(bestNumbers, score)}</T>
         <Btn label="Play again with new questions" onPress={restart} />
-      </View>
+      </ScrollView>
     );
   }
 
@@ -52,7 +52,7 @@ export default function TempleNumbers() {
   };
 
   return (
-    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={styles.pad}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.bg }} contentContainerStyle={styles.pad}>
       <Stack.Screen options={{ title: 'Temple Numbers' }} />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
         <T style={{ fontFamily: fonts.head }}>Question {i + 1} of {qs.length}</T>

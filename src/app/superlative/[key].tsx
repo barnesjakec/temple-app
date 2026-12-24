@@ -11,7 +11,7 @@ export default function SuperlativeDetail() {
   const c = usePalette();
   if (!s) return <T style={{ padding: 16 }}>List not found.</T>;
   return (
-    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 40 }}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 40 }}>
       <Stack.Screen options={{ title: s.title }} />
       <T kind="h1">{s.title}</T>
       <T kind="mut" style={{ marginTop: 4, marginBottom: 12 }}>{s.note}</T>
