@@ -1,5 +1,20 @@
 {
- "1": "Grand_Junction_Colorado_Temple_2024-09-01.jpg",
- "2": "Colorado_Colleges.webp",
- "3": "Grand_Staircase-big.jpg"
+ "1": {
+  "file": "Colorado_Colleges.webp",
+  "year": 2026,
+  "width": 5141,
+  "height": 3888
+ },
+ "2": {
+  "file": "Grand_Junction_Colorado_Temple_2024-09-01.jpg",
+  "year": 2024,
+  "width": 1647,
+  "height": 1165
+ },
+ "3": {
+  "file": "Grand_Staircase-big.jpg",
+  "year": 2005,
+  "width": 1700,
+  "height": 483
+ }
 }

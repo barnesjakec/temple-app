@@ -1,14 +1,146 @@
 {
- "1": "Minerva_Temple_at_Quetzaltenango_City,_Guatemala.jpg",
- "2": "Templo_a_Minerva.JPG",
- "3": "Templo_de_Minerva_Xela.jpg",
- "4": "Guatemala_City_Temple_by_rkuhnau.jpg",
- "5": "Templo_Minerva_Xela_2004.jpg",
- "6": "Temple_Minverva_of_Quetzaltenango.JPG",
- "7": "Templominerva1920.jpg",
- "8": "Minervademolicion.jpg",
- "9": "TemploMinervaChiquimula1928.jpeg",
- "10": "Minervaguate2.jpg",
- "11": "Visitamaparelieve.jpg",
- "12": "Minerva1930_2014-06-25_19-17.jpg"
+ "1": {
+  "file": "Minerva_Temple_at_Quetzaltenango_City,_Guatemala.jpg",
+  "year": 2015,
+  "width": 3289,
+  "height": 2193
+ },
+ "2": {
+  "file": "Minerva1907.jpg",
+  "year": 2015,
+  "width": 1079,
+  "height": 642
+ },
+ "3": {
+  "file": "Minerva1930_2014-06-25_19-17.jpg",
+  "year": 2014,
+  "width": 2508,
+  "height": 1534
+ },
+ "4": {
+  "file": "Minervaguate2.jpg",
+  "year": 2014,
+  "width": 917,
+  "height": 665
+ },
+ "5": {
+  "file": "Visitamaparelieve.jpg",
+  "year": 2014,
+  "width": 883,
+  "height": 726
+ },
+ "6": {
+  "file": "Templo_a_Minerva.JPG",
+  "year": 2013,
+  "width": 3648,
+  "height": 2736
+ },
+ "7": {
+  "file": "Templo_de_Minerva_Xela.jpg",
+  "year": 2013,
+  "width": 2560,
+  "height": 1920
+ },
+ "8": {
+  "file": "Temple_Minverva_of_Quetzaltenango.JPG",
+  "year": 2011,
+  "width": 1120,
+  "height": 840
+ },
+ "9": {
+  "file": "Templo_Minerva_Xela_2004.jpg",
+  "year": 2004,
+  "width": 1659,
+  "height": 1184
+ },
+ "10": {
+  "file": "Minervademolicion.jpg",
+  "year": 1953,
+  "width": 1136,
+  "height": 640
+ },
+ "11": {
+  "file": "Templominerva1920.jpg",
+  "year": 1940,
+  "width": 960,
+  "height": 613
+ },
+ "12": {
+  "file": "TemploMinervaChiquimula1928.jpeg",
+  "year": 1928,
+  "width": 1024,
+  "height": 605
+ },
+ "13": {
+  "file": "Minervacocalesescuintla1907.JPG",
+  "year": 1907,
+  "width": 649,
+  "height": 496
+ },
+ "14": {
+  "file": "Salama1910.jpeg",
+  "year": 1910,
+  "width": 1343,
+  "height": 960
+ },
+ "15": {
+  "file": "Templo_Minerva_Salama.jpg",
+  "year": 1920,
+  "width": 600,
+  "height": 400
+ },
+ "16": {
+  "file": "Templodeminervajalapa.jpg",
+  "year": 1920,
+  "width": 720,
+  "height": 488
+ },
+ "17": {
+  "file": "Templominervahiehuetrnango1910.jpg",
+  "year": 1910,
+  "width": 960,
+  "height": 720
+ },
+ "18": {
+  "file": "TemploMinervaQuezaltepeque.jpg",
+  "year": 1920,
+  "width": 916,
+  "height": 586
+ },
+ "19": {
+  "file": "Sancebollaschurchgenthe1916.jpeg",
+  "year": 1916,
+  "width": 681,
+  "height": 921
+ },
+ "20": {
+  "file": "Sansebastiangenthe1916.jpeg",
+  "year": 1916,
+  "width": 927,
+  "height": 691
+ },
+ "21": {
+  "file": "Sansebastianminerva1916.jpeg",
+  "year": 1916,
+  "width": 939,
+  "height": 681
+ },
+ "22": {
+  "file": "TemploMinervaAntigua1915_01.jpeg",
+  "year": 1915,
+  "width": 1617,
+  "height": 1007
+ },
+ "23": {
+  "file": "Templominervayas1910.jpeg",
+  "year": 1913,
+  "width": 946,
+  "height": 777
+ },
+ "24": {
+  "file": "Templominervayasb1910.jpeg",
+  "year": 1913,
+  "width": 967,
+  "height": 605
+ }
 }

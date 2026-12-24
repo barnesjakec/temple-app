@@ -1,14 +1,122 @@
 {
- "1": "Detroit_Michigan_Temple_(6).jpg",
- "2": "Detroit_Michigan_Temple_(9).jpg",
- "3": "Detroit_Michigan_Temple_(2).jpg",
- "4": "Detroit_Michigan_Temple_(4).jpg",
- "5": "Detroit_Michigan_Temple_(5)_1.jpg",
- "6": "Detroit_Michigan_Temple_(1)-2.jpg",
- "7": "Detroit_Michigan_Temple.jpg",
- "8": "Detroit_Michigan_Temple_(2)_1.jpg",
- "9": "Detroit_Michigan_Temple_432.jpg",
- "10": "Detroit_Michigan_Temple_(5).jpg",
- "11": "Detroit_Michigan_Temple_(3).jpg",
- "12": "Detroit_Michigan_Temple_(7).jpg"
+ "1": {
+  "file": "Detroit_Michigan_Temple_(1)-2.jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "2": {
+  "file": "Detroit_Michigan_Temple_(7).jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "3": {
+  "file": "Detroit_Michigan_Temple_432.jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "4": {
+  "file": "Detroit_Michigan_Temple_(8).jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "5": {
+  "file": "Detroit_Michigan_Temple_(9).jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "6": {
+  "file": "Detroit_Michigan_Temple_(10).jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "7": {
+  "file": "Detroit_Michigan_Temple_(6).jpg",
+  "year": 2021,
+  "width": 1663,
+  "height": 891
+ },
+ "8": {
+  "file": "Detroit_Michigan_Temple_(1).jpg",
+  "year": 2021,
+  "width": 1658,
+  "height": 884
+ },
+ "9": {
+  "file": "Detroit_Michigan_Temple_(5).jpg",
+  "year": 2021,
+  "width": 1647,
+  "height": 878
+ },
+ "10": {
+  "file": "Detroit_Michigan_Temple_(4).jpg",
+  "year": 2021,
+  "width": 1250,
+  "height": 885
+ },
+ "11": {
+  "file": "Detroit_Michigan_Temple_(3).jpg",
+  "year": 2021,
+  "width": 1244,
+  "height": 879
+ },
+ "12": {
+  "file": "Detroit_Michigan_Temple_(2).jpg",
+  "year": 2021,
+  "width": 1243,
+  "height": 738
+ },
+ "13": {
+  "file": "Detroit_Michigan_Temple_(2)_1.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ },
+ "14": {
+  "file": "Detroit_Michigan_Temple_(5)_1.jpg",
+  "year": 2021,
+  "width": 960,
+  "height": 720
+ },
+ "15": {
+  "file": "Detroit_Michigan_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints.jpg",
+  "year": 2019,
+  "width": 3012,
+  "height": 4016
+ },
+ "16": {
+  "file": "Detroit_Michigan_Temple,_Bloomfield_Hills,_Michigan_(14017348010).jpg",
+  "year": 2014,
+  "width": 4000,
+  "height": 3000
+ },
+ "17": {
+  "file": "Detroit_Michigan_Temple,_Bloomfield_Hills,_Michigan_(14200690101).jpg",
+  "year": 2014,
+  "width": 4000,
+  "height": 3000
+ },
+ "18": {
+  "file": "Detroit_Michigan_Temple,_Bloomfield_Hills,_Michigan_(14203869074).jpg",
+  "year": 2014,
+  "width": 4000,
+  "height": 3000
+ },
+ "19": {
+  "file": "Detroit_Michigan_Temple,_Bloomfield_Hills,_Michigan_(14224127663).jpg",
+  "year": 2014,
+  "width": 4000,
+  "height": 3000
+ },
+ "20": {
+  "file": "Detroit_Michigan_Temple.jpg",
+  "year": 2008,
+  "width": 3231,
+  "height": 2154
+ }
 }

@@ -1,4 +1,26 @@
 {
- "1": "Palmyra_New_York_Temple.jpg",
- "2": "PalmyraNewYorkTemple.jpg"
+ "1": {
+  "file": "Palmyra_New_York_Temple.jpg",
+  "year": 2012,
+  "width": 4000,
+  "height": 3000
+ },
+ "2": {
+  "file": "Palmyra_New_York_Temple_2.jpg",
+  "year": 2007,
+  "width": 1706,
+  "height": 2560
+ },
+ "3": {
+  "file": "Joesph_Smith_recieveing_Golden_Plates.jpg",
+  "year": 2005,
+  "width": 1259,
+  "height": 1916
+ },
+ "4": {
+  "file": "PalmyraNewYorkTemple.jpg",
+  "year": 2003,
+  "width": 1510,
+  "height": 982
+ }
 }

@@ -1,14 +1,146 @@
 {
- "1": "Manti_temple_distance_sky_shot.jpg",
- "2": "Northwest_Manti_Temple_Corner.jpg",
- "3": "Northeast_Courtyard_of_the_Manti_Utah_Temple.jpg",
- "4": "Southwest_corner_of_the_Manti_Utah_Temple.jpg",
- "5": "Manti_Utah_Temple_at_a_Distance.jpg",
- "6": "Manti_Temple_East_Wall_Distance.jpg",
- "7": "Manti_Utah_Temple.jpg",
- "8": "Manti_Temple_Guest_Restrooms_and_Temple.jpg",
- "9": "Manti_Utah_Temple_East_Wall.jpg",
- "10": "Manti_Temple_Western_Wall_Corner.jpg",
- "11": "Manti_temple_battlements.jpg",
- "12": "Nauvoo_Miniature_4609.jpg"
+ "1": {
+  "file": "Nauvoo_Miniature_4609.jpg",
+  "year": 2024,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "Manti_temple_distance_sky_shot.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "Manti_Temple_Western_Wall_Corner.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "Flagpole_Placard_Manti_Temple_-_Base.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "5": {
+  "file": "Manti_Temple_Guest_Restrooms_and_Temple.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "6": {
+  "file": "Manti_temple_battlements.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "7": {
+  "file": "Manti_Temple_East_Wall_Distance.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "8": {
+  "file": "Northeast_Courtyard_of_the_Manti_Utah_Temple.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "9": {
+  "file": "Northwest_Manti_Temple_Corner.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "10": {
+  "file": "Manti_Utah_Temple_East_Wall.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "11": {
+  "file": "Manti_Utah_Temple_at_a_Distance.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "12": {
+  "file": "Southwest_corner_of_the_Manti_Utah_Temple.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "13": {
+  "file": "US-UT(1891)_p837_MANTI,_MORMON_TEMPLE.jpg",
+  "year": 2014,
+  "width": 924,
+  "height": 773
+ },
+ "14": {
+  "file": "Decoration_Day_exercises_at_Manti_Temple.jpg",
+  "year": 1915,
+  "width": 666,
+  "height": 971
+ },
+ "15": {
+  "file": "East_at_Manti_Utah_Temple,_Jun_16.jpg",
+  "year": 2016,
+  "width": 2592,
+  "height": 1944
+ },
+ "16": {
+  "file": "Flagpole_Placard_Manti_Temple_-_Flagpole.jpg",
+  "year": 2024,
+  "width": 3024,
+  "height": 4032
+ },
+ "17": {
+  "file": "Manti_LDS_Temple_in_Sanpete_County,_Utah,_USA.jpg",
+  "year": 2008,
+  "width": 2816,
+  "height": 1872
+ },
+ "18": {
+  "file": "Manti_LDS_Temple.jpg",
+  "year": 2009,
+  "width": 1632,
+  "height": 1224
+ },
+ "19": {
+  "file": "Manti_LDS_temple.jpg",
+  "year": 2008,
+  "width": 2816,
+  "height": 1872
+ },
+ "20": {
+  "file": "Manti_Temple_1.jpg",
+  "year": 2006,
+  "width": 1872,
+  "height": 1764
+ },
+ "21": {
+  "file": "Manti_Temple_1914.jpg",
+  "year": 1914,
+  "width": 2409,
+  "height": 1499
+ },
+ "22": {
+  "file": "Manti_Temple_2.jpg",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ },
+ "23": {
+  "file": "Manti_Temple_3.jpg",
+  "year": 2006,
+  "width": 2304,
+  "height": 3072
+ },
+ "24": {
+  "file": "Manti_Temple_4.jpg",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ }
 }

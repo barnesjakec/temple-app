@@ -1,9 +1,20 @@
 {
- "1": "Tucson_Museum_of_Art,_Main_Avenue_and_Alameda_Street,_El_Presidio,_Tucson,_AZ_-_54448138480.jpg",
- "2": "Tucson_Arizona_Temple_2017.jpg",
- "3": "Tucson_Museum_of_Art,_Main_Avenue_and_Alameda_Street,_El_Presidio,_Tucson,_AZ_-_54448011798.jpg",
- "4": "Tucson_Museum_of_Art,_Main_Avenue_and_Alameda_Street,_El_Presidio,_Tucson,_AZ_-_54448156585.jpg",
- "5": "Tucson_Museum_of_Art,_Main_Avenue_and_Alameda_Street,_El_Presidio,_Tucson,_AZ_-_54448156590.jpg",
- "6": "Tucson_Arizona_Temple.jpg",
- "7": "Temple_of_Music_and_Art_in_Tucson,_AZ.jpg"
+ "1": {
+  "file": "Tucson_Museum_of_Art,_Main_Avenue_and_Alameda_Street,_El_Presidio,_Tucson,_AZ_-_54448138480.jpg",
+  "year": 2023,
+  "width": 5712,
+  "height": 4284
+ },
+ "2": {
+  "file": "Tucson_Arizona_Temple.jpg",
+  "year": 2021,
+  "width": 3141,
+  "height": 2402
+ },
+ "3": {
+  "file": "Tucson_Arizona_Temple_2017.jpg",
+  "year": 2017,
+  "width": 4032,
+  "height": 3024
+ }
 }

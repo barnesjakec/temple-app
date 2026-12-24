@@ -1,0 +1,476 @@
+[
+ {
+  "id": "accra-ghana-temple",
+  "name": "Accra Ghana Temple",
+  "photos": 2,
+  "commonsCategory": "Accra Ghana Temple"
+ },
+ {
+  "id": "albuquerque-new-mexico-temple",
+  "name": "Albuquerque New Mexico Temple",
+  "photos": 15,
+  "commonsCategory": "Albuquerque New Mexico Temple"
+ },
+ {
+  "id": "antofagasta-chile-temple",
+  "name": "Antofagasta Chile Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "asunci-n-paraguay-temple",
+  "name": "Asunción Paraguay Temple",
+  "photos": 2,
+  "commonsCategory": "Asunción Paraguay Temple"
+ },
+ {
+  "id": "bacolod-philippines-temple",
+  "name": "Bacolod Philippines Temple",
+  "photos": 2,
+  "commonsCategory": null
+ },
+ {
+  "id": "barranquilla-colombia-temple",
+  "name": "Barranquilla Colombia Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "bel-m-brazil-temple",
+  "name": "Belém Brazil Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "billings-montana-temple",
+  "name": "Billings Montana Temple",
+  "photos": 8,
+  "commonsCategory": "Billings Montana Temple"
+ },
+ {
+  "id": "bogot-colombia-temple",
+  "name": "Bogotá Colombia Temple",
+  "photos": 15,
+  "commonsCategory": null
+ },
+ {
+  "id": "bountiful-utah-temple",
+  "name": "Bountiful Utah Temple",
+  "photos": 10,
+  "commonsCategory": "Bountiful Utah Temple"
+ },
+ {
+  "id": "brisbane-australia-temple",
+  "name": "Brisbane Australia Temple",
+  "photos": 6,
+  "commonsCategory": "Brisbane Australia Temple"
+ },
+ {
+  "id": "calgary-alberta-temple",
+  "name": "Calgary Alberta Temple",
+  "photos": 4,
+  "commonsCategory": "Calgary Alberta Temple"
+ },
+ {
+  "id": "cardston-alberta-temple",
+  "name": "Cardston Alberta Temple",
+  "photos": 22,
+  "commonsCategory": "Cardston Alberta Temple"
+ },
+ {
+  "id": "cedar-city-utah-temple",
+  "name": "Cedar City Utah Temple",
+  "photos": 3,
+  "commonsCategory": "Cedar City Utah Temple"
+ },
+ {
+  "id": "cleveland-ohio-temple",
+  "name": "Cleveland Ohio Temple",
+  "photos": 7,
+  "commonsCategory": "Cleveland Ohio Temple"
+ },
+ {
+  "id": "cody-wyoming-temple",
+  "name": "Cody Wyoming Temple",
+  "photos": 4,
+  "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Wyoming"
+ },
+ {
+  "id": "columbia-south-carolina-temple",
+  "name": "Columbia South Carolina Temple",
+  "photos": 3,
+  "commonsCategory": "Columbia South Carolina Temple"
+ },
+ {
+  "id": "copenhagen-denmark-temple",
+  "name": "Copenhagen Denmark Temple",
+  "photos": 24,
+  "commonsCategory": "Copenhagen Denmark Temple"
+ },
+ {
+  "id": "dallas-texas-temple",
+  "name": "Dallas Texas Temple",
+  "photos": 7,
+  "commonsCategory": "Dallas Texas Temple"
+ },
+ {
+  "id": "deseret-peak-utah-temple",
+  "name": "Deseret Peak Utah Temple",
+  "photos": 2,
+  "commonsCategory": "Deseret Peak Utah Temple"
+ },
+ {
+  "id": "durban-south-africa-temple",
+  "name": "Durban South Africa Temple",
+  "photos": 4,
+  "commonsCategory": null
+ },
+ {
+  "id": "ephraim-utah-temple",
+  "name": "Ephraim Utah Temple",
+  "photos": 4,
+  "commonsCategory": null
+ },
+ {
+  "id": "fort-collins-colorado-temple",
+  "name": "Fort Collins Colorado Temple",
+  "photos": 21,
+  "commonsCategory": "Fort Collins Colorado Temple"
+ },
+ {
+  "id": "fortaleza-brazil-temple",
+  "name": "Fortaleza Brazil Temple",
+  "photos": 6,
+  "commonsCategory": "Fortaleza Brazil Temple"
+ },
+ {
+  "id": "fresno-california-temple",
+  "name": "Fresno California Temple",
+  "photos": 4,
+  "commonsCategory": "Fresno California Temple"
+ },
+ {
+  "id": "gilbert-arizona-temple",
+  "name": "Gilbert Arizona Temple",
+  "photos": 24,
+  "commonsCategory": "Gilbert Arizona Temple"
+ },
+ {
+  "id": "guatemala-city-guatemala-temple",
+  "name": "Guatemala City Guatemala Temple",
+  "photos": 24,
+  "commonsCategory": "Temples of Minerva in Guatemala"
+ },
+ {
+  "id": "hamilton-new-zealand-temple",
+  "name": "Hamilton New Zealand Temple",
+  "photos": 7,
+  "commonsCategory": "Hamilton New Zealand Temple"
+ },
+ {
+  "id": "helena-montana-temple",
+  "name": "Helena Montana Temple",
+  "photos": 17,
+  "commonsCategory": "Helena Montana Temple"
+ },
+ {
+  "id": "hong-kong-china-temple",
+  "name": "Hong Kong China Temple",
+  "photos": 13,
+  "commonsCategory": "Hong Kong China Temple"
+ },
+ {
+  "id": "indianapolis-indiana-temple",
+  "name": "Indianapolis Indiana Temple",
+  "photos": 20,
+  "commonsCategory": "Indianapolis Indiana Temple"
+ },
+ {
+  "id": "kansas-city-missouri-temple",
+  "name": "Kansas City Missouri Temple",
+  "photos": 10,
+  "commonsCategory": "Kansas City Missouri Temple"
+ },
+ {
+  "id": "kona-hawaii-temple",
+  "name": "Kona Hawaii Temple",
+  "photos": 5,
+  "commonsCategory": "Kona Hawaii Temple"
+ },
+ {
+  "id": "las-vegas-nevada-temple",
+  "name": "Las Vegas Nevada Temple",
+  "photos": 16,
+  "commonsCategory": "Las Vegas Nevada Temple"
+ },
+ {
+  "id": "lima-peru-temple",
+  "name": "Lima Peru Temple",
+  "photos": 6,
+  "commonsCategory": "Lima Peru Temple"
+ },
+ {
+  "id": "logan-utah-temple",
+  "name": "Logan Utah Temple",
+  "photos": 24,
+  "commonsCategory": "Logan Utah Temple"
+ },
+ {
+  "id": "louisville-kentucky-temple",
+  "name": "Louisville Kentucky Temple",
+  "photos": 22,
+  "commonsCategory": null
+ },
+ {
+  "id": "managua-nicaragua-temple",
+  "name": "Managua Nicaragua Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "manila-philippines-temple",
+  "name": "Manila Philippines Temple",
+  "photos": 24,
+  "commonsCategory": "Manila Philippines Temple"
+ },
+ {
+  "id": "medford-oregon-temple",
+  "name": "Medford Oregon Temple",
+  "photos": 8,
+  "commonsCategory": "Medford Oregon Temple"
+ },
+ {
+  "id": "mendoza-argentina-temple",
+  "name": "Mendoza Argentina Temple",
+  "photos": 1,
+  "commonsCategory": "The Church of Jesus Christ of Latter-day Saints in Argentina"
+ },
+ {
+  "id": "mexico-city-mexico-temple",
+  "name": "Mexico City Mexico Temple",
+  "photos": 24,
+  "commonsCategory": "Mexico City Mexico Temple"
+ },
+ {
+  "id": "monterrey-mexico-temple",
+  "name": "Monterrey Mexico Temple",
+  "photos": 12,
+  "commonsCategory": null
+ },
+ {
+  "id": "montpelier-idaho-temple",
+  "name": "Montpelier Idaho Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "mount-timpanogos-utah-temple",
+  "name": "Mount Timpanogos Utah Temple",
+  "photos": 20,
+  "commonsCategory": "Mount Timpanogos Utah Temple"
+ },
+ {
+  "id": "nashville-tennessee-temple",
+  "name": "Nashville Tennessee Temple",
+  "photos": 24,
+  "commonsCategory": "Nashville Tennessee Temple"
+ },
+ {
+  "id": "nuku-alofa-tonga-temple",
+  "name": "Nuku'alofa Tonga Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "ogden-utah-temple",
+  "name": "Ogden Utah Temple",
+  "photos": 16,
+  "commonsCategory": "Ogden Utah Temple"
+ },
+ {
+  "id": "oquirrh-mountain-utah-temple",
+  "name": "Oquirrh Mountain Utah Temple",
+  "photos": 11,
+  "commonsCategory": "Oquirrh Mountain Utah Temple"
+ },
+ {
+  "id": "pago-pago-american-samoa-temple",
+  "name": "Pago Pago American Samoa Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "papeete-tahiti-temple",
+  "name": "Papeete Tahiti Temple",
+  "photos": 4,
+  "commonsCategory": "Temple mormon de Tahiti"
+ },
+ {
+  "id": "perth-australia-temple",
+  "name": "Perth Australia Temple",
+  "photos": 11,
+  "commonsCategory": "Perth Shiva Temple"
+ },
+ {
+  "id": "phoenix-arizona-temple",
+  "name": "Phoenix Arizona Temple",
+  "photos": 2,
+  "commonsCategory": "Phoenix Arizona Temple"
+ },
+ {
+  "id": "port-moresby-papua-new-guinea-temple",
+  "name": "Port Moresby Papua New Guinea Temple",
+  "photos": 2,
+  "commonsCategory": null
+ },
+ {
+  "id": "porto-alegre-brazil-temple",
+  "name": "Porto Alegre Brazil Temple",
+  "photos": 2,
+  "commonsCategory": "Porto Alegre Brazil Temple"
+ },
+ {
+  "id": "provo-city-center-temple",
+  "name": "Provo City Center Temple",
+  "photos": 24,
+  "commonsCategory": "Provo City Center Temple"
+ },
+ {
+  "id": "quetzaltenango-guatemala-temple",
+  "name": "Quetzaltenango Guatemala Temple",
+  "photos": 9,
+  "commonsCategory": "Temple of Minerva, Quetzaltenango"
+ },
+ {
+  "id": "recife-brazil-temple",
+  "name": "Recife Brazil Temple",
+  "photos": 6,
+  "commonsCategory": "Recife Brazil Temple"
+ },
+ {
+  "id": "regina-saskatchewan-temple",
+  "name": "Regina Saskatchewan Temple",
+  "photos": 2,
+  "commonsCategory": "Regina Saskatchewan Temple"
+ },
+ {
+  "id": "richmond-virginia-temple",
+  "name": "Richmond Virginia Temple",
+  "photos": 1,
+  "commonsCategory": null
+ },
+ {
+  "id": "sacramento-california-temple",
+  "name": "Sacramento California Temple",
+  "photos": 5,
+  "commonsCategory": "Sacramento California Temple"
+ },
+ {
+  "id": "salvador-brazil-temple",
+  "name": "Salvador Brazil Temple",
+  "photos": 20,
+  "commonsCategory": null
+ },
+ {
+  "id": "san-jos-costa-rica-temple",
+  "name": "San José Costa Rica Temple",
+  "photos": 0,
+  "commonsCategory": null
+ },
+ {
+  "id": "san-pedro-sula-honduras-temple",
+  "name": "San Pedro Sula Honduras Temple",
+  "photos": 1,
+  "commonsCategory": null
+ },
+ {
+  "id": "santo-domingo-dominican-republic-temple",
+  "name": "Santo Domingo Dominican Republic Temple",
+  "photos": 2,
+  "commonsCategory": "Santo Domingo Dominican Republic Temple"
+ },
+ {
+  "id": "seattle-washington-temple",
+  "name": "Seattle Washington Temple",
+  "photos": 6,
+  "commonsCategory": "Seattle Washington Temple"
+ },
+ {
+  "id": "snowflake-arizona-temple",
+  "name": "Snowflake Arizona Temple",
+  "photos": 8,
+  "commonsCategory": "Snowflake Arizona Temple"
+ },
+ {
+  "id": "st-louis-missouri-temple",
+  "name": "St. Louis Missouri Temple",
+  "photos": 10,
+  "commonsCategory": "St. Louis Missouri Temple"
+ },
+ {
+  "id": "stockholm-sweden-temple",
+  "name": "Stockholm Sweden Temple",
+  "photos": 8,
+  "commonsCategory": "Stockholm Sweden Temple"
+ },
+ {
+  "id": "syracuse-utah-temple",
+  "name": "Syracuse Utah Temple",
+  "photos": 4,
+  "commonsCategory": "Syracuse Utah Temple"
+ },
+ {
+  "id": "tallahassee-florida-temple",
+  "name": "Tallahassee Florida Temple",
+  "photos": 18,
+  "commonsCategory": "Tallahassee Florida Temple"
+ },
+ {
+  "id": "tegucigalpa-honduras-temple",
+  "name": "Tegucigalpa Honduras Temple",
+  "photos": 1,
+  "commonsCategory": null
+ },
+ {
+  "id": "tokyo-japan-temple",
+  "name": "Tokyo Japan Temple",
+  "photos": 8,
+  "commonsCategory": "Tokyo Japan Temple"
+ },
+ {
+  "id": "trujillo-peru-temple",
+  "name": "Trujillo Peru Temple",
+  "photos": 1,
+  "commonsCategory": null
+ },
+ {
+  "id": "twin-falls-idaho-temple",
+  "name": "Twin Falls Idaho Temple",
+  "photos": 11,
+  "commonsCategory": "Twin Falls Idaho Temple"
+ },
+ {
+  "id": "veracruz-mexico-temple",
+  "name": "Veracruz Mexico Temple",
+  "photos": 1,
+  "commonsCategory": null
+ },
+ {
+  "id": "washington-d-c-temple",
+  "name": "Washington D.C. Temple",
+  "photos": 23,
+  "commonsCategory": "Washington D.C. Temple"
+ },
+ {
+  "id": "winnipeg-manitoba-temple",
+  "name": "Winnipeg Manitoba Temple",
+  "photos": 9,
+  "commonsCategory": "Ukrainian Labour Temple (Pritchard Avenue, Winnipeg)"
+ },
+ {
+  "id": "yorba-linda-california-temple",
+  "name": "Yorba Linda California Temple",
+  "photos": 1,
+  "commonsCategory": null
+ }
+]

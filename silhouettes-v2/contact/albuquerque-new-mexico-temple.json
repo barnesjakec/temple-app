@@ -1,14 +1,92 @@
 {
- "1": "Albuquerque_New_Mexico_Temple_sunset_by_a4gpa.jpeg",
- "2": "Albuquerque_New_Mexico_Temple,_Color.jpg",
- "3": "Albuquerque_New_Mexico_Temple,_Color_Aged.jpg",
- "4": "Albuquerque_New_Mexico_Temple,_Aged.jpg",
- "5": "Albuquerque_New_Mexico_Temple_Before_Sunrise.jpg",
- "6": "Albuquerque_New_Mexico_Temple,_First_Light.jpg",
- "7": "Albequerque_New_Mexico_Temple.jpg",
- "8": "Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
- "9": "Albuquerque_New_Mexico_Temple,_Albuquerque_NM.jpg",
- "10": "Albuquerque_New_Mexico_Temple,_Black_and_white.jpg",
- "11": "Albuquerque_New_Mexico_Temple,_Holiness_to_the_Lord.jpg",
- "12": "Albuquerque_New_Mexico_Temple,_Entrance.jpg"
+ "1": {
+  "file": "Albuquerque_New_Mexico_Temple,_Albuquerque_NM.jpg",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "2": {
+  "file": "Albuquerque_New_Mexico_Temple,_Aged.jpg",
+  "year": 2008,
+  "width": 1787,
+  "height": 1187
+ },
+ "3": {
+  "file": "Albuquerque_New_Mexico_Temple,_Color.jpg",
+  "year": 2008,
+  "width": 1787,
+  "height": 1187
+ },
+ "4": {
+  "file": "Albuquerque_New_Mexico_Temple,_Holiness_to_the_Lord.jpg",
+  "year": 2008,
+  "width": 1506,
+  "height": 1000
+ },
+ "5": {
+  "file": "Albuquerque_New_Mexico_Temple_Before_Sunrise.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1000
+ },
+ "6": {
+  "file": "Albuquerque_New_Mexico_Temple,_First_Light.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1000
+ },
+ "7": {
+  "file": "Albuquerque_New_Mexico_Temple,_Color_Aged.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1000
+ },
+ "8": {
+  "file": "Albuquerque_New_Mexico_Temple,_Black_and_white.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1000
+ },
+ "9": {
+  "file": "Albuquerque_New_Mexico_Temple,_Entrance.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1000
+ },
+ "10": {
+  "file": "Albequerque_New_Mexico_Temple.jpg",
+  "year": 2008,
+  "width": 1286,
+  "height": 854
+ },
+ "11": {
+  "file": "Albuquerque_New_Mexico_Temple,_Sunstone.jpg",
+  "year": 2008,
+  "width": 1000,
+  "height": 1500
+ },
+ "12": {
+  "file": "Albuquerque_New_Mexico_Temple,_Full_Moon.jpg",
+  "year": 2008,
+  "width": 1000,
+  "height": 1500
+ },
+ "13": {
+  "file": "Albuquerque_New_Mexico_Temple_by_a4gpa.jpeg",
+  "year": 2007,
+  "width": 3008,
+  "height": 2000
+ },
+ "14": {
+  "file": "Albuquerque_New_Mexico_Temple_sunset_by_a4gpa.jpeg",
+  "year": 2007,
+  "width": 3008,
+  "height": 2000
+ },
+ "15": {
+  "file": "Albuquerque_New_Mexico_Temple,_Crescent_Moon.jpg",
+  "year": 2008,
+  "width": 996,
+  "height": 1500
+ }
 }

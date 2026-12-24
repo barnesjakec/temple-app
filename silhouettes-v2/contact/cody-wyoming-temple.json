@@ -1,6 +1,26 @@
 {
- "1": "Star_Valley_Wyoming_Temple_2016-11-28.jpg",
- "2": "MormonHandcartHistoricalSite_2.JPG",
- "3": "MormonHandcartHistoricalSite_1.JPG",
- "4": "Martins_cove_visitors.jpg"
+ "1": {
+  "file": "Star_Valley_Wyoming_Temple_2016-11-28.jpg",
+  "year": 2016,
+  "width": 3244,
+  "height": 1822
+ },
+ "2": {
+  "file": "MormonHandcartHistoricalSite_2.JPG",
+  "year": 2007,
+  "width": 1600,
+  "height": 1200
+ },
+ "3": {
+  "file": "MormonHandcartHistoricalSite_1.JPG",
+  "year": 2007,
+  "width": 1200,
+  "height": 1600
+ },
+ "4": {
+  "file": "Martins_cove_visitors.jpg",
+  "year": 2005,
+  "width": 1416,
+  "height": 1044
+ }
 }

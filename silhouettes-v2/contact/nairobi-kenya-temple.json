@@ -1,14 +1,116 @@
 {
- "1": "Siri_Guru_Singh_Sabha_(32461151).jpeg",
- "2": "Hindu_temple_in_Nairobi_Kenya.jpg",
- "3": "Nairobi_Murugan_Temple_building.jpg",
- "4": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978361).jpg",
- "5": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978370).jpg",
- "6": "Rice_roti_dal_sabji_kheer_-Nairobi-Kenya-17.jpg",
- "7": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978378).jpg",
- "8": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978373).jpg",
- "9": "Nairobi_Murugan_Temple_banner.jpg",
- "10": "Puri_sabji_fry_-Nairobi-Kenya-12.jpg",
- "11": "Rice_puri_sabji_alu_kheer-Nairobi-Kenya-11.jpg",
- "12": "Puri_curry_veg_biriyani_curd_sweet-Nairobi-Kenya-28.jpg"
+ "1": {
+  "file": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978370).jpg",
+  "year": 2026,
+  "width": 1616,
+  "height": 1080
+ },
+ "2": {
+  "file": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978378).jpg",
+  "year": 2026,
+  "width": 1579,
+  "height": 1055
+ },
+ "3": {
+  "file": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978361).jpg",
+  "year": 2026,
+  "width": 1481,
+  "height": 1008
+ },
+ "4": {
+  "file": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978373).jpg",
+  "year": 2026,
+  "width": 1317,
+  "height": 1079
+ },
+ "5": {
+  "file": "Justified_Accord_2027_planners_integrate_innovation_during_mid-planning_event_(9978375).jpg",
+  "year": 2026,
+  "width": 1252,
+  "height": 837
+ },
+ "6": {
+  "file": "Nairobi_Murugan_Temple_banner.jpg",
+  "year": 2025,
+  "width": 4080,
+  "height": 3060
+ },
+ "7": {
+  "file": "Nairobi_Murugan_Temple_building.jpg",
+  "year": 2025,
+  "width": 4080,
+  "height": 3060
+ },
+ "8": {
+  "file": "Nairobi_Murugan_Temple_gate.jpg",
+  "year": 2025,
+  "width": 3060,
+  "height": 4080
+ },
+ "9": {
+  "file": "ISKCON_Temple,_Nairobi,_Kenya_Aug_10,_2025_03-28-08_PM.jpeg",
+  "year": 2025,
+  "width": 2268,
+  "height": 4032
+ },
+ "10": {
+  "file": "Rimyjainn.jpg",
+  "year": 2020,
+  "width": 720,
+  "height": 1280
+ },
+ "11": {
+  "file": "Puri_sabji_fry_-Nairobi-Kenya-12.jpg",
+  "year": 2019,
+  "width": 4032,
+  "height": 2268
+ },
+ "12": {
+  "file": "Rice_puri_sabji_alu_kheer-Nairobi-Kenya-11.jpg",
+  "year": 2019,
+  "width": 4032,
+  "height": 2268
+ },
+ "13": {
+  "file": "Siri_Guru_Singh_Sabha_(32461151).jpeg",
+  "year": 2013,
+  "width": 1500,
+  "height": 1008
+ },
+ "14": {
+  "file": "Hindu_temple_in_Nairobi_Kenya.jpg",
+  "year": 2010,
+  "width": 3888,
+  "height": 2600
+ },
+ "15": {
+  "file": "Rice_roti_dal_sabji_kheer_-Nairobi-Kenya-17.jpg",
+  "year": 2019,
+  "width": 4032,
+  "height": 2268
+ },
+ "16": {
+  "file": "Puri_curry_veg_biriyani_curd_sweet-Nairobi-Kenya-28.jpg",
+  "year": 2019,
+  "width": 3264,
+  "height": 1836
+ },
+ "17": {
+  "file": "Gurdwara_Bazar_at_Nairobi,_Kenya,_1939.jpg",
+  "year": 1939,
+  "width": 2430,
+  "height": 1525
+ },
+ "18": {
+  "file": "Photograph_of_Kenyan_Sikh_pioneers_in-front_of_Gurdwara_Sahib_Railway_Landhies_in_Nairobi,_Kenya,_1903.jpg",
+  "year": 1903,
+  "width": 2048,
+  "height": 1462
+ },
+ "19": {
+  "file": "Sikh_ladies_from_Nairobi_at_the_opening_of_the_gurdwara_at_Thika,_Kenya,_ca.1924_or_1934.jpg",
+  "year": 1924,
+  "width": 2388,
+  "height": 1738
+ }
 }

@@ -1,9 +1,80 @@
 {
- "1": "Frankfurt-Germany-Temple-msu-0888-0913.jpg",
- "2": "Frankfurt-Germany-Temple-msu-1463-0845.jpg",
- "3": "Frankfurt-Germany-Temple-msu-1463-0853.jpg",
- "4": "Frankfurt-Germany-Temple-msu-1463-0859.jpg",
- "5": "Frankfurt_Tempel_mit_Turm_2005_08_26.JPG",
- "6": "Frankfurt-Tempel_-_Eingang2.JPG",
- "7": "Frankfurt-Tempel_-_Beet.JPG"
+ "1": {
+  "file": "Frankfurt-Germany-Temple-msu-1463-0853.jpg",
+  "year": 2024,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "Frankfurt-Germany-Temple-msu-0888-0913.jpg",
+  "year": 2024,
+  "width": 6000,
+  "height": 4000
+ },
+ "3": {
+  "file": "Frankfurt-Germany-Temple-msu-1463-0859.jpg",
+  "year": 2024,
+  "width": 5552,
+  "height": 3123
+ },
+ "4": {
+  "file": "Frankfurt-Germany-Temple-msu-1463-0845.jpg",
+  "year": 2024,
+  "width": 5482,
+  "height": 3655
+ },
+ "5": {
+  "file": "Frankfurt-Germany-Temple-msu-1463-0876.jpg",
+  "year": 2024,
+  "width": 3853,
+  "height": 5780
+ },
+ "6": {
+  "file": "Frankfurt-Germany-Temple-msu-1463-0871.jpg",
+  "year": 2024,
+  "width": 3375,
+  "height": 6000
+ },
+ "7": {
+  "file": "Frankfurt-Germany-Temple-msu-0888-.jpg",
+  "year": 2024,
+  "width": 1499,
+  "height": 2248
+ },
+ "8": {
+  "file": "Frankfurt-Tempel_-_Beet.JPG",
+  "year": 2007,
+  "width": 1280,
+  "height": 960
+ },
+ "9": {
+  "file": "Frankfurt-Tempel_-_Eingang2.JPG",
+  "year": 2007,
+  "width": 1280,
+  "height": 960
+ },
+ "10": {
+  "file": "Frankfurt-Tempel_-_Eingang.JPG",
+  "year": 2007,
+  "width": 960,
+  "height": 1280
+ },
+ "11": {
+  "file": "Frankfurt-Tempel_-_Turm.JPG",
+  "year": 2007,
+  "width": 960,
+  "height": 1280
+ },
+ "12": {
+  "file": "Frankfurt_Tempel_mit_Turm_2005_08_26.JPG",
+  "year": 2005,
+  "width": 1984,
+  "height": 1488
+ },
+ "13": {
+  "file": "Eingang_Frankfurt_Tempel_2005_08_26.JPG",
+  "year": 2005,
+  "width": 1488,
+  "height": 1984
+ }
 }

@@ -1,10 +1,116 @@
 {
- "1": "Moses_Lake_Washington_Temple_zoom.jpg",
- "2": "Moses_Lake_Washington_Temple_from_parking_lot.jpg",
- "3": "Moses_Lake_Temple.jpg",
- "4": "Flor_amarilla_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
- "5": "Flores_anaranjadas_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
- "6": "Flores_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
- "7": "Flores_rosadas_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
- "8": "Flor_blanquecina_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg"
+ "1": {
+  "file": "Moses_Lake_Washington_Temple_from_parking_lot.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "2": {
+  "file": "Moses_Lake_Washington_Temple_zoom.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 3072
+ },
+ "3": {
+  "file": "Moses_Lake_Washington_Temple_from_front_corner.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "4": {
+  "file": "Torre_y_jardin_del_templo_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "5": {
+  "file": "Costado_y_flores_del_templo_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "6": {
+  "file": "Ventanal_y_jardin_del_templo_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "7": {
+  "file": "Costado_y_flores_rojas_del_templo_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "8": {
+  "file": "Portal_y_jardin_del_templo_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "9": {
+  "file": "Flor_amarilla_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "10": {
+  "file": "Flores_anaranjadas_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "11": {
+  "file": "Flores_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "12": {
+  "file": "Flores_rosadas_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "13": {
+  "file": "A_front_view_Moses_Lake_Temple.jpg",
+  "year": 1969,
+  "width": 4160,
+  "height": 3120
+ },
+ "14": {
+  "file": "A_view_Moses_Lake_Temple.jpg",
+  "year": 2023,
+  "width": 4160,
+  "height": 3120
+ },
+ "15": {
+  "file": "Corner_view_of_the_Moses_Lake_Washington_Temple.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "16": {
+  "file": "Fence_view_Moses_Lake_Temple.jpg",
+  "year": 1969,
+  "width": 4160,
+  "height": 3120
+ },
+ "17": {
+  "file": "Moses_Lake_Temple.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "18": {
+  "file": "Flor_blanquecina_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "19": {
+  "file": "Flores_Rojas_en_el_jard\u00edn_del_temple_de_Columbia_River.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ }
 }

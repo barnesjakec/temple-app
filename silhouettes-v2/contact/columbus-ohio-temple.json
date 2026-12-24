@@ -1,14 +1,32 @@
 {
- "1": "Guru_Nanak_Religious_Society-_Sikh_Temple_Columbus_Ohio_USA.jpg",
- "2": "Sri_Lakshmi_Ganapathi_Temple_Columbus_Ohio_USA.jpg",
- "3": "Columbus_Ohio_Temple_2017.jpg",
- "4": "Sai_Baba_Temple_Columbus_Ohio_USA.jpg",
- "5": "Sri_Lakshmi_Ganapathi_Temple_Columbus_Ohio_USA_2022.jpg",
- "6": "Sri_Sai_Baba_Temple,_Lewis_Center,_Ohio.jpg",
- "7": "Columbus_Ohio_Temple_2005.jpg",
- "8": "Bharatiya_Hindu_Temple_Columbus_Ohio_USA.jpg",
- "9": "Columbus_Ohio_Temple.JPG",
- "10": "BAPS_Shri_Swaminarayan_Mandir_Columbus_Ohio_USA.jpg",
- "11": "Columbus_Ohio_Temple_2008.jpg",
- "12": "Masonic_Temple_\u2014_Columbus,_Ohio.jpg"
+ "1": {
+  "file": "Sri_Lakshmi_Ganapathi_Temple_Columbus_Ohio_USA_2022.jpg",
+  "year": 2022,
+  "width": 3512,
+  "height": 2386
+ },
+ "2": {
+  "file": "Columbus_Ohio_Temple_2017.jpg",
+  "year": 2017,
+  "width": 4032,
+  "height": 3021
+ },
+ "3": {
+  "file": "Columbus_Ohio_Temple_2008.jpg",
+  "year": 2008,
+  "width": 1642,
+  "height": 912
+ },
+ "4": {
+  "file": "Columbus_Ohio_Temple.JPG",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ },
+ "5": {
+  "file": "Columbus_Ohio_Temple_2005.jpg",
+  "year": 2006,
+  "width": 2048,
+  "height": 1536
+ }
 }

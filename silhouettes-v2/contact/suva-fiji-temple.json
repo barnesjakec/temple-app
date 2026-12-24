@@ -1,4 +1,8 @@
 {
- "1": "Suva_Fiji_Temple.jpg",
- "2": "Suva_Fiji_Temple_by_bhaskarroo_cropped.jpg"
+ "1": {
+  "file": "Suva_Fiji_Temple.jpg",
+  "year": 2007,
+  "width": 700,
+  "height": 500
+ }
 }

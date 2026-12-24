@@ -1,14 +1,122 @@
 {
- "1": "Il\u00ea_Ax\u00e9_As\u00edp\u00e1-11534.jpg",
- "2": "Il\u00e9_Ax\u00e9_As\u00edp\u00e1-11553.jpg",
- "3": "Il\u00ea_Ax\u00e9_As\u00edp\u00e1-11511.jpg",
- "4": "Singapore_Plumeria_(504522639).jpg",
- "5": "Il\u00ea_Ax\u00e9_As\u00edp\u00e1-11525.jpg",
- "6": "Plumiera_(433820892).jpg",
- "7": "Suche_(505912617).jpg",
- "8": "Alhel\u00ed_cimarr\u00f3n_(504522675).jpg",
- "9": "Plumeria_obtusa_'Singapore_White'_(433859652).jpg",
- "10": "Alhel\u00ed_Cimarr\u00f3n_(433838045).jpg",
- "11": "Flor_de_Leche_(meaning_milk_flower)_(433822493).jpg",
- "12": "Singapore_Plumeria_(386525231).jpg"
+ "1": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_06.jpg",
+  "year": 2026,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_07.jpg",
+  "year": 2026,
+  "width": 6000,
+  "height": 4000
+ },
+ "3": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_11.jpg",
+  "year": 2026,
+  "width": 6000,
+  "height": 4000
+ },
+ "4": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_04.jpg",
+  "year": 2026,
+  "width": 5830,
+  "height": 3887
+ },
+ "5": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_13.jpg",
+  "year": 2026,
+  "width": 5663,
+  "height": 3775
+ },
+ "6": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_03.jpg",
+  "year": 2026,
+  "width": 5590,
+  "height": 3727
+ },
+ "7": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_12.jpg",
+  "year": 2026,
+  "width": 5511,
+  "height": 3674
+ },
+ "8": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_01.jpg",
+  "year": 2026,
+  "width": 5507,
+  "height": 3671
+ },
+ "9": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_05.jpg",
+  "year": 2026,
+  "width": 5507,
+  "height": 3671
+ },
+ "10": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_10.jpg",
+  "year": 2026,
+  "width": 5474,
+  "height": 3649
+ },
+ "11": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_08.jpg",
+  "year": 2026,
+  "width": 5451,
+  "height": 3634
+ },
+ "12": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_02.jpg",
+  "year": 2026,
+  "width": 5387,
+  "height": 3591
+ },
+ "13": {
+  "file": "Il\u00ea_Ax\u00e9_As\u00edp\u00e1-11534.jpg",
+  "year": 2017,
+  "width": 6000,
+  "height": 4000
+ },
+ "14": {
+  "file": "Sao_Paulo_Brazil_Temple.jpg",
+  "year": 2006,
+  "width": 978,
+  "height": 1087
+ },
+ "15": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_16.jpg",
+  "year": 2026,
+  "width": 5358,
+  "height": 3572
+ },
+ "16": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_09.jpg",
+  "year": 2026,
+  "width": 4983,
+  "height": 3322
+ },
+ "17": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_15.jpg",
+  "year": 2026,
+  "width": 5344,
+  "height": 3563
+ },
+ "18": {
+  "file": "23fev26_-_Sess\u00e3o_Solene_-_A_Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_14.jpg",
+  "year": 2026,
+  "width": 5238,
+  "height": 3492
+ },
+ "19": {
+  "file": "O_livro_de_mormon.jpg",
+  "year": 2010,
+  "width": 3105,
+  "height": 4890
+ },
+ "20": {
+  "file": "Tr\u00edplice_Livro_de_M\u00f3rmon,_Doutrina_e_Conv\u00eanios,_e_P\u00e9riola_de_Grande_Valor.jpg",
+  "year": 2024,
+  "width": 803,
+  "height": 1280
+ }
 }

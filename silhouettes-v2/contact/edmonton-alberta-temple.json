@@ -1,6 +1,20 @@
 {
- "1": "Sikh_Temple_Manning_Drive_Edmonton_Alberta_Canada_01A.jpg",
- "2": "Mormon_Temple_Edmonton_Alberta_Canada_01.jpg",
- "3": "Edmonton_Alberta_Temple_at_Dusk_by_tylermhawkins.jpeg",
- "4": "Nanaksar_Gurdwara_Edmonton.jpg"
+ "1": {
+  "file": "Mormon_Temple_Edmonton_Alberta_Canada_01.jpg",
+  "year": 2008,
+  "width": 3888,
+  "height": 2592
+ },
+ "2": {
+  "file": "Sikh_Temple_Manning_Drive_Edmonton_Alberta_Canada_01A.jpg",
+  "year": 2008,
+  "width": 3450,
+  "height": 2300
+ },
+ "3": {
+  "file": "Edmonton_Alberta_Temple_at_Dusk_by_tylermhawkins.jpeg",
+  "year": 2006,
+  "width": 2592,
+  "height": 1944
+ }
 }

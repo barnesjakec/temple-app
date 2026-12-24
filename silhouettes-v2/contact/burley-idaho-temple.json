@@ -1,3 +1,32 @@
 {
- "1": "Burley_Idaho_Temple_side_view.jpg"
+ "1": {
+  "file": "Burley_Idaho_Temple_side_view.jpg",
+  "year": 2025,
+  "width": 4080,
+  "height": 3072
+ },
+ "2": {
+  "file": "Flag_at_the_Burley_Idaho_Temple.jpg",
+  "year": 2025,
+  "width": 3072,
+  "height": 4080
+ },
+ "3": {
+  "file": "Burley_Idaho_Temple_tower.jpg",
+  "year": 2025,
+  "width": 3072,
+  "height": 4080
+ },
+ "4": {
+  "file": "S_side_view_of_the_Burley_Idaho_Temple.jpg",
+  "year": 2025,
+  "width": 3072,
+  "height": 4080
+ },
+ "5": {
+  "file": "Flower_pot_at_the_Burley_Idaho_Temple.jpg",
+  "year": 2025,
+  "width": 3072,
+  "height": 4080
+ }
 }

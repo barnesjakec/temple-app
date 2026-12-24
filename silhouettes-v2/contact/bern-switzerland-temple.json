@@ -1,13 +1,122 @@
 {
- "1": "2018-Muenchenbuchsee-Tempel.jpg",
- "2": "TempleSuisseverso.JPG",
- "3": "TempleSuisse_maison_d'hotes.JPG",
- "4": "PorteTempleSuisse1.JPG",
- "5": "PorteTempleSuisse4.JPG",
- "6": "PorteTempleSuisse3.JPG",
- "7": "PorteTempleSuisse2.JPG",
- "8": "TempleSuisseplaque.JPG",
- "9": "JardinstempleSuisse.JPG",
- "10": "PortesTempleSuisse7.JPG",
- "11": "PorteTempleSuisse8.JPG"
+ "1": {
+  "file": "2018-Muenchenbuchsee-Tempel.jpg",
+  "year": 2018,
+  "width": 1280,
+  "height": 1280
+ },
+ "2": {
+  "file": "Bern_Switzerland_Temple.jpg",
+  "year": 2017,
+  "width": 1813,
+  "height": 2250
+ },
+ "3": {
+  "file": "PortesTempleSuisse7.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "4": {
+  "file": "PorteTempleSuisse1.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "5": {
+  "file": "PorteTempleSuisse2.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "6": {
+  "file": "PorteTempleSuisse4.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "7": {
+  "file": "PorteTempleSuisse8.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "8": {
+  "file": "TempleSuisse_maison_d'hotes.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "9": {
+  "file": "TempleSuisseplaque.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "10": {
+  "file": "PorteTempleSuisse3.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "11": {
+  "file": "JardinstempleSuisse.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "12": {
+  "file": "TempleSuisseverso.JPG",
+  "year": 2010,
+  "width": 2288,
+  "height": 1712
+ },
+ "13": {
+  "file": "LDS_Bern_Switzerland_Temple.jpg",
+  "year": 2008,
+  "width": 1920,
+  "height": 2560
+ },
+ "14": {
+  "file": "PorteTempleSuisse6.JPG",
+  "year": 2010,
+  "width": 1712,
+  "height": 2288
+ },
+ "15": {
+  "file": "TempleSuisse_drapeau.JPG",
+  "year": 2010,
+  "width": 1712,
+  "height": 2288
+ },
+ "16": {
+  "file": "TempleSuisseBernec\u00f4t\u00e9.JPG",
+  "year": 2010,
+  "width": 1712,
+  "height": 2288
+ },
+ "17": {
+  "file": "TempleSuisseHiv1.JPG",
+  "year": 2008,
+  "width": 1712,
+  "height": 2288
+ },
+ "18": {
+  "file": "TempleSuisseMoroni.JPG",
+  "year": 2010,
+  "width": 1712,
+  "height": 2288
+ },
+ "19": {
+  "file": "Bern_Tempel_6_September_2006.JPG",
+  "year": 2006,
+  "width": 1536,
+  "height": 2048
+ },
+ "20": {
+  "file": "ETH-BIB-Zollikofen,_Mormonentempel-LBS_H1-019650.tif",
+  "year": 1956,
+  "width": 6704,
+  "height": 4723
+ }
 }

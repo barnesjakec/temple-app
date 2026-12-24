@@ -1,5 +1,104 @@
 {
- "1": "Helena_Montana_Temple_alternate_view.jpg",
- "2": "Helena_Montana_Temple.jpg",
- "3": "Helena_Montana_Temple_inscription.jpg"
+ "1": {
+  "file": "Helena_Montana_Temple_alternate_view.jpg",
+  "year": 2024,
+  "width": 8160,
+  "height": 6144
+ },
+ "2": {
+  "file": "Helena_Montana_Temple_inscription.jpg",
+  "year": 2023,
+  "width": 8160,
+  "height": 6144
+ },
+ "3": {
+  "file": "Helena_Montana_Temple.jpg",
+  "year": 2023,
+  "width": 1312,
+  "height": 1206
+ },
+ "4": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_03.jpg",
+  "year": 2017,
+  "width": 4608,
+  "height": 2765
+ },
+ "5": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_02.jpg",
+  "year": 2017,
+  "width": 4512,
+  "height": 2707
+ },
+ "6": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_01.jpg",
+  "year": 2017,
+  "width": 4183,
+  "height": 2353
+ },
+ "7": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_07.jpg",
+  "year": 2017,
+  "width": 4080,
+  "height": 3060
+ },
+ "8": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_04.jpg",
+  "year": 2017,
+  "width": 3861,
+  "height": 2317
+ },
+ "9": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_05.jpg",
+  "year": 2017,
+  "width": 3404,
+  "height": 4539
+ },
+ "10": {
+  "file": "Confederate_Memorial_Fountain_(Helena,_Montana)_06.jpg",
+  "year": 2017,
+  "width": 2818,
+  "height": 4227
+ },
+ "11": {
+  "file": "Algeria_Shrine_Temple_(2012)_-_Lewis_and_Clark_County,_Montana.png",
+  "year": 2012,
+  "width": 1600,
+  "height": 1200
+ },
+ "12": {
+  "file": "Temple_Emanu-El_(2012)_-_Lewis_and_Clark_County,_Montana.png",
+  "year": 2012,
+  "width": 1600,
+  "height": 1200
+ },
+ "13": {
+  "file": "Temple_Emanu-El_marker.jpg",
+  "year": 2012,
+  "width": 1280,
+  "height": 1024
+ },
+ "14": {
+  "file": "Temple_Emanu-El_01.jpg",
+  "year": 2012,
+  "width": 834,
+  "height": 669
+ },
+ "15": {
+  "file": "Temple_Emanu-El_02.jpg",
+  "year": 2012,
+  "width": 1149,
+  "height": 840
+ },
+ "16": {
+  "file": "Algeria_Shrine_Temple.jpg",
+  "year": 2011,
+  "width": 1344,
+  "height": 1884
+ },
+ "17": {
+  "file": "L.D.S._Temple_Cardston_AB.jpg",
+  "year": 1930,
+  "width": 3719,
+  "height": 2506
+ }
 }

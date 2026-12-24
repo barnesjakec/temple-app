@@ -1,4 +1,8 @@
 {
- "1": "Anchorage_Alaska_Temple_by_artchase.jpg",
- "2": "Anchorage_Alaska_Temple_entrance_by_artchase.jpg"
+ "1": {
+  "file": "Anchorage_Alaska_Temple_by_artchase.jpg",
+  "year": 2005,
+  "width": 2560,
+  "height": 1920
+ }
 }

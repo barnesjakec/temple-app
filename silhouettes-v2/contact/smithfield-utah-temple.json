@@ -1,8 +1,50 @@
 {
- "1": "Smithfield_Utah_Temple,_February_2025.jpg",
- "2": "Smithfield_Utah_Temple,_August_2023.jpg",
- "3": "Centre_conf\u00e9rence.jpg",
- "4": "Eyes_Westward_P6081139.jpg",
- "5": "SmithfieldUtahTemple.jpg",
- "6": "10082022SmithfieldUtahTemple-03.jpg"
+ "1": {
+  "file": "Smithfield_Utah_Temple,_February_2025.jpg",
+  "year": 2025,
+  "width": 3209,
+  "height": 2130
+ },
+ "2": {
+  "file": "Smithfield_Utah_Temple,_August_2023.jpg",
+  "year": 2023,
+  "width": 9248,
+  "height": 6936
+ },
+ "3": {
+  "file": "10082022SmithfieldUtahTemple-03.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "4": {
+  "file": "SmithfieldUtahTemple.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "5": {
+  "file": "BountifulTemple.jpg",
+  "year": 2019,
+  "width": 1170,
+  "height": 1551
+ },
+ "6": {
+  "file": "Eyes_Westward_P6081139.jpg",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "7": {
+  "file": "LDS_Membership_in_Utah.PNG",
+  "year": 2009,
+  "width": 635,
+  "height": 441
+ },
+ "8": {
+  "file": "Centre_conf\u00e9rence.jpg",
+  "year": 2008,
+  "width": 2560,
+  "height": 1920
+ }
 }

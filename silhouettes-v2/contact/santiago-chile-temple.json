@@ -1,7 +1,56 @@
 {
- "1": "Templo_de_Santiago,_Providencia,_Santiago_20250603_01.jpg",
- "2": "Templo_de_Santiago_de_Chile_A74190820240728.jpg",
- "3": "Templo_de_Santiago,_Providencia,_Santiago_20250603_03.jpg",
- "4": "Ceremonia_de_la_primera_palada_de_la_construcci\u00f3n_del_Templo._Carlos_A._Cifuentes_junto_a_Spencer_W._Kimball._30_de_mayo_de_1981_(2).jpg",
- "5": "(May_30,_1981)._In_this_image_Carlos_A._Cifuentes_and_Spencer_W._Kimball.jpg"
+ "1": {
+  "file": "Templo_de_Santiago,_Providencia,_Santiago_20250603_01.jpg",
+  "year": 2025,
+  "width": 4000,
+  "height": 2667
+ },
+ "2": {
+  "file": "Templo_de_Santiago,_Providencia,_Santiago_20250603_03.jpg",
+  "year": 2025,
+  "width": 3196,
+  "height": 2131
+ },
+ "3": {
+  "file": "Templo_de_Santiago,_Providencia,_Santiago_20250603_02.jpg",
+  "year": 2025,
+  "width": 2299,
+  "height": 3449
+ },
+ "4": {
+  "file": "Templo_de_Santiago_de_Chile_A74190820240728.jpg",
+  "year": 2024,
+  "width": 5849,
+  "height": 3899
+ },
+ "5": {
+  "file": "Templo_de_Santiago,_Providencia_20220501_01.jpg",
+  "year": 2022,
+  "width": 3063,
+  "height": 4594
+ },
+ "6": {
+  "file": "Templo_de_Santiago,_Providencia_20220501_02.jpg",
+  "year": 2022,
+  "width": 3003,
+  "height": 4504
+ },
+ "7": {
+  "file": "(May_30,_1981)._In_this_image_Carlos_A._Cifuentes_and_Spencer_W._Kimball.jpg",
+  "year": 2014,
+  "width": 1936,
+  "height": 1936
+ },
+ "8": {
+  "file": "Santiago_Chile_Temple.jpg",
+  "year": 2006,
+  "width": 624,
+  "height": 854
+ },
+ "9": {
+  "file": "Ceremonia_de_la_primera_palada_de_la_construcci\u00f3n_del_Templo._Carlos_A._Cifuentes_junto_a_Spencer_W._Kimball._30_de_mayo_de_1981_(2).jpg",
+  "year": 1981,
+  "width": 1257,
+  "height": 734
+ }
 }

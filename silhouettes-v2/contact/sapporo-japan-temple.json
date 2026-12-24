@@ -1,14 +1,38 @@
 {
- "1": "Nishi_Honganji_Sapporo_Betsuin3.jpg",
- "2": "Sapporo_LDS_Temple_2.jpg",
- "3": "Myokaku-ji_of_Sapporo.jpg",
- "4": "Nishi_Honganji_Sapporo_Betsuin2.jpg",
- "5": "Gate,_Higashi_Hongan-ji_Sapporo_Betsuin_-_Mar_5,_2024.jpg",
- "6": "Sapporo_LDS_Temple_1.jpg",
- "7": "Jizo_on_Mount_Maru_in_Sapporo_(18).jpg",
- "8": "Butsugan-ji_of_Sapporo.jpg",
- "9": "Shin_Zenkouji.jpg",
- "10": "Sapporo_LDS_Temple_4.jpg",
- "11": "Jizo-ji_of_Sapporo.jpg",
- "12": "220722_Historical_Village_of_Hokkaido_Sapporo_Hokkaido_Japan61s5.jpg"
+ "1": {
+  "file": "Gate,_Higashi_Hongan-ji_Sapporo_Betsuin_-_Mar_5,_2024.jpg",
+  "year": 2024,
+  "width": 6000,
+  "height": 3375
+ },
+ "2": {
+  "file": "Sapporo_LDS_Temple_2.jpg",
+  "year": 2016,
+  "width": 1200,
+  "height": 800
+ },
+ "3": {
+  "file": "Sapporo_LDS_Temple_4.jpg",
+  "year": 2016,
+  "width": 1200,
+  "height": 800
+ },
+ "4": {
+  "file": "Sapporo_LDS_Temple_1.jpg",
+  "year": 2016,
+  "width": 1200,
+  "height": 800
+ },
+ "5": {
+  "file": "Sapporo_LDS_Temple_3.jpg",
+  "year": 2016,
+  "width": 1200,
+  "height": 800
+ },
+ "6": {
+  "file": "Sapporo_Japan_Temple.jpg",
+  "year": 2011,
+  "width": 1224,
+  "height": 1009
+ }
 }

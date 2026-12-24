@@ -1,14 +1,26 @@
 {
- "1": "Haei_Sau_Buddhist_Temple.jpg",
- "2": "Buenos_Aires_Argentina_Temple_by_nadiamercer_crop.jpeg",
- "3": "Templo_Jud\u00edo_Beit_Jabad_Puerto_Madero_Andr\u00e9s_(Andr\u00e1s)_K\u00e1lnay.JPG",
- "4": "Iglesia_De_Los_Mormones_(231790269).jpeg",
- "5": "Reloj_Luis_XVI_Museo_de_Arte_Decorativo,_Buenos_Aires._02.jpg",
- "6": "Reloj_Luis_XVI_Museo_de_Arte_Decorativo,_Buenos_Aires._01.jpg",
- "7": "Primer_Wikiencuentro_en_Buenos_Aires_2015_04.JPG",
- "8": "Primer_Wikiencuentro_en_Buenos_Aires_2015_08.JPG",
- "9": "Primer_Wikiencuentro_en_Buenos_Aires_2015_05.JPG",
- "10": "Primer_Wikiencuentro_en_Buenos_Aires_2015_06.JPG",
- "11": "Primer_Wikiencuentro_en_Buenos_Aires_2015_07.JPG",
- "12": "Primer_Wikiencuentro_en_Buenos_Aires_2015_02.JPG"
+ "1": {
+  "file": "Haei_Sau_Buddhist_Temple.jpg",
+  "year": 2022,
+  "width": 2560,
+  "height": 1920
+ },
+ "2": {
+  "file": "Iglesia_De_Los_Mormones_(231790269).jpeg",
+  "year": 2017,
+  "width": 2048,
+  "height": 1365
+ },
+ "3": {
+  "file": "Ciudad_Evita_desde_Ricchieri.JPG",
+  "year": 2012,
+  "width": 3240,
+  "height": 4320
+ },
+ "4": {
+  "file": "Buenos_Aires_Argentina_Temple_by_nadiamercer.jpeg",
+  "year": 2007,
+  "width": 3072,
+  "height": 2304
+ }
 }

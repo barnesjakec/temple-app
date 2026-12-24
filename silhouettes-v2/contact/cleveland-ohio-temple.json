@@ -1,14 +1,44 @@
 {
- "1": "David_Roberts_-_Ruins_of_the_Eastern_Portico_of_the_Temple_of_Baalbec_-_1927.82_-_Cleveland_Museum_of_Art.tif",
- "2": "Cleveland_Ohio_Temple_2026-1.jpg",
- "3": "Cleveland_Temple_east_1.jpg",
- "4": "Cleveland_Temple_east_2.jpg",
- "5": "David_Roberts_-_Circular_Temple_at_Baalbec_-_1927.130_-_Cleveland_Museum_of_Art.jpg",
- "6": "The_Temple_-_Cleveland,_OH.jpg",
- "7": "David_Roberts_-_Circular_Temple_at_Baalbec_-_1927.130_-_Cleveland_Museum_of_Art.tif",
- "8": "Cleveland_Temple_aux_2026.jpg",
- "9": "Cleveland_Temple_southwest.jpg",
- "10": "Cleveland_Temple_southeast.jpg",
- "11": "Cleveland_Ohio_Temple_west_2026.jpg",
- "12": "Cleveland_Masonic_Lodge,_Midtown,_Cleveland,_OH_(28611277458).jpg"
+ "1": {
+  "file": "Cleveland_Ohio_Temple_west_2026.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Cleveland_Ohio_Temple_2026-1.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "Cleveland_Temple_east_1.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "Cleveland_Temple_southeast.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "5": {
+  "file": "Cleveland_Temple_aux_2026.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "6": {
+  "file": "Cleveland_Temple_east_2.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "7": {
+  "file": "Cleveland_Temple_southwest.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ }
 }

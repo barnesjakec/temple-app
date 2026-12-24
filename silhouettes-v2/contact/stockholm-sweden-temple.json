@@ -1,8 +1,50 @@
 {
- "1": "Templet_i_Stockholm_2017d.jpg",
- "2": "Templet_i_Stockholm_2017b.jpg",
- "3": "Templet_i_Stockholm_2017a.jpg",
- "4": "Stockholm_Temple_guest_house.jpg",
- "5": "Reconstruction_of_Stockholm_Sweden_Temple.jpg",
- "6": "Templet_i_Stockholm_2017c.jpg"
+ "1": {
+  "file": "Reconstruction_of_Stockholm_Sweden_Temple.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Templet_i_Stockholm_2017d.jpg",
+  "year": 2017,
+  "width": 3872,
+  "height": 2592
+ },
+ "3": {
+  "file": "Templet_i_Stockholm_2017c.jpg",
+  "year": 2017,
+  "width": 3456,
+  "height": 4608
+ },
+ "4": {
+  "file": "Templet_i_Stockholm_2017b.jpg",
+  "year": 2017,
+  "width": 3428,
+  "height": 2289
+ },
+ "5": {
+  "file": "Templet_i_Stockholm_2017a.jpg",
+  "year": 2017,
+  "width": 3132,
+  "height": 2090
+ },
+ "6": {
+  "file": "Mormontempel.JPG",
+  "year": 2009,
+  "width": 640,
+  "height": 480
+ },
+ "7": {
+  "file": "Mormonskylt.JPG",
+  "year": 2006,
+  "width": 640,
+  "height": 480
+ },
+ "8": {
+  "file": "Stockholm_Temple_guest_house.jpg",
+  "year": 2005,
+  "width": 2304,
+  "height": 1728
+ }
 }

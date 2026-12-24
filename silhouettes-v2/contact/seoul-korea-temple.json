@@ -1,12 +1,110 @@
 {
- "1": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c1.png",
- "2": "Gwanseeumbosam.jpg",
- "3": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_03.jpg",
- "4": "Hakdoam_kawanum_00271.jpg",
- "5": "Hakdoam_kawanum_07535.jpg",
- "6": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c12.jpg",
- "7": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c1.jpg",
- "8": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_05.jpg",
- "9": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_10.jpg",
- "10": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_01.jpg"
+ "1": {
+  "file": "Hakdoam_kawanum_00271.jpg",
+  "year": 2020,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "Hakdoam_kawanum_07535.jpg",
+  "year": 2020,
+  "width": 5168,
+  "height": 3448
+ },
+ "3": {
+  "file": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c12.jpg",
+  "year": 2019,
+  "width": 7952,
+  "height": 5304
+ },
+ "4": {
+  "file": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c1.jpg",
+  "year": 2019,
+  "width": 7952,
+  "height": 5304
+ },
+ "5": {
+  "file": "Gwanseeumbosam.jpg",
+  "year": 2019,
+  "width": 7952,
+  "height": 5304
+ },
+ "6": {
+  "file": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c1_\ud559\ub3c4\uc554.jpg",
+  "year": 2019,
+  "width": 5304,
+  "height": 7952
+ },
+ "7": {
+  "file": "\ub9c8\uc560\uad00\uc74c\ubcf4\uc0b4\uc88c\uc0c1.png",
+  "year": 2019,
+  "width": 1450,
+  "height": 1214
+ },
+ "8": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_03.jpg",
+  "year": 2012,
+  "width": 4272,
+  "height": 2848
+ },
+ "9": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_05.jpg",
+  "year": 2012,
+  "width": 4272,
+  "height": 2848
+ },
+ "10": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_10.jpg",
+  "year": 2012,
+  "width": 4272,
+  "height": 2848
+ },
+ "11": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_02.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "12": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_04.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "13": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_01.jpg",
+  "year": 2012,
+  "width": 2126,
+  "height": 3004
+ },
+ "14": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_06.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "15": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_07.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "16": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_08.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "17": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_09.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ },
+ "18": {
+  "file": "Seated_Bodhisattva_Carved_on_the_Rock_at_Hakdoam_temple_in_Seoul,_Korea_11.jpg",
+  "year": 2012,
+  "width": 2848,
+  "height": 4272
+ }
 }

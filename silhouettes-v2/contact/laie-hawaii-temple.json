@@ -1,14 +1,146 @@
 {
- "1": "Laie_Hawaii_Temple_(30005252553).jpg",
- "2": "Laie_Hawaii_Temple_6_(30522386722).jpg",
- "3": "Laie_Hawaii_Temple_5_(30522389282).jpg",
- "4": "Laie_Hawaii_Temple_2_(30551053461).jpg",
- "5": "Laie_Hawaii_Temple_7_(30007332244).jpg",
- "6": "2023-04-20,_Laie_Hawaii_Temple,_01.jpg",
- "7": "2018_Laie_Hawaii_Temple.jpg",
- "8": "Laie_Hawaii_Temple_8_(30007324094).jpg",
- "9": "2023-04-20,_Laie_Hawaii_Temple,_02.jpg",
- "10": "Laie_Hawaii_Temple_11_(30522331752).jpg",
- "11": "Laie_Hawaii_Temple_4_(30522393992).jpg",
- "12": "Laie_Hawaii_Temple_3_(30551063241).jpg"
+ "1": {
+  "file": "2023-04-20,_Laie_Hawaii_Temple,_01.jpg",
+  "year": 2023,
+  "width": 3991,
+  "height": 2244
+ },
+ "2": {
+  "file": "2023-04-20,_Laie_Hawaii_Temple,_02.jpg",
+  "year": 2023,
+  "width": 3966,
+  "height": 2229
+ },
+ "3": {
+  "file": "Ch\u00faa_Gi\u00easu.jpg",
+  "year": 2022,
+  "width": 1024,
+  "height": 1536
+ },
+ "4": {
+  "file": "2018_Laie_Hawaii_Temple.jpg",
+  "year": 2018,
+  "width": 4319,
+  "height": 3240
+ },
+ "5": {
+  "file": "Laie_Hawaii_Temple_10_(30007302344).jpg",
+  "year": 2016,
+  "width": 5244,
+  "height": 3546
+ },
+ "6": {
+  "file": "Laie_Hawaii_Temple_(30005252553).jpg",
+  "year": 2016,
+  "width": 5184,
+  "height": 3105
+ },
+ "7": {
+  "file": "Laie_Hawaii_Temple_8_(30007324094).jpg",
+  "year": 2016,
+  "width": 5184,
+  "height": 3456
+ },
+ "8": {
+  "file": "Laie_Hawaii_Temple_2_(30551053461).jpg",
+  "year": 2016,
+  "width": 5184,
+  "height": 3456
+ },
+ "9": {
+  "file": "Laie_Hawaii_Temple_6_(30522386722).jpg",
+  "year": 2016,
+  "width": 5184,
+  "height": 3456
+ },
+ "10": {
+  "file": "Laie_Hawaii_Temple_4_(30522393992).jpg",
+  "year": 2016,
+  "width": 5122,
+  "height": 3349
+ },
+ "11": {
+  "file": "Laie_Hawaii_Temple_11_(30522331752).jpg",
+  "year": 2016,
+  "width": 5067,
+  "height": 3186
+ },
+ "12": {
+  "file": "Fountain_(30007293404).jpg",
+  "year": 2016,
+  "width": 5008,
+  "height": 3453
+ },
+ "13": {
+  "file": "Frieze_of_the_Latter-Day_Dispensation,_Hawaii_Temple_(Juvenile_Instructor).jpg",
+  "year": 1921,
+  "width": 1593,
+  "height": 441
+ },
+ "14": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938841.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "15": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938843.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "16": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938845.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "17": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938847.jpg",
+  "year": 1917,
+  "width": 3388,
+  "height": 4367
+ },
+ "18": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938849.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "19": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938851.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "20": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938853.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "21": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938855.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "22": {
+  "file": "Hawaii_-_Mormon_Temple_-_NARA_-_23938857.jpg",
+  "year": 1917,
+  "width": 4367,
+  "height": 3388
+ },
+ "23": {
+  "file": "Laie_Hawaii_Temple_(1399).JPG",
+  "year": 2005,
+  "width": 1024,
+  "height": 768
+ },
+ "24": {
+  "file": "Laie_Hawaii_Temple_(1400).JPG",
+  "year": 2005,
+  "width": 956,
+  "height": 693
+ }
 }

@@ -1,14 +1,128 @@
 {
- "1": "Idaho_Falls_temple,_fall_2016.jpg",
- "2": "Entrance_to_the_Idaho_Falls_temple,_fall_2016.jpg",
- "3": "Idaho_Falls_Idaho_Temple_3.jpeg",
- "4": "Idaho_Falls_Idaho_Temple_1.jpeg",
- "5": "TFTempleFar.jpg",
- "6": "LDS_Temple_near_Snake_River.jpg",
- "7": "TFTemple.jpg",
- "8": "Idaho_Falls_Idaho_Temple_sm865.jpg",
- "9": "Idaho_Falls_Temple_1616.jpg",
- "10": "Idaho_Falls_Temple_1694.jpg",
- "11": "IF_Falls_and_Temple.JPG",
- "12": "Idaho-Falls.jpg"
+ "1": {
+  "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_-_Idaho_Falls.jpg",
+  "year": 2022,
+  "width": 5680,
+  "height": 9326
+ },
+ "2": {
+  "file": "Idaho_Falls_Idaho_Temple_862.jpg",
+  "year": 2019,
+  "width": 4016,
+  "height": 6016
+ },
+ "3": {
+  "file": "Idaho_Falls_Idaho_Temple_sm865.jpg",
+  "year": 2019,
+  "width": 3000,
+  "height": 2003
+ },
+ "4": {
+  "file": "Idaho_Falls_Temple_1616.jpg",
+  "year": 2017,
+  "width": 3000,
+  "height": 2134
+ },
+ "5": {
+  "file": "Idaho_Falls_Temple_1694.jpg",
+  "year": 2017,
+  "width": 2400,
+  "height": 2247
+ },
+ "6": {
+  "file": "Idaho_Falls_temple,_fall_2016.jpg",
+  "year": 2016,
+  "width": 5312,
+  "height": 2988
+ },
+ "7": {
+  "file": "Entrance_to_the_Idaho_Falls_temple,_fall_2016.jpg",
+  "year": 2016,
+  "width": 5312,
+  "height": 2988
+ },
+ "8": {
+  "file": "Idaho_falls_temple_during_remodeling,_fall_2016.jpg",
+  "year": 2016,
+  "width": 2988,
+  "height": 5312
+ },
+ "9": {
+  "file": "IF_Falls_and_Temple.JPG",
+  "year": 2014,
+  "width": 5616,
+  "height": 3744
+ },
+ "10": {
+  "file": "TFTemple.jpg",
+  "year": 2009,
+  "width": 1024,
+  "height": 768
+ },
+ "11": {
+  "file": "Idaho-Falls.jpg",
+  "year": 2007,
+  "width": 2448,
+  "height": 3264
+ },
+ "12": {
+  "file": "LDS_Temple_near_Snake_River.jpg",
+  "year": 2007,
+  "width": 1024,
+  "height": 768
+ },
+ "13": {
+  "file": "Idaho_Falls_ID_-_\"Mormon\"_Temple_(NBY_430720).jpg",
+  "year": 1944,
+  "width": 835,
+  "height": 525
+ },
+ "14": {
+  "file": "Idaho_Falls_Idaho_Temple_1.jpeg",
+  "year": 2006,
+  "width": 800,
+  "height": 623
+ },
+ "15": {
+  "file": "Idaho_Falls_Idaho_Temple_2.jpeg",
+  "year": 2007,
+  "width": 749,
+  "height": 573
+ },
+ "16": {
+  "file": "Idaho_Falls_Idaho_Temple_3.jpeg",
+  "year": 2005,
+  "width": 1024,
+  "height": 771
+ },
+ "17": {
+  "file": "Idaho_Falls_Temple,_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_1949,_photo_2.jpg",
+  "year": 1949,
+  "width": 3024,
+  "height": 2096
+ },
+ "18": {
+  "file": "Idaho_Falls_Temple.jpg",
+  "year": 2006,
+  "width": 2484,
+  "height": 3291
+ },
+ "19": {
+  "file": "IFTempleRiver.jpg",
+  "year": 2004,
+  "width": 2272,
+  "height": 1704
+ },
+ "20": {
+  "file": "TFTempleFar.jpg",
+  "year": 2004,
+  "width": 2272,
+  "height": 1704
+ },
+ "21": {
+  "file": "TFTemplePark.jpg",
+  "year": 2004,
+  "width": 2272,
+  "height": 1704
+ }
 }

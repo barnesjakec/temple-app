@@ -1,9 +1,74 @@
 {
- "1": "\u201cChruch_of_San_Antonio_de_Padua,_Coyoac\u00e1n\u201d.jpg",
- "2": "Iglesia_Presbiteriana_Reformada.jpg",
- "3": "Parish_facade.jpg",
- "4": "Arrival_at_the_temple_after_the_Palm_sunday_procession.jpg",
- "5": "The_entrance_to_one_of_the_temple.JPG",
- "6": "The_entrance_to_one_of_the_temple_awaits.JPG",
- "7": "Templo_de_San_Jose_Monterrey.jpg"
+ "1": {
+  "file": "1880-07-22,_La_Ilustraci\u00f3n_Espa\u00f1ola_y_Americana,_Rep\u00fablica_de_M\u00e9jico.jpg",
+  "year": 2024,
+  "width": 3194,
+  "height": 4640
+ },
+ "2": {
+  "file": "\u201cChruch_of_San_Antonio_de_Padua,_Coyoac\u00e1n\u201d.jpg",
+  "year": 2019,
+  "width": 6016,
+  "height": 4000
+ },
+ "3": {
+  "file": "Parish_facade.jpg",
+  "year": 2019,
+  "width": 4160,
+  "height": 2340
+ },
+ "4": {
+  "file": "Iglesia_Presbiteriana_Reformada.jpg",
+  "year": 2019,
+  "width": 4032,
+  "height": 3024
+ },
+ "5": {
+  "file": "Tower_of_\u201cSan_Juan_Bautista\u201d_Church.jpg",
+  "year": 2019,
+  "width": 4000,
+  "height": 6000
+ },
+ "6": {
+  "file": "Santa_Catarina\u2019s_church.jpg",
+  "year": 2019,
+  "width": 3024,
+  "height": 4032
+ },
+ "7": {
+  "file": "San_Juan_Bautista_Parish.jpg",
+  "year": 2019,
+  "width": 2340,
+  "height": 4160
+ },
+ "8": {
+  "file": "PARISH_OF_SAN_JUAN_BAUTISTA.jpg",
+  "year": 2019,
+  "width": 692,
+  "height": 883
+ },
+ "9": {
+  "file": "Templo_de_San_Jose_Monterrey.jpg",
+  "year": 2015,
+  "width": 1600,
+  "height": 1200
+ },
+ "10": {
+  "file": "The_entrance_to_one_of_the_temple_awaits.JPG",
+  "year": 2013,
+  "width": 4320,
+  "height": 3240
+ },
+ "11": {
+  "file": "The_entrance_to_one_of_the_temple.JPG",
+  "year": 2013,
+  "width": 4320,
+  "height": 3240
+ },
+ "12": {
+  "file": "Arrival_at_the_temple_after_the_Palm_sunday_procession.jpg",
+  "year": 2013,
+  "width": 2048,
+  "height": 1149
+ }
 }

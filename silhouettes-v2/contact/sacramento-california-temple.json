@@ -1,7 +1,32 @@
 {
- "1": "Sacramento_California_Temple.jpg",
- "2": "Sacramento_Temple.jpg",
- "3": "Sacramento,_California_temple.jpeg",
- "4": "Sacramento_California_temple_grounds.jpeg",
- "5": "Road_to_Sacramento_temple.JPG"
+ "1": {
+  "file": "Sacramento,_California_temple.jpeg",
+  "year": 2014,
+  "width": 2592,
+  "height": 1936
+ },
+ "2": {
+  "file": "Sacramento_California_temple_grounds.jpeg",
+  "year": 2014,
+  "width": 2592,
+  "height": 1936
+ },
+ "3": {
+  "file": "Sacramento_California_Temple.jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "4": {
+  "file": "Sacramento_Temple.jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "5": {
+  "file": "Road_to_Sacramento_temple.JPG",
+  "year": 2005,
+  "width": 2125,
+  "height": 1228
+ }
 }

@@ -1,4 +1,14 @@
 {
- "1": "Templo_de_Porto_Alegre_(20_January_2026).jpg",
- "2": "Templo_de_Porto_Alegre_(16_November_2008).jpg"
+ "1": {
+  "file": "Templo_de_Porto_Alegre_(20_January_2026).jpg",
+  "year": 2026,
+  "width": 4000,
+  "height": 2667
+ },
+ "2": {
+  "file": "Templo_de_Porto_Alegre_(16_November_2008).jpg",
+  "year": 2008,
+  "width": 1280,
+  "height": 960
+ }
 }

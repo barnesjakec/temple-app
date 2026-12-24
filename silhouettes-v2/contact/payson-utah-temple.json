@@ -1,10 +1,62 @@
 {
- "1": "Paysonutah.jpg",
- "2": "CD8A7038.jpg",
- "3": "Payson_Utah_Temple_(35502618360).jpg",
- "4": "East_at_SR-198_&_SR-115_junction,_Payson,_Utah,_May_16.jpg",
- "5": "Payson_Utah_Temple_(35890361685).jpg",
- "6": "Mormon_Temple,_Payson,_Utah_(8).jpg",
- "7": "CD8A7052.jpg",
- "8": "Payson_Utah_Temple.JPG"
+ "1": {
+  "file": "CD8A7052.jpg",
+  "year": 2021,
+  "width": 6720,
+  "height": 4480
+ },
+ "2": {
+  "file": "CD8A7038.jpg",
+  "year": 2021,
+  "width": 6720,
+  "height": 4480
+ },
+ "3": {
+  "file": "Paysonutah.jpg",
+  "year": 2020,
+  "width": 5472,
+  "height": 3648
+ },
+ "4": {
+  "file": "Payson_Utah_Temple_(35502618360).jpg",
+  "year": 2017,
+  "width": 4607,
+  "height": 3699
+ },
+ "5": {
+  "file": "Payson_Utah_Temple_(35890361685).jpg",
+  "year": 2017,
+  "width": 4102,
+  "height": 3861
+ },
+ "6": {
+  "file": "Payson_Utah_Temple_(35849712946).jpg",
+  "year": 2017,
+  "width": 3724,
+  "height": 5152
+ },
+ "7": {
+  "file": "East_at_SR-198_&_SR-115_junction,_Payson,_Utah,_May_16.jpg",
+  "year": 2016,
+  "width": 2592,
+  "height": 1944
+ },
+ "8": {
+  "file": "Mormon_Temple,_Payson,_Utah_(8).jpg",
+  "year": 2015,
+  "width": 5810,
+  "height": 3692
+ },
+ "9": {
+  "file": "Payson_Utah_Temple_2014-11-28.jpg",
+  "year": 2014,
+  "width": 3456,
+  "height": 5184
+ },
+ "10": {
+  "file": "Payson_Utah_Temple.JPG",
+  "year": 2011,
+  "width": 822,
+  "height": 623
+ }
 }

@@ -1,12 +1,92 @@
 {
- "1": "Red_berry_at_Spokane_Washington_Temple.jpg",
- "2": "Tree_at_Spokane_Washington_Temple.jpg",
- "3": "Spokane_Washington_Temple_corner_and_flag.jpg",
- "4": "Spokane_Washington_Temple_name_stone.jpg",
- "5": "Spokane_Washington_Temple_from_street.jpg",
- "6": "Berry_at_Spokane_Washington_Temple.jpg",
- "7": "Spokane_Washington_Temple_front_at_evening.jpg",
- "8": "Spokane_Washington_Temple_full_evening.jpg",
- "9": "Spokane_Washington_Temple_side_corner.jpg",
- "10": "Spokane_Temple_by_colors_fade.jpeg"
+ "1": {
+  "file": "Tree_at_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "2": {
+  "file": "Berry_at_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "3": {
+  "file": "Red_berry_at_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "4": {
+  "file": "Spokane_Washington_Temple_side_corner.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "5": {
+  "file": "Spokane_Washington_Temple_front_at_evening.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "6": {
+  "file": "Spokane_Washington_Temple_full_evening.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "7": {
+  "file": "Spokane_Washington_Temple_from_street.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "8": {
+  "file": "Spokane_Washington_Temple_name_stone.jpg",
+  "year": 2026,
+  "width": 3914,
+  "height": 2935
+ },
+ "9": {
+  "file": "Spokane_Washington_Temple_corner_and_flag.jpg",
+  "year": 2026,
+  "width": 3758,
+  "height": 2818
+ },
+ "10": {
+  "file": "White_leaves_at_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "11": {
+  "file": "White_plant_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "12": {
+  "file": "Back_bench_of_the_Spokane_Washington_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "13": {
+  "file": "Spokane_Washington_Temple_erected_date.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "14": {
+  "file": "Spokane_Washington_Temple_front_entrance.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "15": {
+  "file": "Spokane_Washington_Temple_side_corner_evening.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ }
 }

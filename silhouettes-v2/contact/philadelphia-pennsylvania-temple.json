@@ -1,7 +1,56 @@
 {
- "1": "Philla_LDS_temple_jeh.jpg",
- "2": "Philadelphia_LDS_temple.jpg",
- "3": "PhilPennTemple.jpg",
- "4": "Philadelphia_Church_of_Jesus_Christ_of_Latter-day_Saints_Temple.jpg",
- "5": "Philadelphia_Pennsylvania_Temple_(by_MyWikiBiz)_-_19_October_2015.jpg"
+ "1": {
+  "file": "Philla_LDS_temple_jeh.jpg",
+  "year": 2019,
+  "width": 4211,
+  "height": 2807
+ },
+ "2": {
+  "file": "Philadelphia_LDS_temple.jpg",
+  "year": 2019,
+  "width": 3024,
+  "height": 3024
+ },
+ "3": {
+  "file": "Philadelphia_Temple.jpg",
+  "year": 2018,
+  "width": 3024,
+  "height": 4032
+ },
+ "4": {
+  "file": "Philadelphia_Church_of_Jesus_Christ_of_Latter-day_Saints_Temple.jpg",
+  "year": 2016,
+  "width": 2992,
+  "height": 2992
+ },
+ "5": {
+  "file": "Philadelphia_LDS_temple_2.jpg",
+  "year": 2016,
+  "width": 2448,
+  "height": 3264
+ },
+ "6": {
+  "file": "Philadelphia_LDS_temple_1.jpg",
+  "year": 2016,
+  "width": 2448,
+  "height": 3264
+ },
+ "7": {
+  "file": "Philadelphia_Pennsylvania_Temple_(by_MyWikiBiz)_-_19_October_2015.jpg",
+  "year": 2015,
+  "width": 5312,
+  "height": 2988
+ },
+ "8": {
+  "file": "PhilPennTemple.jpg",
+  "year": 2014,
+  "width": 3250,
+  "height": 2396
+ },
+ "9": {
+  "file": "Philadelphia_Pennsylvania_Temple_-_4_September_2014.jpg",
+  "year": 2014,
+  "width": 1701,
+  "height": 2200
+ }
 }

@@ -1,14 +1,98 @@
 {
- "1": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_24.jpg",
- "2": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_11.jpg",
- "3": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_15.jpg",
- "4": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_16.jpg",
- "5": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_28.jpg",
- "6": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_16.jpg",
- "7": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_17.jpg",
- "8": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_22.jpg",
- "9": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_34.jpg",
- "10": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_23.jpg",
- "11": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_20.jpg",
- "12": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_19.jpg"
+ "1": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_15.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "2": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_16.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "3": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_9_avril_2017_-_19.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "4": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_11.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "5": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_16.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "6": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_17.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "7": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_20.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "8": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_21.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "9": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_22.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "10": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_23.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "11": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_24.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "12": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_28.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "13": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_26.jpg",
+  "year": 2017,
+  "width": 3456,
+  "height": 5184
+ },
+ "14": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_33.jpg",
+  "year": 2017,
+  "width": 3456,
+  "height": 5184
+ },
+ "15": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_34.jpg",
+  "year": 2017,
+  "width": 5184,
+  "height": 3456
+ },
+ "16": {
+  "file": "Temple_mormon_de_Paris_au_Chesnay_le_8_avril_2017_-_35.jpg",
+  "year": 2017,
+  "width": 3456,
+  "height": 5184
+ }
 }

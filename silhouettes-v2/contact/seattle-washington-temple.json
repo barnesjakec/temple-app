@@ -1,8 +1,38 @@
 {
- "1": "Seattle_Mormon_Temple_02.jpg",
- "2": "Temple_of_The_Church_of_Jesus_Christ_of_Latter-Day_Saints_-_Bellevue,_Washington,_USA.jpg",
- "3": "Seattle_Temple_in_Bellevue.jpg",
- "4": "SeattleTempleFront.jpg",
- "5": "Seattle_Mormon_Temple_01.jpg",
- "6": "Couple-bronze.jpg"
+ "1": {
+  "file": "Seattle_Temple_in_Bellevue.jpg",
+  "year": 2017,
+  "width": 3264,
+  "height": 2448
+ },
+ "2": {
+  "file": "Temple_of_The_Church_of_Jesus_Christ_of_Latter-Day_Saints_-_Bellevue,_Washington,_USA.jpg",
+  "year": 2012,
+  "width": 3648,
+  "height": 2736
+ },
+ "3": {
+  "file": "Seattle_Mormon_Temple_01.jpg",
+  "year": 2009,
+  "width": 4288,
+  "height": 2848
+ },
+ "4": {
+  "file": "Seattle_Mormon_Temple_02.jpg",
+  "year": 2009,
+  "width": 4288,
+  "height": 2848
+ },
+ "5": {
+  "file": "Couple-bronze.jpg",
+  "year": 2003,
+  "width": 2272,
+  "height": 1704
+ },
+ "6": {
+  "file": "SeattleTempleFront.jpg",
+  "year": 2003,
+  "width": 2272,
+  "height": 1704
+ }
 }

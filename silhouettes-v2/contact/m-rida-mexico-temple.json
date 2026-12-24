@@ -1,14 +1,116 @@
 {
- "1": "The_Temple_of_Kukulcan,_Mayapan_Yucatan,_2020.jpg",
- "2": "The_Temple_\"_Redondo_\"_..._(49475153393).jpg",
- "3": "M\u00e9rida_de_Yucat\u00e1n_2023_-_9.jpg",
- "4": "M\u00e9rida_de_Yucat\u00e1n_2023_-_10.jpg",
- "5": "M\u00e9rida_de_Yucat\u00e1n_2023_-_4.jpg",
- "6": "M\u00e9rida_de_Yucat\u00e1n_2023_-_6.jpg",
- "7": "M\u00e9rida_de_Yucat\u00e1n_2023_-_3.jpg",
- "8": "M\u00e9rida_de_Yucat\u00e1n_2023_-_13.jpg",
- "9": "Palacio_en_Merida.JPG",
- "10": "M\u00e9rida_de_Yucat\u00e1n_2023_-_8.jpg",
- "11": "M\u00e9rida_de_Yucat\u00e1n_2023_-_2.jpg",
- "12": "M\u00e9rida_de_Yucat\u00e1n_2023_-_11.jpg"
+ "1": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_3.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "2": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_2.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "3": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_6.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "4": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_4.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "5": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_8.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "6": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_9.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "7": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_11.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2069
+ },
+ "8": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_10.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2096
+ },
+ "9": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_13.jpg",
+  "year": 2023,
+  "width": 3000,
+  "height": 2000
+ },
+ "10": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_12.jpg",
+  "year": 2023,
+  "width": 2250,
+  "height": 3000
+ },
+ "11": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_5.jpg",
+  "year": 2023,
+  "width": 2000,
+  "height": 3000
+ },
+ "12": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_7.jpg",
+  "year": 2023,
+  "width": 2000,
+  "height": 3000
+ },
+ "13": {
+  "file": "The_Temple_of_Kukulcan,_Mayapan_Yucatan,_2020.jpg",
+  "year": 2020,
+  "width": 5472,
+  "height": 2558
+ },
+ "14": {
+  "file": "Atlante_from_Warrior's_Temple,_Chichen_Itza.jpg",
+  "year": 2002,
+  "width": 1200,
+  "height": 1600
+ },
+ "15": {
+  "file": "Stone_from_Mayan_Temple_Incorporated_into_Convent_Wall_-_Convento_de_San_Antonio_de_Padua_-_Izamal_-_Merida_-_Mexico.jpg",
+  "year": 2012,
+  "width": 2736,
+  "height": 3648
+ },
+ "16": {
+  "file": "The_Temple_\"_Redondo_\"_..._(49475153393).jpg",
+  "year": 2020,
+  "width": 5472,
+  "height": 3648
+ },
+ "17": {
+  "file": "Palacio_en_Merida.JPG",
+  "year": 2011,
+  "width": 3264,
+  "height": 2448
+ },
+ "18": {
+  "file": "M\u00e9rida_de_Yucat\u00e1n_2023_-_1.jpg",
+  "year": 2023,
+  "width": 1905,
+  "height": 3000
+ },
+ "19": {
+  "file": "Merida-18-Spiegelung-1980-gje_flipped.jpg",
+  "year": 1980,
+  "width": 2717,
+  "height": 1803
+ }
 }

@@ -1,4 +1,20 @@
 {
- "1": "Helsinki_Finland_Temple-cropped.JPG",
- "2": "Helsingin_Suomi_temppeli.jpg"
+ "1": {
+  "file": "Helsinki_LDS_Temple_August_2012.jpg",
+  "year": 2012,
+  "width": 3277,
+  "height": 4369
+ },
+ "2": {
+  "file": "Helsinki_Finland_Temple-cropped.JPG",
+  "year": 2007,
+  "width": 1913,
+  "height": 1527
+ },
+ "3": {
+  "file": "Helsingin_Suomi_temppeli.jpg",
+  "year": 2006,
+  "width": 2272,
+  "height": 1704
+ }
 }

@@ -1,10 +1,56 @@
 {
- "1": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01a.jpg",
- "2": "Winnipeg_Manitoba_Temple_-_April_2021.jpg",
- "3": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01b.jpg",
- "4": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01c.jpg",
- "5": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_02.jpg",
- "6": "Ukrainian_Labour_Temple.jpg",
- "7": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_03.jpg",
- "8": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_06.jpg"
+ "1": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01a.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "2": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_02.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "3": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_03.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "4": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01b.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "5": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_01c.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "6": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_06.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "7": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_04.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "8": {
+  "file": "Ukrainian_Labour_Temple_at_Pritchard_Avenue_(Winnipeg)_-_2026_-_05.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "9": {
+  "file": "Ukrainian_Labour_Temple.jpg",
+  "year": 2017,
+  "width": 5220,
+  "height": 3480
+ }
 }

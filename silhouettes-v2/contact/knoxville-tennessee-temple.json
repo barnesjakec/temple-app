@@ -1,6 +1,26 @@
 {
- "1": "Mary-boyce-temple-house-tn1.jpg",
- "2": "Memphis_Tennessee_Temple_01.jpg",
- "3": "1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Knox_County_-_ED_97-38_-_NARA_-_5881295.jpg",
- "4": "1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Knox_County_-_ED_97-38_-_NARA_-_5881296.jpg"
+ "1": {
+  "file": "Mary-boyce-temple-house-tn1.jpg",
+  "year": 2014,
+  "width": 3893,
+  "height": 2794
+ },
+ "2": {
+  "file": "Temple-obelisk-tn1.jpg",
+  "year": 2010,
+  "width": 1963,
+  "height": 3582
+ },
+ "3": {
+  "file": "1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Knox_County_-_ED_97-38_-_NARA_-_5881296.jpg",
+  "year": 1950,
+  "width": 4536,
+  "height": 2552
+ },
+ "4": {
+  "file": "1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Knox_County_-_ED_97-38_-_NARA_-_5881295.jpg",
+  "year": 1950,
+  "width": 4504,
+  "height": 2568
+ }
 }

@@ -1,14 +1,146 @@
 {
- "1": "Museo_Franz_Meyer_&_Temple_of_San_Juan_de_Di\u00f3s_-_Mexico_2024.jpg",
- "2": "San_Juan_de_Di\u00f3s_Temple_-_Mexico_2024.jpg",
- "3": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
- "4": "Facade_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
- "5": "Main_facade_-_Temple_San_Juan_de_Dios_-_Mexico_2024_(3).jpg",
- "6": "Main_temple_stairs_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
- "7": "Side_view_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
- "8": "Side_view_-_Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
- "9": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024_(3).jpg",
- "10": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024_(2).jpg",
- "11": "Altars_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
- "12": "Stonework_-_Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg"
+ "1": {
+  "file": "Main_facade_-_Temple_San_Juan_de_Dios_-_Mexico_2024_(3).jpg",
+  "year": 2024,
+  "width": 4608,
+  "height": 2184
+ },
+ "2": {
+  "file": "San_Juan_de_Di\u00f3s_Temple_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4608,
+  "height": 2184
+ },
+ "3": {
+  "file": "Facade_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4608,
+  "height": 2184
+ },
+ "4": {
+  "file": "Altars_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4260,
+  "height": 2012
+ },
+ "5": {
+  "file": "Nave_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024_(3).jpg",
+  "year": 2024,
+  "width": 4040,
+  "height": 2148
+ },
+ "6": {
+  "file": "Side_view_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "7": {
+  "file": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024_(2).jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "8": {
+  "file": "Stonework_-_Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "9": {
+  "file": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "10": {
+  "file": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024_(3).jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "11": {
+  "file": "Side_view_-_Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "12": {
+  "file": "Main_temple_stairs_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "13": {
+  "file": "Museo_Franz_Meyer_&_Temple_of_San_Juan_de_Di\u00f3s_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 3268,
+  "height": 2184
+ },
+ "14": {
+  "file": "Mexico-city-mormon-temple-1441594497.jpg",
+  "year": 2015,
+  "width": 1200,
+  "height": 900
+ },
+ "15": {
+  "file": "Nave_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "16": {
+  "file": "Facade_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "17": {
+  "file": "Chandelier_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "18": {
+  "file": "Nave_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024_(2).jpg",
+  "year": 2024,
+  "width": 2184,
+  "height": 4608
+ },
+ "19": {
+  "file": "Saint_Nicholas_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "20": {
+  "file": "Child_Jesus_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "21": {
+  "file": "Christ_Resurrected_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1908,
+  "height": 4032
+ },
+ "22": {
+  "file": "Historical_marker_-_Temple_of_San_Agust\u00edn_(Mexico_City)_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1715,
+  "height": 2664
+ },
+ "23": {
+  "file": "Side_view_and_dome_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 1649,
+  "height": 3901
+ },
+ "24": {
+  "file": "Tulum_-_God_of_the_Winds_Temple_04.JPG",
+  "year": 2016,
+  "width": 5509,
+  "height": 2539
+ }
 }

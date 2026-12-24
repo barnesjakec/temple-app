@@ -1,14 +1,146 @@
 {
- "1": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009788946.jpg",
- "2": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602153.jpg",
- "3": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54008886587.jpg",
- "4": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602608.jpg",
- "5": "Oklahoma_city_lds_mormon_temple.jpg",
- "6": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602183.jpg",
- "7": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602128.jpg",
- "8": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013380291.jpg",
- "9": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602603.jpg",
- "10": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013804780.jpg",
- "11": "Oklahoma_City_Temple.jpg",
- "12": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010115649.jpg"
+ "1": {
+  "file": "Oklahoma_City_Temple.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602608.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54012471092.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013380291.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "5": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602128.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "6": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602183.jpg",
+  "year": 2023,
+  "width": 4032,
+  "height": 3024
+ },
+ "7": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54008886587.jpg",
+  "year": 2023,
+  "width": 3904,
+  "height": 2928
+ },
+ "8": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013804780.jpg",
+  "year": 2023,
+  "width": 3894,
+  "height": 2920
+ },
+ "9": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602153.jpg",
+  "year": 2023,
+  "width": 3886,
+  "height": 2914
+ },
+ "10": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54013602603.jpg",
+  "year": 2023,
+  "width": 3872,
+  "height": 2903
+ },
+ "11": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010115649.jpg",
+  "year": 2023,
+  "width": 3868,
+  "height": 2901
+ },
+ "12": {
+  "file": "Oklahoma_City_National_Memorial,_Harvey_Avenue_and_NW_4th_Street,_Oklahoma_City,_OK_-_54012473957.jpg",
+  "year": 2023,
+  "width": 3848,
+  "height": 2886
+ },
+ "13": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009788946.jpg",
+  "year": 2023,
+  "width": 3839,
+  "height": 2879
+ },
+ "14": {
+  "file": "Oklahoma_city_lds_mormon_temple.jpg",
+  "year": 2008,
+  "width": 1024,
+  "height": 768
+ },
+ "15": {
+  "file": "Oklahoma_City_temple_by_Aaron_H._Larsen.jpeg",
+  "year": 2008,
+  "width": 1600,
+  "height": 1200
+ },
+ "16": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009788071.jpg",
+  "year": 2023,
+  "width": 3804,
+  "height": 3020
+ },
+ "17": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010015063.jpg",
+  "year": 2023,
+  "width": 2833,
+  "height": 3777
+ },
+ "18": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010015968.jpg",
+  "year": 2023,
+  "width": 2790,
+  "height": 3721
+ },
+ "19": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010015083.jpg",
+  "year": 2023,
+  "width": 2789,
+  "height": 3719
+ },
+ "20": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009788201.jpg",
+  "year": 2023,
+  "width": 3644,
+  "height": 2733
+ },
+ "21": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009788256.jpg",
+  "year": 2023,
+  "width": 3024,
+  "height": 4032
+ },
+ "22": {
+  "file": "Entrance,_India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010014803.jpg",
+  "year": 2023,
+  "width": 2977,
+  "height": 3970
+ },
+ "23": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54010015248.jpg",
+  "year": 2023,
+  "width": 3024,
+  "height": 4032
+ },
+ "24": {
+  "file": "India_Temple_Shrine_Building,_Robinson_Avenue_and_NW_6th_Street,_Oklahoma_City,_OK_-_54009789081.jpg",
+  "year": 2023,
+  "width": 2880,
+  "height": 3840
+ }
 }

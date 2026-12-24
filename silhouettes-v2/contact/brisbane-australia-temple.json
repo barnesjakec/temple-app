@@ -1,6 +1,38 @@
 {
- "1": "Brisbane_Australia_Temple_exterior.jpg",
- "2": "Brisbane_Australia_Temple_entrance_lined_with_Petunias.jpeg",
- "3": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_03.jpg",
- "4": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_02.jpg"
+ "1": {
+  "file": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_02.jpg",
+  "year": 2018,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_03.jpg",
+  "year": 2018,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "Brisbane_Australia_Temple_of_The_Church_of_Jesus_Christ_of_Latter-day_Saints,_Queensland,_01.jpg",
+  "year": 2018,
+  "width": 1536,
+  "height": 2048
+ },
+ "4": {
+  "file": "Brisbane_Australia_Temple_exterior.jpg",
+  "year": 2010,
+  "width": 4054,
+  "height": 2543
+ },
+ "5": {
+  "file": "Brisbane_Australia_Temple_entrance_lined_with_Petunias.jpeg",
+  "year": 2007,
+  "width": 2816,
+  "height": 1880
+ },
+ "6": {
+  "file": "Brisbane_Australia_Temple.jpg",
+  "year": 2005,
+  "width": 708,
+  "height": 425
+ }
 }

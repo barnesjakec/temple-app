@@ -1,4 +1,38 @@
 {
- "1": "Lima_Peru_entrance.jpg",
- "2": "Lima_Temple_1987.jpg"
+ "1": {
+  "file": "Dayana_y_sus_extensiones.jpg",
+  "year": 2026,
+  "width": 1200,
+  "height": 1600
+ },
+ "2": {
+  "file": "Lima_Peru_Temple.jpg",
+  "year": 2006,
+  "width": 1944,
+  "height": 2592
+ },
+ "3": {
+  "file": "Javier_Temple_cantando.jpg",
+  "year": 1991,
+  "width": 698,
+  "height": 960
+ },
+ "4": {
+  "file": "Lima_Peru_entrance.jpg",
+  "year": 1987,
+  "width": 1034,
+  "height": 698
+ },
+ "5": {
+  "file": "Lima_Temple_1987.jpg",
+  "year": 1987,
+  "width": 1011,
+  "height": 642
+ },
+ "6": {
+  "file": "Peru_Flag_LDS_temple.jpg",
+  "year": 1987,
+  "width": 663,
+  "height": 1020
+ }
 }

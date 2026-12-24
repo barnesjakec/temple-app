@@ -1,5 +1,20 @@
 {
- "1": "Cedar_City_Pioneer_Day_Parade.jpg",
- "2": "Mount_Timpanogos_and_Utah_Valley,_Utah_(67181503).jpg",
- "3": "Mount_Timpanogos_and_Utah_Valley,_Utah_(73262881).jpg"
+ "1": {
+  "file": "Cedar_City_Utah_Temple.jpg",
+  "year": 2021,
+  "width": 1952,
+  "height": 3196
+ },
+ "2": {
+  "file": "Cedar_City_Temple,_Utah.jpg",
+  "year": 2021,
+  "width": 1952,
+  "height": 2694
+ },
+ "3": {
+  "file": "Cedar_City_Pioneer_Day_Parade.jpg",
+  "year": 2017,
+  "width": 1415,
+  "height": 1062
+ }
 }

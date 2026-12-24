@@ -1,6 +1,26 @@
 {
- "1": "Fresno_Temple_by_mugwamp83.jpeg",
- "2": "Fresno_LDS_Temple_name.JPG",
- "3": "Fresno_Temple_rear.JPG",
- "4": "Side_of_Fresno_Temple_by_mugwamp83.jpeg"
+ "1": {
+  "file": "Fresno_Temple_by_mugwamp83.jpeg",
+  "year": 2007,
+  "width": 2592,
+  "height": 1845
+ },
+ "2": {
+  "file": "Side_of_Fresno_Temple_by_mugwamp83.jpeg",
+  "year": 2007,
+  "width": 2592,
+  "height": 1636
+ },
+ "3": {
+  "file": "Fresno_Temple_rear.JPG",
+  "year": 2005,
+  "width": 1818,
+  "height": 1228
+ },
+ "4": {
+  "file": "Fresno_LDS_Temple_name.JPG",
+  "year": 2005,
+  "width": 1818,
+  "height": 1228
+ }
 }

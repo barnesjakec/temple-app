@@ -1,10 +1,86 @@
 {
- "1": "SanMarcosPuebla002.JPG",
- "2": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_02.jpg",
- "3": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_06.jpg",
- "4": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_05.jpg",
- "5": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_04.jpg",
- "6": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_01.jpg",
- "7": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_03.jpg",
- "8": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_07.jpg"
+ "1": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_01.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "2": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_03.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "3": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_02.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "4": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_04.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "5": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_05.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "6": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_06.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "7": {
+  "file": "Maqueta_del_Templo_de_San_Marcos_en_el_MIB_07.jpg",
+  "year": 2023,
+  "width": 4592,
+  "height": 3064
+ },
+ "8": {
+  "file": "Parroquia_de_San_Marcos_Evangelista.jpg",
+  "year": 2021,
+  "width": 1488,
+  "height": 2099
+ },
+ "9": {
+  "file": "Vista_del_Templo_de_San_Marcos_Evangelista,_Puebla,_Pue._01.jpg",
+  "year": 2017,
+  "width": 3000,
+  "height": 4000
+ },
+ "10": {
+  "file": "Vista_del_Templo_de_San_Marcos_Evangelista,_Puebla,_Pue._02.jpg",
+  "year": 2017,
+  "width": 3000,
+  "height": 4000
+ },
+ "11": {
+  "file": "SanMarcosPuebla002.JPG",
+  "year": 2016,
+  "width": 3872,
+  "height": 2592
+ },
+ "12": {
+  "file": "SanMarcosPuebla003.JPG",
+  "year": 2016,
+  "width": 2592,
+  "height": 3872
+ },
+ "13": {
+  "file": "SanMarcosPuebla001.JPG",
+  "year": 2016,
+  "width": 2592,
+  "height": 3872
+ },
+ "14": {
+  "file": "Templo_de_San_Marcos_Evangelista,_Puebla.jpg",
+  "year": 2014,
+  "width": 1456,
+  "height": 2592
+ }
 }

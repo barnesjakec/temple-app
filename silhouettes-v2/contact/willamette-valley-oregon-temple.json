@@ -1,7 +1,98 @@
 {
- "1": "Front_view_at_Willamette_Valley_Oregon_Temple.jpg",
- "2": "Willamette_Valley_Oregon_Temple_aerial_-_September_2026.jpg",
- "3": "Side_view_of_Willamette_Valley_Oregon_Temple.jpg",
- "4": "Plaza_and_parking_lot_at_the_Willamette_Valley_Oregon_Temple.jpg",
- "5": "A_white_for_with_a_bee_at_the_gardens_of_the_Willamette_Valley_temple,_Oregon.jpg"
+ "1": {
+  "file": "Plaza_and_parking_lot_at_the_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 4080,
+  "height": 3072
+ },
+ "2": {
+  "file": "Side_view_of_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "Front_view_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "White_flower_shrub_at_the_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "5": {
+  "file": "A_white_for_with_a_bee_at_the_gardens_of_the_Willamette_Valley_temple,_Oregon.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "6": {
+  "file": "A_purple_flower_at_the_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "7": {
+  "file": "Condensation_trail_over_a_side_corner_of_the_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "8": {
+  "file": "Condensation_trail_over_a_corner_of_the_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3072,
+  "height": 4080
+ },
+ "9": {
+  "file": "Side_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "10": {
+  "file": "Zinnia_flower_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "11": {
+  "file": "Red_variety_flower_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "12": {
+  "file": "Sugar_maple_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "13": {
+  "file": "Front_of_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "14": {
+  "file": "Evergreen_shrub_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "15": {
+  "file": "Flowers_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ },
+ "16": {
+  "file": "Shrub_at_Willamette_Valley_Oregon_Temple.jpg",
+  "year": 2026,
+  "width": 3024,
+  "height": 4032
+ }
 }

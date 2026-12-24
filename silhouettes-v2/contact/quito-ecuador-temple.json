@@ -1,14 +1,80 @@
 {
- "1": "Templo_de_Quito_(ECUADOR).jpg",
- "2": "Atardecer_en_el_templo_de_Quito_Ecuador.jpg",
- "3": "Quito_Sunset_Temple.png",
- "4": "Templo_de_Quito_Cielo_Azul_1.png",
- "5": "Templo_de_Quito_Cielo_Azull.png",
- "6": "Templo_de_Quito_(Arrebol).jpg",
- "7": "Misi\u00f3n_Quito_Norte_-_Templo_de_Quito.jpg",
- "8": "Templo_de_Quito_(Ecuador).jpg",
- "9": "Templo_de_Quito_Ecuador_-_OBREROS.jpg",
- "10": "Fotograf\u00eda_grupal_de_obreros_del_templo_de_Quito.jpg",
- "11": "Templo_de_Quito_Ecuador_en_la_noche.jpg",
- "12": "Molina_Studios.jpg"
+ "1": {
+  "file": "Templo_de_Quito_(ECUADOR).jpg",
+  "year": 2024,
+  "width": 2700,
+  "height": 1800
+ },
+ "2": {
+  "file": "Templo_de_Quito_Cielo_Azull.png",
+  "year": 2023,
+  "width": 4096,
+  "height": 3075
+ },
+ "3": {
+  "file": "Templo_de_Quito_Cielo_Azul_1.png",
+  "year": 2023,
+  "width": 4096,
+  "height": 3075
+ },
+ "4": {
+  "file": "Quito_Sunset_Temple.png",
+  "year": 2022,
+  "width": 4961,
+  "height": 3780
+ },
+ "5": {
+  "file": "Templo_de_Quito_Ecuador_en_la_noche.jpg",
+  "year": 2022,
+  "width": 4582,
+  "height": 3216
+ },
+ "6": {
+  "file": "Fotograf\u00eda_grupal_de_obreros_del_templo_de_Quito.jpg",
+  "year": 2022,
+  "width": 4573,
+  "height": 2945
+ },
+ "7": {
+  "file": "Templo_de_Quito_Ecuador_-_OBREROS.jpg",
+  "year": 2022,
+  "width": 4359,
+  "height": 3273
+ },
+ "8": {
+  "file": "Fotograf\u00eda_grupal_de_los_obreros_del_templo_de_Quito..jpg",
+  "year": 2022,
+  "width": 4333,
+  "height": 2912
+ },
+ "9": {
+  "file": "Misi\u00f3n_Quito_Norte_-_Templo_de_Quito.jpg",
+  "year": 2022,
+  "width": 4325,
+  "height": 2832
+ },
+ "10": {
+  "file": "Templo_de_Quito_(Ecuador).jpg",
+  "year": 2022,
+  "width": 4048,
+  "height": 2943
+ },
+ "11": {
+  "file": "Atardecer_en_el_templo_de_Quito_Ecuador.jpg",
+  "year": 2022,
+  "width": 3731,
+  "height": 2802
+ },
+ "12": {
+  "file": "Templo_de_Quito_(Arrebol).jpg",
+  "year": 2022,
+  "width": 3140,
+  "height": 1957
+ },
+ "13": {
+  "file": "Molina_Studios.jpg",
+  "year": 2022,
+  "width": 2468,
+  "height": 2285
+ }
 }

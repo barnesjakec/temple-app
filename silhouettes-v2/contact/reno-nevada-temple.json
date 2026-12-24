@@ -1,10 +1,68 @@
 {
- "1": "Reno_Nevada_Temple.jpg",
- "2": "Reno_Nevada_LDS_Temple_(3).jpg",
- "3": "Reno_Nevada_LDS_Temple_(5319303394).jpg",
- "4": "Reno_Nevada_Temple_(1).jpg",
- "5": "RenoNVTemple.JPG",
- "6": "Reno_NV_Temple.jpeg",
- "7": "Reno_Nevada_LDS_Temple.jpg",
- "8": "Reno_Nevada_LDS_Temple_(2).jpg"
+ "1": {
+  "file": "Reno_NV_Temple.jpeg",
+  "year": 2013,
+  "width": 2592,
+  "height": 1936
+ },
+ "2": {
+  "file": "Reno_Nevada_LDS_Temple.jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "3": {
+  "file": "Reno_Nevada_LDS_Temple_(2).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "4": {
+  "file": "Reno_Nevada_LDS_Temple_(3).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "5": {
+  "file": "Reno_Nevada_LDS_Temple_(main_entrance).jpg",
+  "year": 2010,
+  "width": 2112,
+  "height": 2816
+ },
+ "6": {
+  "file": "Reno_Nevada_LDS_Temple_(5319303394).jpg",
+  "year": 2010,
+  "width": 1252,
+  "height": 939
+ },
+ "7": {
+  "file": "Reno_Nevada_Temple.jpg",
+  "year": 2008,
+  "width": 3503,
+  "height": 2332
+ },
+ "8": {
+  "file": "Reno_Nevada_Temple-tower_and_freize.jpg",
+  "year": 2008,
+  "width": 2312,
+  "height": 3473
+ },
+ "9": {
+  "file": "Reno_Nevada_Temple_(1).jpg",
+  "year": 2007,
+  "width": 4233,
+  "height": 2660
+ },
+ "10": {
+  "file": "RenoNVTemple.JPG",
+  "year": 2007,
+  "width": 2032,
+  "height": 1524
+ },
+ "11": {
+  "file": "Reno_Nevada_Temple_front.jpg",
+  "year": 2004,
+  "width": 1712,
+  "height": 2288
+ }
 }

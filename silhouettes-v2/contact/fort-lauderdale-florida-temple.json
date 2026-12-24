@@ -1,5 +1,26 @@
 {
- "1": "Fort_Lauderdale_Florida_Temple.jpg",
- "2": "The_Church_of_Jesus_Christ_of_Latter-Day_Saints_(50865502452).jpg",
- "3": "Fort_Lauderdale_Florida_Temple.JPG"
+ "1": {
+  "file": "Florida_Colleges.webp",
+  "year": 2026,
+  "width": 4813,
+  "height": 4206
+ },
+ "2": {
+  "file": "The_Church_of_Jesus_Christ_of_Latter-Day_Saints_(50865502452).jpg",
+  "year": 2021,
+  "width": 3754,
+  "height": 2503
+ },
+ "3": {
+  "file": "Fort_Lauderdale_Florida_Temple.jpg",
+  "year": 2016,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "Fort_Lauderdale_Florida_Temple.JPG",
+  "year": 2011,
+  "width": 786,
+  "height": 590
+ }
 }

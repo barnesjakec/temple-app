@@ -1,8 +1,44 @@
 {
- "1": "BismarckTempleChapel.jpg",
- "2": "BismarkTempleStreet.jpg",
- "3": "BismarkTemple7.jpg",
- "4": "BismarkTemple6.jpg",
- "5": "BismarkTemple1.jpg",
- "6": "BismarkTemple4.jpg"
+ "1": {
+  "file": "Bismark,_ND_Capitol.jpg",
+  "year": 2009,
+  "width": 2848,
+  "height": 2136
+ },
+ "2": {
+  "file": "BismarkTemple1.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ },
+ "3": {
+  "file": "BismarckTempleChapel.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ },
+ "4": {
+  "file": "BismarkTemple7.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ },
+ "5": {
+  "file": "BismarkTempleStreet.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ },
+ "6": {
+  "file": "BismarkTemple6.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ },
+ "7": {
+  "file": "BismarkTemple4.jpg",
+  "year": 2004,
+  "width": 1024,
+  "height": 768
+ }
 }

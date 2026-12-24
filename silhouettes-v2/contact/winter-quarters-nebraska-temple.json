@@ -1,3 +1,14 @@
 {
- "1": "Winter_Quarters_Temple.JPG"
+ "1": {
+  "file": "Winter_Quarters_Nebraska_Temple.jpg",
+  "year": 2020,
+  "width": 2700,
+  "height": 3018
+ },
+ "2": {
+  "file": "Winter_Quarters_Temple.JPG",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ }
 }

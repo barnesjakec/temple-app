@@ -1,6 +1,50 @@
 {
- "1": "Tokyo_Japan_Temple_2.jpg",
- "2": "Arisugawa-no-miya_Memorial_Park_-_DSC06934.JPG",
- "3": "Arisugawa-no-miya_Memorial_Park_-_DSC06931.JPG",
- "4": "Arisugawa6.jpg"
+ "1": {
+  "file": "Tokyo_Temple.jpg",
+  "year": 2022,
+  "width": 1965,
+  "height": 3042
+ },
+ "2": {
+  "file": "Tokyo_Japan_Temple_2.jpg",
+  "year": 2021,
+  "width": 4608,
+  "height": 3456
+ },
+ "3": {
+  "file": "Arisugawa-no-miya_Memorial_Park_-_DSC06934.JPG",
+  "year": 2015,
+  "width": 5218,
+  "height": 3536
+ },
+ "4": {
+  "file": "Arisugawa-no-miya_Memorial_Park_-_DSC06931.JPG",
+  "year": 2015,
+  "width": 3179,
+  "height": 4523
+ },
+ "5": {
+  "file": "Mormon_tokyo_japan_temple_-_hiroo_-_may_2014.jpg",
+  "year": 2014,
+  "width": 1644,
+  "height": 2028
+ },
+ "6": {
+  "file": "Arisugawa6.jpg",
+  "year": 2011,
+  "width": 2736,
+  "height": 3648
+ },
+ "7": {
+  "file": "Tokyo_Japan_Temple.jpg",
+  "year": 2009,
+  "width": 600,
+  "height": 800
+ },
+ "8": {
+  "file": "Tokyo_LDS_Temple_by_opencontent.jpeg",
+  "year": 2006,
+  "width": 600,
+  "height": 800
+ }
 }

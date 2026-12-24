@@ -1,8 +1,38 @@
 {
- "1": "Fortaleza_Brazil_Temple_behind.jpg",
- "2": "Assembleia_de_Deus_Templo_Central_Fortaleza.JPG",
- "3": "AMORC_Fortaleza.JPG",
- "4": "Fortaleza_Brazil_Temple.jpg",
- "5": "Church_of_World_Messianity_in_Fortaleza.JPG",
- "6": "CCB_-_Fortaleza.jpg"
+ "1": {
+  "file": "Fortaleza_Brazil_Temple.jpg",
+  "year": 2019,
+  "width": 4128,
+  "height": 2322
+ },
+ "2": {
+  "file": "Fortaleza_Brazil_Temple_behind.jpg",
+  "year": 2019,
+  "width": 3619,
+  "height": 2035
+ },
+ "3": {
+  "file": "Assembleia_de_Deus_Templo_Central_Fortaleza.JPG",
+  "year": 2015,
+  "width": 2592,
+  "height": 1944
+ },
+ "4": {
+  "file": "AMORC_Fortaleza.JPG",
+  "year": 2015,
+  "width": 2592,
+  "height": 1944
+ },
+ "5": {
+  "file": "Church_of_World_Messianity_in_Fortaleza.JPG",
+  "year": 2015,
+  "width": 2082,
+  "height": 1569
+ },
+ "6": {
+  "file": "CCB_-_Fortaleza.jpg",
+  "year": 2015,
+  "width": 1759,
+  "height": 1228
+ }
 }

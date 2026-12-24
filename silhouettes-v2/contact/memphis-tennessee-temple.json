@@ -1,8 +1,140 @@
 {
- "1": "Temple_of_Deliverance_COGIC.jpg",
- "2": "Memphis_Tennessee_Temple_2023.jpg",
- "3": "I_Am_A_Man_monument_Memphis,_TN.jpg",
- "4": "Clayborn_Temple_ruins_07.jpg",
- "5": "Clayborn_Temple_ruins_08.jpg",
- "6": "Clayborn_Temple_ruins_03.jpg"
+ "1": {
+  "file": "Clayborn_Temple_ruins_03.jpg",
+  "year": 2026,
+  "width": 5712,
+  "height": 4284
+ },
+ "2": {
+  "file": "Clayborn_Temple_ruins_07.jpg",
+  "year": 2026,
+  "width": 5712,
+  "height": 4284
+ },
+ "3": {
+  "file": "Clayborn_Temple_ruins_08.jpg",
+  "year": 2026,
+  "width": 5712,
+  "height": 4284
+ },
+ "4": {
+  "file": "Ruins_of_Clayborn_Temple_03.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "5": {
+  "file": "Ruins_of_Clayborn_Temple_01.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "6": {
+  "file": "Ruins_of_Clayborn_Temple_02.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "7": {
+  "file": "Clayborn_Temple_ruins_02.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "8": {
+  "file": "Clayborn_Temple_ruins_04.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "9": {
+  "file": "Clayborn_Temple_ruins_05.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "10": {
+  "file": "Clayborn_Temple_ruins_01.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "11": {
+  "file": "Clayborn_Temple_ruins_06.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "12": {
+  "file": "Temple_of_Deliverance_COGIC.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "13": {
+  "file": "Memphis_Tennessee_Temple_2023.jpg",
+  "year": 2023,
+  "width": 2048,
+  "height": 1536
+ },
+ "14": {
+  "file": "Memphis_Tennessee_Temple_01.jpg",
+  "year": 2009,
+  "width": 2560,
+  "height": 1920
+ },
+ "15": {
+  "file": "Photograph_of_President_William_J._Clinton_Giving_a_Speech_at_the_Mason_Temple_Church_of_God_in_Memphis,_Tennessee_-_DPLA_-_f455488b2d57dc075b6d1650fb304e0c.jpg",
+  "year": 1993,
+  "width": 600,
+  "height": 400
+ },
+ "16": {
+  "file": "Temple_Israel_Memphis_Sanctuary.jpg",
+  "year": 2010,
+  "width": 4752,
+  "height": 3168
+ },
+ "17": {
+  "file": "The_Martin_Memorial_Temple_CME_Church_Memphis,_Tennessee.jpg",
+  "year": 2017,
+  "width": 7182,
+  "height": 4335
+ },
+ "18": {
+  "file": "Temple_Israel_Memphis_Everyday_Entrance.jpg",
+  "year": 2010,
+  "width": 3072,
+  "height": 2304
+ },
+ "19": {
+  "file": "Photograph_of_President_William_J._Clinton_on_Stage_with_Bishops_of_the_Church_of_God_in_Christ_at_the_Mason_Temple_Church_in_Memphis,_Tennessee_-_DPLA_-_bb8a8681f64996422a130e36d55a34e9.jpg",
+  "year": 1993,
+  "width": 600,
+  "height": 403
+ },
+ "20": {
+  "file": "Mason_Temple,_Church_of_God_in_Christ_Memphis,_Tennessee.jpg",
+  "year": 2017,
+  "width": 7046,
+  "height": 3614
+ },
+ "21": {
+  "file": "I_Am_A_Man_monument_Memphis,_TN.jpg",
+  "year": 2019,
+  "width": 4032,
+  "height": 3024
+ },
+ "22": {
+  "file": "Second_Presbyterian_Church,_Pontatoc_Avenue_&_Hernando_Street,_Memphis_(Shelby_County,_Tennessee).jpg",
+  "year": 1974,
+  "width": 933,
+  "height": 644
+ },
+ "23": {
+  "file": "David_Ascalon_Kinetic_Sculpture_Mobile_memphis_TN.JPG",
+  "year": 2008,
+  "width": 2112,
+  "height": 2816
+ }
 }

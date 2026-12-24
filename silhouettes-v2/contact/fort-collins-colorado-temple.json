@@ -1,14 +1,128 @@
 {
- "1": "Ft_Collins_Colorado_Temple.jpg",
- "2": "Ft_Collins_Colorado_Temple_2.jpg",
- "3": "Fort_Collins_LDS_Temple.jpg",
- "4": "Ft_Collins_Colorado_Temple_14.jpg",
- "5": "Ft_Collins_Colorado_Temple_13.jpg",
- "6": "Ft_Collins_Colorado_Temple_8.jpg",
- "7": "Ft_Collins_Colorado_Temple_9.jpg",
- "8": "Ft_Collins_Colorado_Temple_10.jpg",
- "9": "Ft_Collins_Colorado_Temple_3.jpg",
- "10": "Ft_Collins_Colorado_Temple_4.jpg",
- "11": "Ft_Collins_Colorado_Temple_12.jpg",
- "12": "Ft_Collins_Colorado_Temple_11.jpg"
+ "1": {
+  "file": "Ft_Collins_Colorado_Temple_3.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "Ft_Collins_Colorado_Temple.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "3": {
+  "file": "Ft_Collins_Colorado_Temple_2.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "4": {
+  "file": "Ft_Collins_Colorado_Temple_4.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "5": {
+  "file": "Ft_Collins_Colorado_Temple_5.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "6": {
+  "file": "Ft_Collins_Colorado_Temple_6.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "7": {
+  "file": "Ft_Collins_Colorado_Temple_9.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "8": {
+  "file": "Ft_Collins_Colorado_Temple_7.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "9": {
+  "file": "Ft_Collins_Colorado_Temple_8.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "10": {
+  "file": "Ft_Collins_Colorado_Temple_10.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "11": {
+  "file": "Ft_Collins_Colorado_Temple_12.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "12": {
+  "file": "Ft_Collins_Colorado_Temple_11.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "13": {
+  "file": "Fort_Collins_LDS_Temple_2.jpg",
+  "year": 2016,
+  "width": 3264,
+  "height": 2448
+ },
+ "14": {
+  "file": "Fort_Collins_LDS_Temple.jpg",
+  "year": 2016,
+  "width": 3721,
+  "height": 2392
+ },
+ "15": {
+  "file": "Ft_Collins_Colorado_Temple_13.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "16": {
+  "file": "Ft_Collins_Colorado_Temple_14.jpg",
+  "year": 2019,
+  "width": 6000,
+  "height": 4000
+ },
+ "17": {
+  "file": "Ft_Collins_Colorado_Temple_15.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ },
+ "18": {
+  "file": "Ft_Collins_Colorado_Temple_16.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ },
+ "19": {
+  "file": "Ft_Collins_Colorado_Temple_17.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ },
+ "20": {
+  "file": "Ft_Collins_Colorado_Temple_18.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ },
+ "21": {
+  "file": "Ft_Collins_Colorado_Temple_19.jpg",
+  "year": 2019,
+  "width": 3088,
+  "height": 2316
+ }
 }

@@ -1,7 +1,44 @@
 {
- "1": "Hamilton_Temple_Front_View.jpg",
- "2": "Hamilton_Temple_Far_View.jpg",
- "3": "LDS_Temple_NZ.jpg",
- "4": "TempleViewChurchCollege.jpg",
- "5": "LDS_Hamilton_New_Zealand_Temple.jpg"
+ "1": {
+  "file": "Hamilton_Temple_Front_View.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Hamilton_Temple_Far_View.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "3": {
+  "file": "LDS_Temple_NZ.jpg",
+  "year": 2013,
+  "width": 1024,
+  "height": 768
+ },
+ "4": {
+  "file": "TempleViewChurchCollege.jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "5": {
+  "file": "LDSTempleHamiltonNewZealand.JPG",
+  "year": 2006,
+  "width": 2304,
+  "height": 3072
+ },
+ "6": {
+  "file": "LDS_Hamilton_New_Zealand_Temple.jpg",
+  "year": 2004,
+  "width": 800,
+  "height": 600
+ },
+ "7": {
+  "file": "Te_Karere_(1955)_(14773974274).jpg",
+  "year": 1955,
+  "width": 2588,
+  "height": 4184
+ }
 }

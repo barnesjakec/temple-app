@@ -1,12 +1,80 @@
 {
- "1": "Redlands_California_Temple_2024-1.jpg",
- "2": "Redlands_California_Temple_2024-2.jpg",
- "3": "Redlands_California_Temple_2024-4.jpg",
- "4": "Redlands_California_Temple_2024-5.jpg",
- "5": "Redlands_temple_1.jpg",
- "6": "Redlands_Temple_full_front.JPG",
- "7": "Redlands_Temple.jpg",
- "8": "Redlands_temple,_CA.jpeg",
- "9": "Redlands_temple_3.jpg",
- "10": "Redlands_temple_2.jpg"
+ "1": {
+  "file": "Redlands_California_Temple_2024-1.jpg",
+  "year": 2024,
+  "width": 4000,
+  "height": 3000
+ },
+ "2": {
+  "file": "Redlands_California_Temple_2024-4.jpg",
+  "year": 2024,
+  "width": 3972,
+  "height": 2979
+ },
+ "3": {
+  "file": "Redlands_California_Temple_2024-2.jpg",
+  "year": 2024,
+  "width": 3920,
+  "height": 2940
+ },
+ "4": {
+  "file": "Redlands_California_Temple_2024-5.jpg",
+  "year": 2024,
+  "width": 3848,
+  "height": 2886
+ },
+ "5": {
+  "file": "Redlands_California_Temple_2024-3.jpg",
+  "year": 2024,
+  "width": 2880,
+  "height": 3840
+ },
+ "6": {
+  "file": "Redlands_temple.jpg",
+  "year": 2020,
+  "width": 1836,
+  "height": 3264
+ },
+ "7": {
+  "file": "Redlands_temple,_CA.jpeg",
+  "year": 2014,
+  "width": 2592,
+  "height": 1936
+ },
+ "8": {
+  "file": "Redlands_Temple.jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "9": {
+  "file": "Redlands_temple_1.jpg",
+  "year": 2006,
+  "width": 800,
+  "height": 548
+ },
+ "10": {
+  "file": "Redlands_temple_2.jpg",
+  "year": 2006,
+  "width": 800,
+  "height": 508
+ },
+ "11": {
+  "file": "Redlands_temple_3.jpg",
+  "year": 2006,
+  "width": 800,
+  "height": 480
+ },
+ "12": {
+  "file": "Redlands_Temple_full_front.JPG",
+  "year": 2005,
+  "width": 2125,
+  "height": 1228
+ },
+ "13": {
+  "file": "Redlands_Temple_name_rock.JPG",
+  "year": 2005,
+  "width": 1228,
+  "height": 2125
+ }
 }

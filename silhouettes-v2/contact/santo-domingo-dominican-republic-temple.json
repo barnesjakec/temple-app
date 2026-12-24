@@ -1,3 +1,14 @@
 {
- "1": "Santo_Domingo_Dominican_Republic_Temple,_street_entrance.jpg"
+ "1": {
+  "file": "Urbs_Domingo_In_Hispaniola_NYPL1505033.tiff",
+  "year": 2025,
+  "width": 5800,
+  "height": 4850
+ },
+ "2": {
+  "file": "Santo_Domingo_Dominican_Republic_Temple,_street_entrance.jpg",
+  "year": 2003,
+  "width": 1885,
+  "height": 1573
+ }
 }

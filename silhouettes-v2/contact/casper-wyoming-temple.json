@@ -1,4 +1,20 @@
 {
- "1": "Masonic_Temple,_Casper,_WY_USA.JPG",
- "2": "MasonicTempleCasperWY.jpg"
+ "1": {
+  "file": "MasonicTempleCasperWY.jpg",
+  "year": 2017,
+  "width": 4228,
+  "height": 3230
+ },
+ "2": {
+  "file": "Townsend_and_Masonic,_Casper_WY.JPG",
+  "year": 2014,
+  "width": 3000,
+  "height": 4000
+ },
+ "3": {
+  "file": "Masonic_Temple,_Casper,_WY_USA.JPG",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ }
 }

@@ -1,11 +1,68 @@
 {
- "1": "CD8A9633.jpg",
- "2": "Oqquirhtemple5252009.jpg",
- "3": "Oquirrh_Mountain_Temple_by_photopetros.jpg",
- "4": "$EDC0235.jpg",
- "5": "Oquirrhtemple.jpg",
- "6": "Oquirrh_Mountain_Utah_Temple.jpg",
- "7": "11600_S_Bangerter_Hwy.jpg",
- "8": "11400_S_Bangerter_Hwy.jpg",
- "9": "11350_S_Bangerter_Hwy.jpg"
+ "1": {
+  "file": "Oquirrhtemple.jpg",
+  "year": 2021,
+  "width": 8000,
+  "height": 6000
+ },
+ "2": {
+  "file": "CD8A9633.jpg",
+  "year": 2021,
+  "width": 6720,
+  "height": 4480
+ },
+ "3": {
+  "file": "Oquirrh_Mountain_Utah_Temple.jpg",
+  "year": 2020,
+  "width": 4000,
+  "height": 3000
+ },
+ "4": {
+  "file": "Oquirrh_Mountain.jpg",
+  "year": 2016,
+  "width": 750,
+  "height": 1062
+ },
+ "5": {
+  "file": "$EDC0235.jpg",
+  "year": 2010,
+  "width": 3072,
+  "height": 2304
+ },
+ "6": {
+  "file": "Oqquirhtemple5252009.jpg",
+  "year": 2009,
+  "width": 3906,
+  "height": 2602
+ },
+ "7": {
+  "file": "11400_S_Bangerter_Hwy.jpg",
+  "year": 2009,
+  "width": 3264,
+  "height": 2239
+ },
+ "8": {
+  "file": "11350_S_Bangerter_Hwy.jpg",
+  "year": 2009,
+  "width": 3264,
+  "height": 2340
+ },
+ "9": {
+  "file": "11600_S_Bangerter_Hwy.jpg",
+  "year": 2009,
+  "width": 1850,
+  "height": 1307
+ },
+ "10": {
+  "file": "Oquirrh_Mountain_Temple_by_photopetros.jpg",
+  "year": 2009,
+  "width": 1462,
+  "height": 894
+ },
+ "11": {
+  "file": "Oquirrh_Mountain_front_view.jpg",
+  "year": 2009,
+  "width": 1198,
+  "height": 1801
+ }
 }

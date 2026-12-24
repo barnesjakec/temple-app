@@ -1,14 +1,98 @@
 {
- "1": "Las_Vegas_LDS_Temple.jpg",
- "2": "Las_Vegas_Temple_2.jpg",
- "3": "Las_Vegas_Temple.jpg",
- "4": "Las_Vegas_Nevada_Temple,_Spires_Aged.jpg",
- "5": "Frenchman_Mountain_descent_1.jpg",
- "6": "Las_Vegas_Temple_1.jpg",
- "7": "Las_Vegas_Temple_2_(1).jpg",
- "8": "Las_Vegas_Nevada_Temple,_Spires_Color.jpg",
- "9": "Las_Vegas_Nevada_Temple,_Spires_Black_and_White.jpg",
- "10": "Las_Vegas_Nevada_Temple,_Bench_and_Patio.jpg",
- "11": "Las_Vegas_Nevada_Temple,_Date_Completed.jpg",
- "12": "Las_Vegas_Nevada_Temple,_Holiness_to_the_Lord.jpg"
+ "1": {
+  "file": "Las_Vegas_LDS_Temple.jpg",
+  "year": 2013,
+  "width": 6000,
+  "height": 4000
+ },
+ "2": {
+  "file": "Las_Vegas_Temple.jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "3": {
+  "file": "Las_Vegas_Temple_2_(1).jpg",
+  "year": 2010,
+  "width": 4000,
+  "height": 3000
+ },
+ "4": {
+  "file": "Las_Vegas_Nevada_Temple,_Spires_Black_and_White.jpg",
+  "year": 2008,
+  "width": 1800,
+  "height": 1200
+ },
+ "5": {
+  "file": "Las_Vegas_Nevada_Temple,_Spires_Aged.jpg",
+  "year": 2008,
+  "width": 1800,
+  "height": 1200
+ },
+ "6": {
+  "file": "Las_Vegas_Nevada_Temple,_Spires_Color.jpg",
+  "year": 2008,
+  "width": 1800,
+  "height": 1200
+ },
+ "7": {
+  "file": "Las_Vegas_Nevada_Temple.jpg",
+  "year": 2008,
+  "width": 1620,
+  "height": 540
+ },
+ "8": {
+  "file": "Las_Vegas_Nevada_Temple,_Holiness_to_the_Lord.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1200
+ },
+ "9": {
+  "file": "Las_Vegas_Nevada_Temple,_Date_Completed.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1200
+ },
+ "10": {
+  "file": "Las_Vegas_Nevada_Temple,_Bench_and_Patio.jpg",
+  "year": 2008,
+  "width": 1500,
+  "height": 1200
+ },
+ "11": {
+  "file": "Las_Vegas_Temple_2.jpg",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ },
+ "12": {
+  "file": "Las_Vegas_Temple_1.jpg",
+  "year": 2006,
+  "width": 2952,
+  "height": 2196
+ },
+ "13": {
+  "file": "Las_Vegas_Temple_distance.JPG",
+  "year": 2005,
+  "width": 1228,
+  "height": 2125
+ },
+ "14": {
+  "file": "Las_Vegas_Temple_front.JPG",
+  "year": 2005,
+  "width": 1228,
+  "height": 2125
+ },
+ "15": {
+  "file": "Las_Vegas_Temple_Steeples.JPG",
+  "year": 2005,
+  "width": 1228,
+  "height": 2125
+ },
+ "16": {
+  "file": "Frenchman_Mountain_descent_1.jpg",
+  "year": 2006,
+  "width": 2400,
+  "height": 1800
+ }
 }

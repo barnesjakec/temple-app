@@ -1,4 +1,50 @@
 {
- "1": "LDS_temple,_Brigham_City.jpg",
- "2": "Temple_Tabernacle_Shiny.JPG"
+ "1": {
+  "file": "Brigham_City_LDS_Temple.jpg",
+  "year": 2025,
+  "width": 3024,
+  "height": 4032
+ },
+ "2": {
+  "file": "Brigham_City_Temple.jpg",
+  "year": 2025,
+  "width": 3024,
+  "height": 4032
+ },
+ "3": {
+  "file": "Brigham_City_Utah_Temple_stairs.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "4": {
+  "file": "Brigham_City_Utah_Temple_a_side_view.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "5": {
+  "file": "Brigham_City_Utah_Temple_flowers_01.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "6": {
+  "file": "Brigham_City_Utah_Temple_full.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "7": {
+  "file": "Temple_Tabernacle_Shiny.JPG",
+  "year": 2011,
+  "width": 2415,
+  "height": 1482
+ },
+ "8": {
+  "file": "LDS_temple,_Brigham_City.jpg",
+  "year": 2011,
+  "width": 1794,
+  "height": 1435
+ }
 }

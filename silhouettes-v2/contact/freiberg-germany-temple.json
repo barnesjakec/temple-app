@@ -1,10 +1,62 @@
 {
- "1": "Freiberg-Temple.jpg",
- "2": "20090523335DR_Freiberg_Mormonentempel.jpg",
- "3": "Freiberg_Tempel.JPG",
- "4": "19850611020NR_Freiberg_Mormonentempel.jpg",
- "5": "20090523330DR_Freiberg_Mormonentempel.jpg",
- "6": "Bundesarchiv_Bild_183-1985-0617-304,_Freiberg,_Mormonen-Tempel.jpg",
- "7": "33571-Freiberg-2012-Mehteilig-Br\u00fcck_&_Sohn_Kunstverlag.jpg",
- "8": "19850611010NR_Freiberg_Mormonentempel.jpg"
+ "1": {
+  "file": "Freiberg-Temple.jpg",
+  "year": 2017,
+  "width": 1920,
+  "height": 1080
+ },
+ "2": {
+  "file": "33571-Freiberg-2012-Mehteilig-Br\u00fcck_&_Sohn_Kunstverlag.jpg",
+  "year": 2012,
+  "width": 3512,
+  "height": 2492
+ },
+ "3": {
+  "file": "20090523335DR_Freiberg_Mormonentempel.jpg",
+  "year": 2009,
+  "width": 2516,
+  "height": 1859
+ },
+ "4": {
+  "file": "20090523330DR_Freiberg_Mormonentempel.jpg",
+  "year": 2009,
+  "width": 2365,
+  "height": 1746
+ },
+ "5": {
+  "file": "Freiberg_Tempel.JPG",
+  "year": 2006,
+  "width": 2272,
+  "height": 1704
+ },
+ "6": {
+  "file": "Freiberg_Tempel1.JPG",
+  "year": 2006,
+  "width": 1704,
+  "height": 2272
+ },
+ "7": {
+  "file": "19850611030NR_Freiberg_Mormonentempel.jpg",
+  "year": 1985,
+  "width": 3000,
+  "height": 4458
+ },
+ "8": {
+  "file": "19850611010NR_Freiberg_Mormonentempel.jpg",
+  "year": 1985,
+  "width": 3000,
+  "height": 1642
+ },
+ "9": {
+  "file": "19850611020NR_Freiberg_Mormonentempel.jpg",
+  "year": 1985,
+  "width": 3000,
+  "height": 1914
+ },
+ "10": {
+  "file": "Bundesarchiv_Bild_183-1985-0617-304,_Freiberg,_Mormonen-Tempel.jpg",
+  "year": 1985,
+  "width": 786,
+  "height": 576
+ }
 }

@@ -1,14 +1,146 @@
 {
- "1": "Spectateurs_et_participants_de_Variotoscop_2024.._03.jpg",
- "2": "Spectateurs_et_participants_de_Variotoscop_2024.._23.jpg",
- "3": "Spectateurs_et_participants_de_Variotoscop_2024.._C_04.jpg",
- "4": "ISpectateurs_et_participants_de_Variotoscop_2024..E_04.jpg",
- "5": "Les_visiteurs_et_les_\u00e0_c\u00f4t\u00e9s_du_Massa_2024._E_19.jpg",
- "6": "Spectateurs_et_participants_de_Variotoscop_2024.._20.jpg",
- "7": "Les_visiteurs_et_les_\u00e0_c\u00f4t\u00e9s_du_Massa_2024._E_17.jpg",
- "8": "Spectateurs_et_participants_de_Variotoscop_2024.._C_14.jpg",
- "9": "Spectateurs_et_participants_de_Variotoscop_2024.._C_12.jpg",
- "10": "Spectateurs_et_participants_de_Variotoscop_2024.._D_21.jpg",
- "11": "Spectateurs_et_participants_de_Variotoscop_2024.._D_11.jpg",
- "12": "Spectateurs_et_participants_de_Variotoscop_2024.._D_03.jpg"
+ "1": {
+  "file": "Les_visiteurs_et_les_\u00e0_c\u00f4t\u00e9s_du_Massa_2024._E_17.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "2": {
+  "file": "Les_visiteurs_et_les_\u00e0_c\u00f4t\u00e9s_du_Massa_2024._E_19.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "3": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._03.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "4": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._20.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "5": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._23.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "6": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._C_04.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "7": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._C_12.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "8": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._C_14.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "9": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._D_03.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "10": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._D_04.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "11": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._D_11.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "12": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._D_14.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "13": {
+  "file": "ISpectateurs_et_participants_de_Variotoscop_2024..E_11.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "14": {
+  "file": "ISpectateurs_et_participants_de_Variotoscop_2024..E_14.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "15": {
+  "file": "ISpectateurs_et_participants_de_Variotoscop_2024..E_04.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "16": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._C_23.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "17": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._04.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "18": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._A_03.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "19": {
+  "file": "ISpectateurs_et_participants_de_Variotoscop_2024..E_12.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "20": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._C_11.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "21": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._02.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "22": {
+  "file": "Spectateurs_et_participants_de_Variotoscop_2024.._D_21.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "23": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._C_20.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ },
+ "24": {
+  "file": "Palais_de_la_Culture._Projet_de_programmation_de_spectacles_et_de_formations_dans_la_salle_Niangoran_Porquet._05.jpg",
+  "year": 2024,
+  "width": 3264,
+  "height": 2448
+ }
 }

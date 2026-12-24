@@ -1,14 +1,146 @@
 {
- "1": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_68.jpg",
- "2": "Wat_Pariwat_Ratchasongkram_ubosot_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
- "3": "\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e28\u0e23\u0e35\u0e23\u0e31\u0e15\u0e19\u0e28\u0e32\u0e2a\u0e14\u0e32\u0e23\u0e32\u0e21_\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e41\u0e01\u0e49\u0e27_\u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
- "4": "Bangkok,_Thailand,_March_2023_-_Buddhist_temple_and_motor_vehicles.jpg",
- "5": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_69.jpg",
- "6": "Bangkok_Thailand_Temple_(2026)_01.jpg",
- "7": "Bangkok_Thailand_Temple_(2026)_02.jpg",
- "8": "LDS_Church's_Bangkok_Thailand_Temple_seen_from_expressway_Nov_2023.jpg",
- "9": "Wat_Pariwat_Temple_Dragon_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
- "10": "Bangkok_Thailand_Temple_(LDS_Church)_(2026)_-_IMG_01.jpg",
- "11": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_71.jpg",
- "12": "Wat_Kalayanamit_Woramahawiharn_Buddha_in_the_Palilai_posture_by_Don_Ramey_Logan.jpg"
+ "1": {
+  "file": "Wat_Kalayanamit_Woramahawiharn_Buddha_in_the_Palilai_posture_by_Don_Ramey_Logan.jpg",
+  "year": 2026,
+  "width": 9437,
+  "height": 7550
+ },
+ "2": {
+  "file": "Wat_Pariwat_Ratchasongkram_ubosot_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
+  "year": 2026,
+  "width": 9013,
+  "height": 7210
+ },
+ "3": {
+  "file": "Wat_Pariwat_Temple_Dragon_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
+  "year": 2026,
+  "width": 6357,
+  "height": 4857
+ },
+ "4": {
+  "file": "Bangkok_Thailand_Temple_(LDS_Church)_(2026)_-_IMG_01.jpg",
+  "year": 2026,
+  "width": 5712,
+  "height": 4284
+ },
+ "5": {
+  "file": "Bangkok_Thailand_Temple_(LDS_Church)_(2026)_-_IMG_02.jpg",
+  "year": 2026,
+  "width": 4284,
+  "height": 5712
+ },
+ "6": {
+  "file": "Bangkok_Thailand_Temple_(2026)_01.jpg",
+  "year": 2026,
+  "width": 3000,
+  "height": 3000
+ },
+ "7": {
+  "file": "Bangkok_Thailand_Temple_(2026)_02.jpg",
+  "year": 2026,
+  "width": 3000,
+  "height": 3000
+ },
+ "8": {
+  "file": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_69.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "9": {
+  "file": "Shree_Shitalnath_Jain_Temple_Bangkok_(2025)_-_img_71.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "10": {
+  "file": "Bangkok,_Thailand,_March_2023_-_Buddhist_temple_and_motor_vehicles.jpg",
+  "year": 2023,
+  "width": 3739,
+  "height": 2805
+ },
+ "11": {
+  "file": "LDS_Church's_Bangkok_Thailand_Temple_seen_from_expressway_Nov_2023.jpg",
+  "year": 2023,
+  "width": 926,
+  "height": 694
+ },
+ "12": {
+  "file": "\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e28\u0e23\u0e35\u0e23\u0e31\u0e15\u0e19\u0e28\u0e32\u0e2a\u0e14\u0e32\u0e23\u0e32\u0e21_8_(edited).jpg",
+  "year": 2022,
+  "width": 3133,
+  "height": 4034
+ },
+ "13": {
+  "file": "Temple_of_the_Emerald_Buddha.jpg",
+  "year": 2019,
+  "width": 4705,
+  "height": 3141
+ },
+ "14": {
+  "file": "\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e28\u0e23\u0e35\u0e23\u0e31\u0e15\u0e19\u0e28\u0e32\u0e2a\u0e14\u0e32\u0e23\u0e32\u0e21_\u0e27\u0e31\u0e14\u0e1e\u0e23\u0e30\u0e41\u0e01\u0e49\u0e27_\u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
+  "year": 2019,
+  "width": 4156,
+  "height": 3014
+ },
+ "15": {
+  "file": "Wat_Pho_Temple_Bangkok_1.jpg",
+  "year": 2006,
+  "width": 2848,
+  "height": 2134
+ },
+ "16": {
+  "file": "Temple_(Bangkok,_Thailand_-_2010)_(28046162970).jpg",
+  "year": 2010,
+  "width": 1200,
+  "height": 1600
+ },
+ "17": {
+  "file": "Wat_Pho_Temple_Bangkok.jpg",
+  "year": 2006,
+  "width": 2134,
+  "height": 2848
+ },
+ "18": {
+  "file": "An_evening_view_of_one_of_the_temples_in_Bangkok,_Thailand.jpg",
+  "year": 2013,
+  "width": 2816,
+  "height": 1408
+ },
+ "19": {
+  "file": "Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+  "year": 2013,
+  "width": 4837,
+  "height": 3231
+ },
+ "20": {
+  "file": "Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_37.jpg",
+  "year": 2013,
+  "width": 4109,
+  "height": 3174
+ },
+ "21": {
+  "file": "Gran_Palacio,_Bangkok,_Tailandia,_2013-08-22,_DD_20.jpg",
+  "year": 2013,
+  "width": 2704,
+  "height": 3961
+ },
+ "22": {
+  "file": "2016_Bangkok,_Dystrykt_Phra_Nakhon,_Wat_Suthat_(34).jpg",
+  "year": 2016,
+  "width": 4478,
+  "height": 3213
+ },
+ "23": {
+  "file": "\u0e2b\u0e2d\u0e23\u0e30\u0e06\u0e31\u0e07_\u0e1e\u0e23\u0e30\u0e1a\u0e23\u0e21\u0e21\u0e2b\u0e32\u0e23\u0e32\u0e0a\u0e27\u0e31\u0e07_\u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23_\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22.jpg",
+  "year": 2019,
+  "width": 4465,
+  "height": 6697
+ },
+ "24": {
+  "file": "Sri_Maha_Mariamman_Koyil_Bangkok_(Wat_Khaek_Silom)_2019_03.jpg",
+  "year": 2019,
+  "width": 2521,
+  "height": 4032
+ }
 }

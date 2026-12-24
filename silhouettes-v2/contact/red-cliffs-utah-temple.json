@@ -1,7 +1,50 @@
 {
- "1": "Red_Cliffs_DXY9491.jpg",
- "2": "Red_Cliffs_Utah_Temple_picture.jpg",
- "3": "Red_Cliffs_DSC6409_1280px.jpg",
- "4": "Red_Cliffs_DXY0316_1280px.jpg",
- "5": "Red_Cliffs_DXY0139_1280px.jpg"
+ "1": {
+  "file": "Red_Cliffs_DXY9491.jpg",
+  "year": 2024,
+  "width": 1280,
+  "height": 853
+ },
+ "2": {
+  "file": "Red_Cliffs_DXY0139_1280px.jpg",
+  "year": 2024,
+  "width": 1280,
+  "height": 853
+ },
+ "3": {
+  "file": "Red_Cliffs_DXY0316_1280px.jpg",
+  "year": 2024,
+  "width": 1280,
+  "height": 853
+ },
+ "4": {
+  "file": "Red_Cliffs_DSC6409_1280px.jpg",
+  "year": 2024,
+  "width": 1280,
+  "height": 853
+ },
+ "5": {
+  "file": "Red_Cliffs_DSC6380_1280px.jpg",
+  "year": 2024,
+  "width": 855,
+  "height": 1280
+ },
+ "6": {
+  "file": "Red_Cliffs_DSC4368_1280px.jpg",
+  "year": 2024,
+  "width": 855,
+  "height": 1280
+ },
+ "7": {
+  "file": "Red_Cliffs_DXY0561_1280px.jpg",
+  "year": 2024,
+  "width": 853,
+  "height": 1280
+ },
+ "8": {
+  "file": "Red_Cliffs_Utah_Temple_picture.jpg",
+  "year": 2022,
+  "width": 4032,
+  "height": 3024
+ }
 }

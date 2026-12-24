@@ -1,14 +1,122 @@
 {
- "1": "La_Iglesia_de_Jesucristo_de_los_Santos_De_los_\u00daltimos_D\u00edas_Bacalar_Quintana_Roo_Por_Raymundo_Tziu_Cuxim.jpg",
- "2": "Tuxtla_Guti\u00e9rrez_M\u00e9xico_Temple.JPG",
- "3": "The_mormon_academia_ju\u00e1rez001.jpg",
- "4": "Pablo_Vicab_Gets_Married.jpg",
- "5": "Oaxaca_Temple_by_Henok_Montoya.jpg",
- "6": "Pablo_Vicab_y_Mariana_Zamarripa.jpg",
- "7": "U.S._Army_Expeditionary_troops_resting_in_Mexico,_April_1,_1916_LCCN2009632213.tif",
- "8": "Second_expedition_into_Mexico_(Mormon_settlement_in_Arizona,_1921).jpg",
- "9": "Woman_in_front_of_Spanish_Maize_Renter_at_Colonial_Diaz(GN04626).jpg",
- "10": "U.S._Army_Expeditionary_troops_resting_in_Mexico,_1916.jpg",
- "11": "Logo_de_La_Iglesia_de_Jesucristo_de_los_Santos_de_los_\u00daltimos_D\u00edas.svg",
- "12": "Colonia-dublan-pajarito.jpg"
+ "1": {
+  "file": "La_Iglesia_de_Jesucristo_de_los_Santos_De_los_\u00daltimos_D\u00edas_Bacalar_Quintana_Roo_Por_Raymundo_Tziu_Cuxim.jpg",
+  "year": 2018,
+  "width": 3772,
+  "height": 2824
+ },
+ "2": {
+  "file": "CWD_3FA4338C-1109-4835-E053-CB02630AC612.jpg",
+  "year": 2016,
+  "width": 3396,
+  "height": 4937
+ },
+ "3": {
+  "file": "Pablo_Vicab_Gets_Married.jpg",
+  "year": 2016,
+  "width": 2592,
+  "height": 1936
+ },
+ "4": {
+  "file": "Pablo_Vicab_y_Mariana_Zamarripa.jpg",
+  "year": 2016,
+  "width": 1724,
+  "height": 1724
+ },
+ "5": {
+  "file": "U.S._Army_Expeditionary_troops_resting_in_Mexico,_1916.jpg",
+  "year": 2014,
+  "width": 1024,
+  "height": 830
+ },
+ "6": {
+  "file": "LDStemple83TampicoMexico.jpg",
+  "year": 2011,
+  "width": 2000,
+  "height": 3008
+ },
+ "7": {
+  "file": "Tuxtla_Guti\u00e9rrez_M\u00e9xico_Temple.JPG",
+  "year": 2011,
+  "width": 864,
+  "height": 519
+ },
+ "8": {
+  "file": "Oaxaca_Temple_by_Henok_Montoya.jpg",
+  "year": 2008,
+  "width": 2230,
+  "height": 1912
+ },
+ "9": {
+  "file": "Hermosillo_Temple_by_Miguel_Robles.jpg",
+  "year": 2007,
+  "width": 1728,
+  "height": 2304
+ },
+ "10": {
+  "file": "Colonia-dublan-pajarito.jpg",
+  "year": 2006,
+  "width": 1152,
+  "height": 864
+ },
+ "11": {
+  "file": "The_mormon_academia_ju\u00e1rez001.jpg",
+  "year": 2000,
+  "width": 995,
+  "height": 670
+ },
+ "12": {
+  "file": "Second_expedition_into_Mexico_(Mormon_settlement_in_Arizona,_1921).jpg",
+  "year": 1921,
+  "width": 811,
+  "height": 603
+ },
+ "13": {
+  "file": "First_expedition_into_Mexico_(Mormon_settlement_in_Arizona,_1921).jpg",
+  "year": 1921,
+  "width": 762,
+  "height": 574
+ },
+ "14": {
+  "file": "Mormon_homes,_Mex._LCCN2014688907.jpg",
+  "year": 1900,
+  "width": 5816,
+  "height": 4223
+ },
+ "15": {
+  "file": "Small_Mormon_store,_northern_Mex._LCCN2014688906.jpg",
+  "year": 1900,
+  "width": 5804,
+  "height": 4229
+ },
+ "16": {
+  "file": "The_Juarez_Academy_(Juvenile_Instructor,_1906).jpg",
+  "year": 1906,
+  "width": 733,
+  "height": 554
+ },
+ "17": {
+  "file": "Residence_of_Bishop_Johnson,_Colonia_Diaz_(Juvenile_Instructor,_1906).jpg",
+  "year": 1906,
+  "width": 760,
+  "height": 524
+ },
+ "18": {
+  "file": "The_Diaz_Academy_(Juvenile_Instructor,_1906).jpg",
+  "year": 1906,
+  "width": 747,
+  "height": 523
+ },
+ "19": {
+  "file": "U.S._Army_Expeditionary_troops_resting_in_Mexico,_April_1,_1916_LCCN2009632213.tif",
+  "year": 1916,
+  "width": 6008,
+  "height": 4868
+ },
+ "20": {
+  "file": "Woman_in_front_of_Spanish_Maize_Renter_at_Colonial_Diaz(GN04626).jpg",
+  "year": 1915,
+  "width": 3264,
+  "height": 2448
+ }
 }

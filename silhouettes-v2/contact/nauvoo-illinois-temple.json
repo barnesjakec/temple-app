@@ -1,14 +1,146 @@
 {
- "1": "Nauvoo_Temple01.jpg",
- "2": "Sunny_afternoon_view_of_Nauvoo_Illinois_Temple.jpg",
- "3": "Nauvoo,_Illinois_Temple.jpg",
- "4": "LDS_Temple_(Nauvoo)_P6081225.JPG",
- "5": "Nauvoo_Temple_P6081227.jpg",
- "6": "LDS_Temple_(Nauvoo)_P6081219.JPG",
- "7": "LDS_Temple_(Nauvoo)_P6081226.JPG",
- "8": "Nauvoo_Temple_from_Iowa.jpg",
- "9": "Iowa_Landing_of_Mormon_Pioneer_Trail_P6071023.jpg",
- "10": "Navoo_Temple_P6070959.jpg",
- "11": "Navoo_Temple_P6070960.jpg",
- "12": "Navoo_Temple_P6071022.jpg"
+ "1": {
+  "file": "Front_of_the_Nauvoo,_Illinois_Temple.jpg",
+  "year": 2025,
+  "width": 2155,
+  "height": 2398
+ },
+ "2": {
+  "file": "Nauvoo,_Illinois_Temple.jpg",
+  "year": 2018,
+  "width": 3264,
+  "height": 2448
+ },
+ "3": {
+  "file": "Nauvoo_Temple01.jpg",
+  "year": 2016,
+  "width": 4032,
+  "height": 3024
+ },
+ "4": {
+  "file": "Nauvoo_Temple02.jpg",
+  "year": 2016,
+  "width": 3024,
+  "height": 4032
+ },
+ "5": {
+  "file": "The_Last_Ride_of_the_Smiths.jpg",
+  "year": 2015,
+  "width": 1836,
+  "height": 3264
+ },
+ "6": {
+  "file": "Sunny_afternoon_view_of_Nauvoo_Illinois_Temple.jpg",
+  "year": 2014,
+  "width": 6016,
+  "height": 4000
+ },
+ "7": {
+  "file": "Nauvoo_Temple_from_Iowa.jpg",
+  "year": 2012,
+  "width": 3921,
+  "height": 1156
+ },
+ "8": {
+  "file": "LDS_Temple_(Nauvoo)_P6081219.JPG",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "9": {
+  "file": "LDS_Temple_(Nauvoo)_P6081225.JPG",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "10": {
+  "file": "LDS_Temple_(Nauvoo)_P6081226.JPG",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "11": {
+  "file": "Nauvoo_Temple_P6081227.jpg",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "12": {
+  "file": "Iowa_Landing_of_Mormon_Pioneer_Trail_P6071023.jpg",
+  "year": 2012,
+  "width": 3072,
+  "height": 2304
+ },
+ "13": {
+  "file": "LDS_Temple_(Nauvoo)_P6081216.JPG",
+  "year": 2012,
+  "width": 2304,
+  "height": 3072
+ },
+ "14": {
+  "file": "LDS_Temple_(Nauvoo)_P6081217.JPG",
+  "year": 2012,
+  "width": 2304,
+  "height": 3072
+ },
+ "15": {
+  "file": "Modern_Nauvoo_Temple.jpg",
+  "year": 2009,
+  "width": 1536,
+  "height": 2048
+ },
+ "16": {
+  "file": "Mormon_Temple_Nauvoo_IL.jpg",
+  "year": 2005,
+  "width": 1927,
+  "height": 2104
+ },
+ "17": {
+  "file": "Nauvoo_Illinois_Temple_2008.jpg",
+  "year": 2008,
+  "width": 1350,
+  "height": 900
+ },
+ "18": {
+  "file": "Nauvoo_Illinois_Temple,_At_Dusk.jpg",
+  "year": 2008,
+  "width": 1200,
+  "height": 960
+ },
+ "19": {
+  "file": "Nauvoo_Illinois_Temple,_Looking_Up_in_Color.jpg",
+  "year": 2002,
+  "width": 1200,
+  "height": 1200
+ },
+ "20": {
+  "file": "Nauvoo_Illinois_Temple,_Looking_Up.jpg",
+  "year": 2008,
+  "width": 1200,
+  "height": 1200
+ },
+ "21": {
+  "file": "Nauvoo_Illinois_Temple.jpg",
+  "year": 2006,
+  "width": 848,
+  "height": 839
+ },
+ "22": {
+  "file": "Nauvoo_Temple_P6081215.jpg",
+  "year": 2012,
+  "width": 2304,
+  "height": 3072
+ },
+ "23": {
+  "file": "Nauvoo_Temple_P6081218.jpg",
+  "year": 2012,
+  "width": 2304,
+  "height": 3072
+ },
+ "24": {
+  "file": "Nauvoo_Temple_P6081224.jpg",
+  "year": 2012,
+  "width": 2304,
+  "height": 3072
+ }
 }

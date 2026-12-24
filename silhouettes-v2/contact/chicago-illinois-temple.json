@@ -1,10 +1,80 @@
 {
- "1": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759102).jpg",
- "2": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759520).jpg",
- "3": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179548449).jpg",
- "4": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759980).jpg",
- "5": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179549601).jpg",
- "6": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181761408).jpg",
- "7": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181763518).jpg",
- "8": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois.jpg"
+ "1": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois.jpg",
+  "year": 2016,
+  "width": 4000,
+  "height": 3000
+ },
+ "2": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181763518).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "3": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759520).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "4": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759102).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "5": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181759980).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "6": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9181761408).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "7": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179549601).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "8": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179548449).jpg",
+  "year": 2013,
+  "width": 4000,
+  "height": 3000
+ },
+ "9": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179546897).jpg",
+  "year": 2013,
+  "width": 3000,
+  "height": 4000
+ },
+ "10": {
+  "file": "Chicago_Illinois_LDS_Temple,_Glenview,_Illinois_(9179549149).jpg",
+  "year": 2013,
+  "width": 3000,
+  "height": 4000
+ },
+ "11": {
+  "file": "Chicago_Illinois_Temple3.jpg",
+  "year": 2007,
+  "width": 1944,
+  "height": 2592
+ },
+ "12": {
+  "file": "Chicago_Illinois_Temple2.jpg",
+  "year": 2007,
+  "width": 1706,
+  "height": 2359
+ },
+ "13": {
+  "file": "Chicago_Illinois_Temple1.jpg",
+  "year": 2007,
+  "width": 1405,
+  "height": 1490
+ }
 }

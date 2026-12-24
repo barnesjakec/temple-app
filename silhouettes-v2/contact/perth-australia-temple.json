@@ -1,9 +1,68 @@
 {
- "1": "Perth_sivan_koyil.jpg",
- "2": "Lds_temple_Perth,_Western_Australia.jpg",
- "3": "VP_streets_Berwick_SE_from_McMillan.jpg",
- "4": "Old_Perth_Observatory.jpg",
- "5": "Karrakatta_Waiting_House_July_2012.jpg",
- "6": "Karrakatta_Waiting_House_1088.jpg",
- "7": "Karrakatta_Waiting_House_1071.jpg"
+ "1": {
+  "file": "VP_streets_Berwick_SE_from_McMillan.jpg",
+  "year": 2026,
+  "width": 4000,
+  "height": 3000
+ },
+ "2": {
+  "file": "Perth_Bala_Murugan_Temple_Gopuram.jpg",
+  "year": 2026,
+  "width": 2618,
+  "height": 3927
+ },
+ "3": {
+  "file": "CoMasonicTemple110BrisbaneStreet202010_(3).jpg",
+  "year": 2020,
+  "width": 3024,
+  "height": 4032
+ },
+ "4": {
+  "file": "Karrakatta_Waiting_House_1071.jpg",
+  "year": 2012,
+  "width": 4000,
+  "height": 3000
+ },
+ "5": {
+  "file": "Karrakatta_Waiting_House_1088.jpg",
+  "year": 2012,
+  "width": 3897,
+  "height": 2923
+ },
+ "6": {
+  "file": "Karrakatta_Waiting_House_July_2012.jpg",
+  "year": 2012,
+  "width": 2677,
+  "height": 2508
+ },
+ "7": {
+  "file": "Flickr_-_Shinrya_-_Wat_Arun_overlooking_Chao_Phraya_river.jpg",
+  "year": 2012,
+  "width": 683,
+  "height": 1024
+ },
+ "8": {
+  "file": "Perth_sivan_koyil.jpg",
+  "year": 2010,
+  "width": 3103,
+  "height": 2736
+ },
+ "9": {
+  "file": "Lord_Shiva_at_Perth_Hindu_Temple_in_2009.jpg",
+  "year": 2009,
+  "width": 1284,
+  "height": 1644
+ },
+ "10": {
+  "file": "Lds_temple_Perth,_Western_Australia.jpg",
+  "year": 2008,
+  "width": 1280,
+  "height": 960
+ },
+ "11": {
+  "file": "Old_Perth_Observatory.jpg",
+  "year": 2005,
+  "width": 1280,
+  "height": 848
+ }
 }

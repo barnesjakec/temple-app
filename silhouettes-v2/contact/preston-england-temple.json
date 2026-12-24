@@ -1,11 +1,92 @@
 {
- "1": "The_Preston_Temple_by_Munzerr.jpeg",
- "2": "PrestonTempleBackView.JPG",
- "3": "PrestonTempleFrontView.JPG",
- "4": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Preston_England_Temple.jpg",
- "5": "PrestonTempleSideView02.JPG",
- "6": "PrestonTempleSideView01.JPG",
- "7": "MormonTemplePreston.JPG",
- "8": "Chorley_Mormon_Temple_Figure.jpg",
- "9": "Mormontemplepreston.jpg"
+ "1": {
+  "file": "PrestonTempleSideView01.JPG",
+  "year": 2017,
+  "width": 3840,
+  "height": 2160
+ },
+ "2": {
+  "file": "PrestonTempleSideView02.JPG",
+  "year": 2017,
+  "width": 3840,
+  "height": 2160
+ },
+ "3": {
+  "file": "PrestonTempleFrontView.JPG",
+  "year": 2017,
+  "width": 3840,
+  "height": 2160
+ },
+ "4": {
+  "file": "PrestonTempleBackView.JPG",
+  "year": 2017,
+  "width": 3840,
+  "height": 2160
+ },
+ "5": {
+  "file": "Chorley_Mormon_Temple_Figure.jpg",
+  "year": 2015,
+  "width": 2270,
+  "height": 2838
+ },
+ "6": {
+  "file": "MormonTemplePreston.JPG",
+  "year": 2009,
+  "width": 3008,
+  "height": 2000
+ },
+ "7": {
+  "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Preston_England_Temple.jpg",
+  "year": 2009,
+  "width": 1024,
+  "height": 681
+ },
+ "8": {
+  "file": "M61_-_geograph.org.uk_-_1105224.jpg",
+  "year": 2009,
+  "width": 640,
+  "height": 480
+ },
+ "9": {
+  "file": "The_Preston_Temple_of_the_Latter_Day_Saints_in_Chorley_-_geograph.org.uk_-_1103221.jpg",
+  "year": 2009,
+  "width": 640,
+  "height": 480
+ },
+ "10": {
+  "file": "Mormontemplepreston.jpg",
+  "year": 2008,
+  "width": 1383,
+  "height": 914
+ },
+ "11": {
+  "file": "Field_by_the_Leeds_Liverpool_canal_-_geograph.org.uk_-_539342.jpg",
+  "year": 2007,
+  "width": 640,
+  "height": 426
+ },
+ "12": {
+  "file": "Mormon_Temple,_Chorley_-_geograph.org.uk_-_118142.jpg",
+  "year": 2006,
+  "width": 640,
+  "height": 480
+ },
+ "13": {
+  "file": "The_Preston_Temple_by_Munzerr.jpeg",
+  "year": 2005,
+  "width": 2272,
+  "height": 1704
+ },
+ "14": {
+  "file": "Mormon_Temple_at_Preston_-_geograph.org.uk_-_76331.jpg",
+  "year": 2005,
+  "width": 640,
+  "height": 480
+ },
+ "15": {
+  "file": "Mormon_Temple,_M61,_J8_-_geograph.org.uk_-_309456.jpg",
+  "year": 2006,
+  "width": 640,
+  "height": 426
+ }
 }

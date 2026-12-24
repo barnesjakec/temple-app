@@ -1,12 +1,62 @@
 {
- "1": "047_Bountiful,_Utah-cropped.jpg",
- "2": "Bountiful_temple_neighborhood.JPG",
- "3": "Bountiful_Utah_Temple_(1).jpg",
- "4": "Bountiful_Temple_corner.JPG",
- "5": "Bount.jpg",
- "6": "(Bountiful)_Utah_Temple_2.JPG",
- "7": "Bountiful_Temple.jpg",
- "8": "Bountiful_temple.JPG",
- "9": "Bountiful_Utah_Temple.JPG",
- "10": "Bountiful_Utah_Temple.jpg"
+ "1": {
+  "file": "Bount.jpg",
+  "year": 2021,
+  "width": 6720,
+  "height": 4480
+ },
+ "2": {
+  "file": "(Bountiful)_Utah_Temple_2.JPG",
+  "year": 2011,
+  "width": 4000,
+  "height": 2504
+ },
+ "3": {
+  "file": "Bountiful_Utah_Temple_(1).jpg",
+  "year": 2008,
+  "width": 3264,
+  "height": 2448
+ },
+ "4": {
+  "file": "Bountiful_Temple.jpg",
+  "year": 2008,
+  "width": 3184,
+  "height": 2340
+ },
+ "5": {
+  "file": "047_Bountiful,_Utah-cropped.jpg",
+  "year": 2008,
+  "width": 1967,
+  "height": 1791
+ },
+ "6": {
+  "file": "Bountiful_Utah_Temple.jpg",
+  "year": 2007,
+  "width": 3456,
+  "height": 2304
+ },
+ "7": {
+  "file": "Bountiful_temple.JPG",
+  "year": 2006,
+  "width": 3072,
+  "height": 2304
+ },
+ "8": {
+  "file": "Bountiful_Utah_Temple.JPG",
+  "year": 2004,
+  "width": 1600,
+  "height": 1200
+ },
+ "9": {
+  "file": "Bountiful_temple_neighborhood.JPG",
+  "year": 2004,
+  "width": 1600,
+  "height": 1200
+ },
+ "10": {
+  "file": "Bountiful_Temple_corner.JPG",
+  "year": 2004,
+  "width": 1600,
+  "height": 1200
+ }
 }

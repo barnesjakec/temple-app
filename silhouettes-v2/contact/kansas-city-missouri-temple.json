@@ -1,8 +1,62 @@
 {
- "1": "Kansas_City_Missouri_Temple_7.JPG",
- "2": "Kansas_City_Missouri_Temple_2.JPG",
- "3": "Kansas_City_Missouri_Temple_4.JPG",
- "4": "Kansas_City_Missouri_Temple_3.JPG",
- "5": "Kansas_City_Missouri_Temple_6.JPG",
- "6": "Kansas_City_Missouri_Temple_9.JPG"
+ "1": {
+  "file": "Kansas_City_Temple_Exterior.jpg",
+  "year": 2023,
+  "width": 3024,
+  "height": 4032
+ },
+ "2": {
+  "file": "Kansas_City_Temple.jpg",
+  "year": 2023,
+  "width": 1512,
+  "height": 2016
+ },
+ "3": {
+  "file": "Kansas_City_Missouri_Temple_12.jpg",
+  "year": 2012,
+  "width": 632,
+  "height": 475
+ },
+ "4": {
+  "file": "Kansas_City_Missouri_Temple_2.JPG",
+  "year": 2011,
+  "width": 925,
+  "height": 645
+ },
+ "5": {
+  "file": "Kansas_City_Missouri_Temple_7.JPG",
+  "year": 2011,
+  "width": 915,
+  "height": 638
+ },
+ "6": {
+  "file": "Kansas_City_Missouri_Temple_9.JPG",
+  "year": 2011,
+  "width": 906,
+  "height": 643
+ },
+ "7": {
+  "file": "Kansas_City_Missouri_Temple_4.JPG",
+  "year": 2011,
+  "width": 833,
+  "height": 649
+ },
+ "8": {
+  "file": "Kansas_City_Missouri_Temple_3.JPG",
+  "year": 2011,
+  "width": 815,
+  "height": 636
+ },
+ "9": {
+  "file": "Kansas_City_Missouri_Temple_6.JPG",
+  "year": 2011,
+  "width": 756,
+  "height": 648
+ },
+ "10": {
+  "file": "Kansas_City_Missouri_Temple_8.JPG",
+  "year": 2011,
+  "width": 694,
+  "height": 649
+ }
 }

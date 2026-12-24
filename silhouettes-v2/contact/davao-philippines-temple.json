@@ -1,8 +1,50 @@
 {
- "1": "Lon_Wa_Temple,_Davao.jpg",
- "2": "Longhua_Temple,_Davao_City.jpg",
- "3": "Lon_Wa_Temple_(Davao_City)_2008_-_Flickr.jpg",
- "4": "Long_Hua_Temple_001.jpg",
- "5": "Long_Hua_Temple_003.jpg",
- "6": "Long_Hua_Temple_004.jpg"
+ "1": {
+  "file": "Long_Hua_Temple_001.jpg",
+  "year": 2018,
+  "width": 4608,
+  "height": 2128
+ },
+ "2": {
+  "file": "Long_Hua_Temple_004.jpg",
+  "year": 2018,
+  "width": 4608,
+  "height": 2128
+ },
+ "3": {
+  "file": "Long_Hua_Temple_003.jpg",
+  "year": 2018,
+  "width": 4608,
+  "height": 2128
+ },
+ "4": {
+  "file": "Longhua_Temple,_Davao_City.jpg",
+  "year": 2018,
+  "width": 4160,
+  "height": 3120
+ },
+ "5": {
+  "file": "Long_Hua_Temple_002.jpg",
+  "year": 2018,
+  "width": 2128,
+  "height": 4608
+ },
+ "6": {
+  "file": "Long_Hua_Temple_005.jpg",
+  "year": 2018,
+  "width": 2128,
+  "height": 3643
+ },
+ "7": {
+  "file": "Lon_Wa_Temple,_Davao.jpg",
+  "year": 2015,
+  "width": 1500,
+  "height": 994
+ },
+ "8": {
+  "file": "Lon_Wa_Temple_(Davao_City)_2008_-_Flickr.jpg",
+  "year": 2008,
+  "width": 2508,
+  "height": 1881
+ }
 }

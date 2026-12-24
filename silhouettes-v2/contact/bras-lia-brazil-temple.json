@@ -1,14 +1,146 @@
 {
- "1": "31032020-_MG_3862.jpg",
- "2": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104445391).jpg",
- "3": "Catedral_Brasilia_(1).jpg",
- "4": "Catedral21_8.jpg",
- "5": "Catedral_bsb.jpg",
- "6": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53103879902).jpg",
- "7": "11_01_2024_-_-TBT_um_templo_de_f\u00e9,_arte_e_hist\u00f3ria_(53457202453).jpg",
- "8": "CatedralCrecentMoon.jpg",
- "9": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104651099).jpg",
- "10": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104950153).jpg",
- "11": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104650644).jpg",
- "12": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104445581).jpg"
+ "1": {
+  "file": "11_01_2024_-_-TBT_um_templo_de_f\u00e9,_arte_e_hist\u00f3ria_(53457202453).jpg",
+  "year": 2024,
+  "width": 6556,
+  "height": 4371
+ },
+ "2": {
+  "file": "Anjos,_diapositivo_de_Ant\u00f4nio_Luiz_Dias_de_Andrade_(Janj\u00e3o),_Centro_de_Mem\u00f3ria_-_Unicamp_(ALA_1.1.2.1.1.5).tif",
+  "year": 2024,
+  "width": 3870,
+  "height": 2549
+ },
+ "3": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104445391).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "4": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104950153).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "5": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104651099).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "6": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104445581).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "7": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53103879902).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "8": {
+  "file": "Igreja_de_Jesus_Cristo_dos_Santos_dos_\u00daltimos_Dias_(53104650644).jpg",
+  "year": 2023,
+  "width": 8256,
+  "height": 5504
+ },
+ "9": {
+  "file": "Catedral_Metropolitana_de_Bras\u00edlia_-_vis\u00e3o_noturna_03.jpg",
+  "year": 2023,
+  "width": 2268,
+  "height": 4032
+ },
+ "10": {
+  "file": "Catedral_Brasilia_(1).jpg",
+  "year": 2022,
+  "width": 2598,
+  "height": 1856
+ },
+ "11": {
+  "file": "Catedral21_8.jpg",
+  "year": 2021,
+  "width": 7016,
+  "height": 4677
+ },
+ "12": {
+  "file": "Catedral_bsb.jpg",
+  "year": 2021,
+  "width": 2048,
+  "height": 1365
+ },
+ "13": {
+  "file": "31032020-_MG_3862.jpg",
+  "year": 2020,
+  "width": 3571,
+  "height": 2207
+ },
+ "14": {
+  "file": "Seicho-no-Ie_Temple_-_Brasilia_-_DSC00610.JPG",
+  "year": 2012,
+  "width": 3648,
+  "height": 2736
+ },
+ "15": {
+  "file": "Catedral_Metropolitana_de_Bras\u00edlia_-_Bras\u00edlia_-_20150603150521.jpg",
+  "year": 2015,
+  "width": 3715,
+  "height": 2468
+ },
+ "16": {
+  "file": "Cathedral,_Bras\u00edlia-DF.jpg",
+  "year": 1958,
+  "width": 1062,
+  "height": 1080
+ },
+ "17": {
+  "file": "Brasilia_Cathedral_Bell_Tower.jpg",
+  "year": 2009,
+  "width": 3607,
+  "height": 2371
+ },
+ "18": {
+  "file": "CatedralCrecentMoon.jpg",
+  "year": 2020,
+  "width": 4919,
+  "height": 3279
+ },
+ "19": {
+  "file": "Catedral_-_est\u00e1tuas_dos_profetas_e_detalhe.jpg",
+  "year": 2014,
+  "width": 1800,
+  "height": 1200
+ },
+ "20": {
+  "file": "CONGRESSO_NACIONAL_DO_BRASIL.jpg",
+  "year": 2019,
+  "width": 1448,
+  "height": 1456
+ },
+ "21": {
+  "file": "Catedral_de_Bras\u00edlia_(48206314972).jpg",
+  "year": 2019,
+  "width": 750,
+  "height": 420
+ },
+ "22": {
+  "file": "Brasilia_Catedral_08_2005_05.jpg",
+  "year": 2005,
+  "width": 1500,
+  "height": 1200
+ },
+ "23": {
+  "file": "Catedral_de_Bras\u00edlia_(4807643168).jpg",
+  "year": 2010,
+  "width": 1156,
+  "height": 768
+ },
+ "24": {
+  "file": "Frontales.JPG",
+  "year": 2015,
+  "width": 3696,
+  "height": 2448
+ }
 }

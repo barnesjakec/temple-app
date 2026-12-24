@@ -1,4 +1,14 @@
 {
- "1": "Elkotemple.jpg",
- "2": "Elko_Nevada_Temple_name_stone.jpg"
+ "1": {
+  "file": "Elko_Nevada_Temple_name_stone.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Elkotemple.jpg",
+  "year": 2024,
+  "width": 787,
+  "height": 733
+ }
 }

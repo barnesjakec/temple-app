@@ -1,4 +1,14 @@
 {
- "1": "Guadalajara_M\u00e9xico_Temple_2.jpeg",
- "2": "Guadalajara_M\u00e9xico_Temple_1.jpeg"
+ "1": {
+  "file": "Guadalajara_M\u00e9xico_Temple_1.jpeg",
+  "year": 2007,
+  "width": 3264,
+  "height": 2448
+ },
+ "2": {
+  "file": "Guadalajara_M\u00e9xico_Temple_2.jpeg",
+  "year": 2007,
+  "width": 3264,
+  "height": 2448
+ }
 }

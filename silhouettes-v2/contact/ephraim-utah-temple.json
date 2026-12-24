@@ -1,3 +1,26 @@
 {
- "1": "CCAChristensenCabin.jpg"
+ "1": {
+  "file": "CCAChristensenCabin.jpg",
+  "year": 2024,
+  "width": 1623,
+  "height": 913
+ },
+ "2": {
+  "file": "Burning_of_the_Temple_by_C.C.A._Christensen.png",
+  "year": 2007,
+  "width": 600,
+  "height": 407
+ },
+ "3": {
+  "file": "The_Nauvoo_Temple_by_C.C.A._Christensen.png",
+  "year": 2007,
+  "width": 600,
+  "height": 410
+ },
+ "4": {
+  "file": "Old_Testament_frieze,_Hawaii_Temple_(Juvenile_Instructor).jpg",
+  "year": 1921,
+  "width": 1589,
+  "height": 440
+ }
 }

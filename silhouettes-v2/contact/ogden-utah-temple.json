@@ -1,12 +1,98 @@
 {
- "1": "Ogden_Utah_Temple_(40229897343).jpg",
- "2": "A_full_view_Ogden_Utah_Temple.jpg",
- "3": "10202022OgdenUtahTempleDroneAutumnDaySignatureonly-107a.jpg",
- "4": "Ogden_Utah_Temple_(47194656651).jpg",
- "5": "10202022OgdenUtahTempleDroneAutumnDaySignatureonly-35.jpg",
- "6": "Higher_view_of_Ogden_Intermodal_Transit_Center.JPG",
- "7": "Ogden_Temple_(2015).jpg",
- "8": "Ogden,_Utah.JPG",
- "9": "Ogden_Utah_Temple_(47142907062).jpg",
- "10": "Ogden_Utah_Temple_fountain_(47142906672).jpg"
+ "1": {
+  "file": "Ogden_Temple_5308.jpg",
+  "year": 2024,
+  "width": 4000,
+  "height": 6000
+ },
+ "2": {
+  "file": "A_full_view_Ogden_Utah_Temple.jpg",
+  "year": 2022,
+  "width": 4160,
+  "height": 3120
+ },
+ "3": {
+  "file": "10202022OgdenUtahTempleDroneAutumnDaySignatureonly-35.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "4": {
+  "file": "10202022OgdenUtahTempleDroneAutumnDaySignatureonly-107a.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "5": {
+  "file": "A_back_view_Ogden_Utah_Temple.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "6": {
+  "file": "A_front_view_Ogden_Utah_Temple.jpg",
+  "year": 2022,
+  "width": 3120,
+  "height": 4160
+ },
+ "7": {
+  "file": "Ogden_Utah_Temple_flowers.jpg",
+  "year": 2022,
+  "width": 3024,
+  "height": 4032
+ },
+ "8": {
+  "file": "Ogden_Utah_Temple_(40229897343).jpg",
+  "year": 2018,
+  "width": 4979,
+  "height": 3803
+ },
+ "9": {
+  "file": "Ogden_Utah_Temple_(47142907062).jpg",
+  "year": 2018,
+  "width": 4904,
+  "height": 3864
+ },
+ "10": {
+  "file": "Ogden_Utah_Temple_fountain_(47142906672).jpg",
+  "year": 2018,
+  "width": 4900,
+  "height": 2471
+ },
+ "11": {
+  "file": "Ogden_Utah_Temple_(47194656651).jpg",
+  "year": 2018,
+  "width": 4141,
+  "height": 3243
+ },
+ "12": {
+  "file": "Ogden_Utah_Temple_(47142907542).jpg",
+  "year": 2018,
+  "width": 3767,
+  "height": 5022
+ },
+ "13": {
+  "file": "Ogden_Temple_(2015).jpg",
+  "year": 2015,
+  "width": 2281,
+  "height": 2282
+ },
+ "14": {
+  "file": "Ogden_Temple_Fountain.JPG",
+  "year": 2004,
+  "width": 1200,
+  "height": 1600
+ },
+ "15": {
+  "file": "Higher_view_of_Ogden_Intermodal_Transit_Center.JPG",
+  "year": 2015,
+  "width": 2816,
+  "height": 2112
+ },
+ "16": {
+  "file": "Ogden,_Utah.JPG",
+  "year": 2008,
+  "width": 2032,
+  "height": 1524
+ }
 }

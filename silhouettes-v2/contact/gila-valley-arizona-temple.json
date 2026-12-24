@@ -1,4 +1,14 @@
 {
- "1": "Gila_Valley_Temple_lightning_by_Dale_&_Janice_Holladay.jpg",
- "2": "Gila_Valley_Temple_site.jpg"
+ "1": {
+  "file": "Gila_Valley_Temple_lightning_by_Dale_&_Janice_Holladay.jpg",
+  "year": 2009,
+  "width": 3300,
+  "height": 2209
+ },
+ "2": {
+  "file": "Gila_Valley_Temple_site.jpg",
+  "year": 2009,
+  "width": 2557,
+  "height": 2619
+ }
 }

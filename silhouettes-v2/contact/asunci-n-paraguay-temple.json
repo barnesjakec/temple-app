@@ -1,4 +1,14 @@
 {
- "1": "Gran_Templo_Morm\u00f3n_en_Asunci\u00f3n.jpg",
- "2": "Asunci\u00f3n_temple_by_Bwood720.jpeg"
+ "1": {
+  "file": "Gran_Templo_Morm\u00f3n_en_Asunci\u00f3n.jpg",
+  "year": 2014,
+  "width": 2387,
+  "height": 1669
+ },
+ "2": {
+  "file": "Asunci\u00f3n_temple_by_Bwood720.jpeg",
+  "year": 2007,
+  "width": 1600,
+  "height": 1200
+ }
 }

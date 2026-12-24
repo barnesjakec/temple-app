@@ -1,9 +1,14 @@
 {
- "1": "Triune_Masonic_Temple.jpg",
- "2": "Triune_Masonic_Temple_(St_Paul,_Minnesota_-_2008).jpg",
- "3": "St._Paul_Minnesota_Temple_2018.jpg",
- "4": "Triune_Masonic_Temple_2013.jpg",
- "5": "St._Paul_Minnesota_Temple_in_March_2008.jpeg",
- "6": "Shriners_Parade,_Washington,_D.C.)_Osmam_Temple,_St._Paul,_Minn_LCCN2016826891.jpg",
- "7": "Presentation_of_Jesus_in_the_Temple,_Cathedral_of_St._Paul_7_6_07_-stpaulmn_-stainedglass_(888959796).jpg"
+ "1": {
+  "file": "St._Paul_Minnesota_Temple_2018.jpg",
+  "year": 2018,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "St._Paul_Minnesota_Temple_in_March_2008.jpeg",
+  "year": 2008,
+  "width": 2904,
+  "height": 2321
+ }
 }

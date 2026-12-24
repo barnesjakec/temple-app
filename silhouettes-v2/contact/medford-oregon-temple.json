@@ -1,10 +1,50 @@
 {
- "1": "Foggy_Medford_temple.jpeg",
- "2": "Rainy_Medford_Oregon_Temple.JPG",
- "3": "Elk's_Temple,_Medford_-_DPLA_-_4dd1df6ae27550d2471b4eb79258e113.jpg",
- "4": "Medford_temple_sun_clouds.jpeg",
- "5": "Elk's_Temple,_Medford_-_DPLA_-_6ce80234bd533c58dec0857dee8eacaa.jpg",
- "6": "Templo_de_Medford_Oregon.jpg",
- "7": "Medford_OR_Temple.JPG",
- "8": "Top_Engineering_Colleges_in_North_America.webp"
+ "1": {
+  "file": "Top_Engineering_Colleges_in_North_America.webp",
+  "year": 2025,
+  "width": 6947,
+  "height": 3789
+ },
+ "2": {
+  "file": "Medford_temple_sun_clouds.jpeg",
+  "year": 2014,
+  "width": 2592,
+  "height": 1936
+ },
+ "3": {
+  "file": "Foggy_Medford_temple.jpeg",
+  "year": 2014,
+  "width": 2057,
+  "height": 1536
+ },
+ "4": {
+  "file": "Elk's_Temple,_Medford_-_DPLA_-_6ce80234bd533c58dec0857dee8eacaa.jpg",
+  "year": 2014,
+  "width": 2000,
+  "height": 1335
+ },
+ "5": {
+  "file": "Elk's_Temple,_Medford_-_DPLA_-_4dd1df6ae27550d2471b4eb79258e113.jpg",
+  "year": 2014,
+  "width": 2000,
+  "height": 1335
+ },
+ "6": {
+  "file": "Medford_OR_Temple.JPG",
+  "year": 2012,
+  "width": 4288,
+  "height": 3216
+ },
+ "7": {
+  "file": "Rainy_Medford_Oregon_Temple.JPG",
+  "year": 2012,
+  "width": 3584,
+  "height": 2016
+ },
+ "8": {
+  "file": "Templo_de_Medford_Oregon.jpg",
+  "year": 2008,
+  "width": 2137,
+  "height": 1240
+ }
 }

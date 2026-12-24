@@ -1,7 +1,32 @@
 {
- "1": "11172022TaylorsvilleUtahTempleDroneDay-15.jpg",
- "2": "Taylorsville_Temple_(Church_of_Jesus_Christ_of_Latter-day_Saints).jpg",
- "3": "Taylorsville_Utah_Temple_2023-11-11.jpg",
- "4": "11172022TaylorsvilleUtahTempleDroneDay-01.jpg",
- "5": "Taylorsvilletemple.jpg"
+ "1": {
+  "file": "Taylorsville_Temple_(Church_of_Jesus_Christ_of_Latter-day_Saints).jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Taylorsville_Utah_Temple_2023-11-11.jpg",
+  "year": 2023,
+  "width": 3785,
+  "height": 2705
+ },
+ "3": {
+  "file": "11172022TaylorsvilleUtahTempleDroneDay-01.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "4": {
+  "file": "11172022TaylorsvilleUtahTempleDroneDay-15.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "5": {
+  "file": "Taylorsvilletemple.jpg",
+  "year": 2022,
+  "width": 2048,
+  "height": 1152
+ }
 }

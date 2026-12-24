@@ -1,9 +1,50 @@
 {
- "1": "2005_1007-PineTopOct-05-0018_(909396270).jpg",
- "2": "View_from_Snowflake_Arizona_L.D.S._Temple_(5276100933).jpg",
- "3": "SnowflakeTemple.jpg",
- "4": "2005_1007-PineTopOct-05-0017_(909396044).jpg",
- "5": "Snowflake_Arizona_L.D.S._Temple_Waterfall_(5276097593).jpg",
- "6": "Snowflake_Arizona_L.D.S._Temple_Nativity_(5276099065).jpg",
- "7": "View_from_Snowflake_Arizona_L.D.S._Temple_(5276712178).jpg"
+ "1": {
+  "file": "View_from_Snowflake_Arizona_L.D.S._Temple_(5276100933).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "2": {
+  "file": "View_from_Snowflake_Arizona_L.D.S._Temple_(5276712178).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "3": {
+  "file": "Snowflake_Arizona_L.D.S._Temple_Nativity_(5276099065).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "4": {
+  "file": "Snowflake_Arizona_L.D.S._Temple_Waterfall_(5276097593).jpg",
+  "year": 2010,
+  "width": 2816,
+  "height": 2112
+ },
+ "5": {
+  "file": "Snowflake_Arizona_L.D.S._Temple_2_(5276098269).jpg",
+  "year": 2010,
+  "width": 2112,
+  "height": 2816
+ },
+ "6": {
+  "file": "SnowflakeTemple.jpg",
+  "year": 2006,
+  "width": 1024,
+  "height": 768
+ },
+ "7": {
+  "file": "2005_1007-PineTopOct-05-0018_(909396270).jpg",
+  "year": 2005,
+  "width": 1280,
+  "height": 960
+ },
+ "8": {
+  "file": "2005_1007-PineTopOct-05-0017_(909396044).jpg",
+  "year": 2005,
+  "width": 1280,
+  "height": 960
+ }
 }

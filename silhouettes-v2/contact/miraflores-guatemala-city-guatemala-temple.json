@@ -1,4 +1,20 @@
 {
- "1": "Mormon_Church_To_Color_La_Esperanza.JPG",
- "2": "Guatemala_City_Temple_by_rkuhnau.jpg"
+ "1": {
+  "file": "Mormon_Church_To_Color_La_Esperanza.JPG",
+  "year": 2011,
+  "width": 4000,
+  "height": 3000
+ },
+ "2": {
+  "file": "Quetzaltenango_Guatemala_Temple.jpg",
+  "year": 2011,
+  "width": 640,
+  "height": 427
+ },
+ "3": {
+  "file": "Guatemala_City_Temple_by_rkuhnau.jpg",
+  "year": 2008,
+  "width": 3648,
+  "height": 2736
+ }
 }

@@ -1,10 +1,134 @@
 {
- "1": "Louisville_KoP_Temple.jpg",
- "2": "Broadway_Temple_AMEZ_Church_in_Louisville.jpg",
- "3": "Adath_Jeshurun_Temple_in_Louisville.jpg",
- "4": "SOUTHEAST_VIEW_OF_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-14.tif",
- "5": "BAPS_Shri_Swaminarayan_Mandir_(formerly_Goshen_Methodist_Church),_Louisville,_KY.jpg",
- "6": "Adath_Israel_Temple_in_Louisville.jpg",
- "7": "Louisville_Kentucky_Temple_by_Foto71.jpeg",
- "8": "AncientandAcceptedScottishRiteTempleLouisville.jpg"
+ "1": {
+  "file": "Saint_Louis_Bertrand_Church_(Louisville,_Kentucky)_-_The_Presentation_of_Christ_at_the_Temple.jpg",
+  "year": 2022,
+  "width": 2285,
+  "height": 3653
+ },
+ "2": {
+  "file": "BAPS_Shri_Swaminarayan_Mandir_(formerly_Goshen_Methodist_Church),_Louisville,_KY.jpg",
+  "year": 2021,
+  "width": 1080,
+  "height": 608
+ },
+ "3": {
+  "file": "Adath_Israel_Temple_in_Louisville.jpg",
+  "year": 2013,
+  "width": 2816,
+  "height": 2112
+ },
+ "4": {
+  "file": "Louisville_KoP_Temple.jpg",
+  "year": 2012,
+  "width": 2816,
+  "height": 2112
+ },
+ "5": {
+  "file": "Broadway_Temple_AMEZ_Church_in_Louisville.jpg",
+  "year": 2012,
+  "width": 2816,
+  "height": 1584
+ },
+ "6": {
+  "file": "Adath_Jeshurun_Temple_in_Louisville.jpg",
+  "year": 2012,
+  "width": 2816,
+  "height": 2112
+ },
+ "7": {
+  "file": "AncientandAcceptedScottishRiteTempleLouisville.jpg",
+  "year": 2010,
+  "width": 3160,
+  "height": 1944
+ },
+ "8": {
+  "file": "Louisville_Kentucky_Temple_by_Foto71.jpeg",
+  "year": 2008,
+  "width": 1024,
+  "height": 681
+ },
+ "9": {
+  "file": "SOUTHEAST_VIEW_OF_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-14.tif",
+  "year": 1968,
+  "width": 4890,
+  "height": 3943
+ },
+ "10": {
+  "file": "SOUTH_VIEW_OF_CORNER_STONE_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-20.tif",
+  "year": 1968,
+  "width": 4025,
+  "height": 5000
+ },
+ "11": {
+  "file": "SOUTH_VIEW_OF_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-11.tif",
+  "year": 1968,
+  "width": 3916,
+  "height": 4867
+ },
+ "12": {
+  "file": "SOUTH_VIEW_OF_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-18.tif",
+  "year": 1968,
+  "width": 3908,
+  "height": 4993
+ },
+ "13": {
+  "file": "Kentucky_Pythian_Temple_Building,_Louisville,_Kentucky,_and_the_men_largely_responsible_for_its_erection_0200.jpg",
+  "year": 1919,
+  "width": 2436,
+  "height": 3366
+ },
+ "14": {
+  "file": "WEST_VIEW_OF_TOWER_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-16.tif",
+  "year": 1968,
+  "width": 3900,
+  "height": 4880
+ },
+ "15": {
+  "file": "EAST_VIEW_OF_SIDE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-13.tif",
+  "year": 1968,
+  "width": 3889,
+  "height": 4885
+ },
+ "16": {
+  "file": "SOUTH_VIEW_OF_FACADE_ENTRANCE_(SECONDARY)_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-17.tif",
+  "year": 1968,
+  "width": 3906,
+  "height": 4878
+ },
+ "17": {
+  "file": "SOUTH_VIEW_OF_NEW_PUMPING_STATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-21.tif",
+  "year": 1968,
+  "width": 3889,
+  "height": 4890
+ },
+ "18": {
+  "file": "SOUTHEAST_VIEW_OF_2-3_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-12.tif",
+  "year": 1968,
+  "width": 3900,
+  "height": 4878
+ },
+ "19": {
+  "file": "SOUTHWEST_VIEW_OF_2-3_FACADE_ELEVATION_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-15.tif",
+  "year": 1968,
+  "width": 3900,
+  "height": 4912
+ },
+ "20": {
+  "file": "Portico_of_Pumping_Station_No._1_-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-3.tif",
+  "year": 1968,
+  "width": 3769,
+  "height": 5253
+ },
+ "21": {
+  "file": "General_view_of_the_standpipe,_with_Pumping_Station_No._1_to_the_left._-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_KY_HAER_KY,56-LOUVI,72-7.tif",
+  "year": 1968,
+  "width": 3571,
+  "height": 5000
+ },
+ "22": {
+  "file": "General_view_of_Pump_Station_No._1_and_the_standpipe_tower_from_the_west._-_Louisville_Water_Company_Pumping_Stations,_Zorn_Avenue_and_River_Road,_Louisville,_Jefferson_County,_HAER_KY,56-LOUVI,72-1.tif",
+  "year": 1968,
+  "width": 3576,
+  "height": 5000
+ }
 }

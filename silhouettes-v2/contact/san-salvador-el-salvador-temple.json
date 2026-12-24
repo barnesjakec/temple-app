@@ -1,8 +1,56 @@
 {
- "1": "Temple_of_San_Salvador_-_El_Salvador.JPG",
- "2": "Temple_Mormon_of_El_Salvador.JPG",
- "3": "San_Salvador_El_Salvador_Temple.jpg",
- "4": "Mormon_Temple_of_El_Salvador.JPG",
- "5": "Templo_Morm\u00f3n_de_El_Salvador.JPG",
- "6": "Mormon_Temple_Of_San_Salvador_-_El_Salvador.JPG"
+ "1": {
+  "file": "Templo_Morm\u00f3n_de_El_Salvador.JPG",
+  "year": 2013,
+  "width": 3072,
+  "height": 2304
+ },
+ "2": {
+  "file": "Mormon_Temple_of_El_Salvador.JPG",
+  "year": 2011,
+  "width": 3983,
+  "height": 1937
+ },
+ "3": {
+  "file": "Temple_SUD_of_The_Salvador.JPG",
+  "year": 2011,
+  "width": 3000,
+  "height": 4000
+ },
+ "4": {
+  "file": "Mormon_Temple_of_The_Salvador.JPG",
+  "year": 2011,
+  "width": 3000,
+  "height": 4000
+ },
+ "5": {
+  "file": "Mormon_Temple_Of_San_Salvador_-_El_Salvador.JPG",
+  "year": 2011,
+  "width": 2983,
+  "height": 1673
+ },
+ "6": {
+  "file": "Temple_of_San_Salvador_-_El_Salvador.JPG",
+  "year": 2011,
+  "width": 2983,
+  "height": 2153
+ },
+ "7": {
+  "file": "Temple_Mormon_of_El_Salvador.JPG",
+  "year": 2011,
+  "width": 2975,
+  "height": 2457
+ },
+ "8": {
+  "file": "Mormon_Temple_San_Salbador.jpg",
+  "year": 2011,
+  "width": 2448,
+  "height": 3264
+ },
+ "9": {
+  "file": "San_Salvador_El_Salvador_Temple.jpg",
+  "year": 2011,
+  "width": 1024,
+  "height": 768
+ }
 }

@@ -1,6 +1,26 @@
 {
- "1": "MasonicLodge1_(1_of_1).jpg",
- "2": "The_Fort_Worth_Masonic_Temple,_designed_by_Wiley_G._Clarkson_and_built_in_1931,_sits_on_a_dominant_hillside_on_the_southwest_end_of_downtown_Fort_Worth,_Texas_LCCN2013650778.tif",
- "3": "Fort_Worth_Masonic_Temple.jpg",
- "4": "FortWorthMasonicLodge_(1_of_1).jpg"
+ "1": {
+  "file": "FortWorthMasonicLodge_(1_of_1).jpg",
+  "year": 2017,
+  "width": 5472,
+  "height": 3648
+ },
+ "2": {
+  "file": "MasonicLodge1_(1_of_1).jpg",
+  "year": 2016,
+  "width": 3740,
+  "height": 2404
+ },
+ "3": {
+  "file": "Fort_Worth_Masonic_Temple.jpg",
+  "year": 2016,
+  "width": 829,
+  "height": 608
+ },
+ "4": {
+  "file": "The_Fort_Worth_Masonic_Temple,_designed_by_Wiley_G._Clarkson_and_built_in_1931,_sits_on_a_dominant_hillside_on_the_southwest_end_of_downtown_Fort_Worth,_Texas_LCCN2013650778.tif",
+  "year": 2012,
+  "width": 4957,
+  "height": 2636
+ }
 }

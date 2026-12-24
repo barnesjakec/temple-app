@@ -1,6 +1,38 @@
 {
- "1": "LaytonUtahTemple.jpg",
- "2": "11172022_LaytonUtahTempleDroneDay-23.jpg",
- "3": "11172022LaytonUtahTempleDroneDay-03.jpg",
- "4": "Laytonutahtemple.jpg"
+ "1": {
+  "file": "A_front_view_Layton_Utah_Temple.jpg",
+  "year": 2024,
+  "width": 3024,
+  "height": 4032
+ },
+ "2": {
+  "file": "A_front_view_of_the_Layton_Utah_Temple.jpg",
+  "year": 2024,
+  "width": 3024,
+  "height": 4032
+ },
+ "3": {
+  "file": "11172022_LaytonUtahTempleDroneDay-23.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "4": {
+  "file": "11172022LaytonUtahTempleDroneDay-03.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "5": {
+  "file": "LaytonUtahTemple.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "6": {
+  "file": "Laytonutahtemple.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ }
 }

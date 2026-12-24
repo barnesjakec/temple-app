@@ -1,14 +1,20 @@
 {
- "1": "Main_temple,_Calendar_Temple_and_Church_of_Santiago_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
- "2": "Templo_SUD_de_Campinas.jpg",
- "3": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
- "4": "Facade_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
- "5": "Temple_of_Venus_and_Rome_(Rome)_0.jpg",
- "6": "Temple_of_Venus_and_Rome_(Rome)_0_(original_raw).tif",
- "7": "Side_view_-_Temple_of_San_Agust\u00edn_-_Mexico_2024.jpg",
- "8": "Main_temple_-_Tlatelolco_Archeological_Zone_-_Mexico_2024_(3).jpg",
- "9": "Presentation_at_the_Temple_by_Ambrogio_Bergognone.jpg",
- "10": "Igreja_S\u00e3o_Francisco_de_Assis_-_Belo_Horizonte_-_20250409133845.jpg",
- "11": "Zu_Lai_Temple_2017_092.jpg",
- "12": "Zu_Lai_Temple_2017_093.jpg"
+ "1": {
+  "file": "Main_temple,_Calendar_Temple_and_Church_of_Santiago_-_Tlatelolco_Archeological_Zone_-_Mexico_2024.jpg",
+  "year": 2024,
+  "width": 4032,
+  "height": 1908
+ },
+ "2": {
+  "file": "Templo_de_sao_paulo.jpg",
+  "year": 2011,
+  "width": 667,
+  "height": 1000
+ },
+ "3": {
+  "file": "Sao_Paulo_Brazil_Temple.jpg",
+  "year": 2006,
+  "width": 978,
+  "height": 1087
+ }
 }

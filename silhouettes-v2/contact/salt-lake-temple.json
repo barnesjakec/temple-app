@@ -1,13 +1,146 @@
 {
- "1": "Salt_Lake_Temple_05.jpg",
- "2": "Salt_Lake_Temple_04.jpg",
- "3": "06-2021_Salt_Lake_Temple.jpg",
- "4": "Salt_Lake_Temple_03.jpg",
- "5": "Salt_Lake_Temple_02.jpg",
- "6": "Placing_the_Capstone_on_the_Mormon_Temple_April_6,_1892_C.R._Savage,_Photo..jpg",
- "7": "Laying_capstone_of_S.L._Temple.jpg",
- "8": "Temple_LCCN2003674477.jpg",
- "9": "10172022SaltLakeUtahTemple-01.jpg",
- "10": "Salt_Lake_Temple_01.jpg",
- "11": "Salt_Lake_Temple_miniature_4607.jpg"
+ "1": {
+  "file": "SLTempleRemodel-April2025.jpg",
+  "year": 2025,
+  "width": 4032,
+  "height": 3024
+ },
+ "2": {
+  "file": "Salt_Lake_Temple_miniature_4607.jpg",
+  "year": 2024,
+  "width": 6000,
+  "height": 4000
+ },
+ "3": {
+  "file": "Salt_Lake_Temple_and_Temple_Square_renovations_-_25_May_2023.jpg",
+  "year": 2023,
+  "width": 5000,
+  "height": 3189
+ },
+ "4": {
+  "file": "10172022SaltLakeUtahTemple-01.jpg",
+  "year": 2022,
+  "width": 4000,
+  "height": 2250
+ },
+ "5": {
+  "file": "06-2021_Salt_Lake_Temple.jpg",
+  "year": 2021,
+  "width": 5135,
+  "height": 3692
+ },
+ "6": {
+  "file": "Laying_capstone_of_S.L._Temple.jpg",
+  "year": 2020,
+  "width": 1964,
+  "height": 1374
+ },
+ "7": {
+  "file": "Le_Tour_du_monde-06-p369.jpg",
+  "year": 2020,
+  "width": 1545,
+  "height": 2238
+ },
+ "8": {
+  "file": "2019_Salt_Lake_Temple_05.jpg",
+  "year": 2019,
+  "width": 3456,
+  "height": 4608
+ },
+ "9": {
+  "file": "2019_Salt_Lake_Temple_03.jpg",
+  "year": 2019,
+  "width": 3322,
+  "height": 4506
+ },
+ "10": {
+  "file": "2019_Salt_Lake_Temple_02.jpg",
+  "year": 2019,
+  "width": 3186,
+  "height": 4196
+ },
+ "11": {
+  "file": "2019_Salt_Lake_Temple_01.jpg",
+  "year": 2019,
+  "width": 2681,
+  "height": 4099
+ },
+ "12": {
+  "file": "Salt_Lake_Temple_05.jpg",
+  "year": 2018,
+  "width": 5184,
+  "height": 3456
+ },
+ "13": {
+  "file": "Mormon_Temple,_Salt_Lake_City,_Utah,_1890s_-_reverse_Ad_of_C.R._Savage_Photo_Studio_(3731081917).jpg",
+  "year": 2009,
+  "width": 2592,
+  "height": 3896
+ },
+ "14": {
+  "file": "1893ticketSaltLakeTempleDedicationServices.jpg",
+  "year": 2015,
+  "width": 930,
+  "height": 514
+ },
+ "15": {
+  "file": "East_Elevation_of_the_Temple.jpg",
+  "year": 2017,
+  "width": 2111,
+  "height": 3242
+ },
+ "16": {
+  "file": "Temple_LCCN2003674477.jpg",
+  "year": 2018,
+  "width": 1024,
+  "height": 845
+ },
+ "17": {
+  "file": "2012.10.01.181359_Salt_Lake_Temple_S_Main_Street_Salt_Lake_City_Utah.jpg",
+  "year": 2012,
+  "width": 1920,
+  "height": 1280
+ },
+ "18": {
+  "file": "2013_Salt_Lake_Temple_(1).jpg",
+  "year": 2013,
+  "width": 1576,
+  "height": 1377
+ },
+ "19": {
+  "file": "2013_Salt_Lake_Temple_(2).jpg",
+  "year": 2013,
+  "width": 1273,
+  "height": 1738
+ },
+ "20": {
+  "file": "2013_Salt_Lake_Temple_(3).jpg",
+  "year": 2013,
+  "width": 1327,
+  "height": 1226
+ },
+ "21": {
+  "file": "2013_Salt_Lake_Temple_(4).jpg",
+  "year": 2013,
+  "width": 1655,
+  "height": 1530
+ },
+ "22": {
+  "file": "2013_Salt_Lake_Temple_(5).jpg",
+  "year": 2013,
+  "width": 1794,
+  "height": 1437
+ },
+ "23": {
+  "file": "2013_Salt_Lake_Temple_(6).jpg",
+  "year": 2013,
+  "width": 1865,
+  "height": 1413
+ },
+ "24": {
+  "file": "2013_Salt_Lake_Temple_(7).jpg",
+  "year": 2013,
+  "width": 1911,
+  "height": 1502
+ }
 }
