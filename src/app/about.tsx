@@ -22,6 +22,22 @@ export default function About() {
   return (
     <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 40 }}>
       <T kind="h1">About Templepedia</T>
+      <T kind="h3" style={{ marginTop: 12 }}>About the creator</T>
+      <T>Templepedia was made for Luke by his dad.</T>
+      <T>
+        Luke is on the autism spectrum, and he loves temples. He loves learning facts about them and finding where each one is in the world. Templepedia puts all of that in one calm, self-contained app that he can explore at church, on the go, or anywhere else.
+      </T>
+      <T>It&apos;s made for Luke, and for anyone like him who loves temples and wants to learn more about them.</T>
+      <T>
+        If you&apos;d like to learn more about temples and why they&apos;re sacred, we invite you to visit The Church of Jesus Christ of Latter-day Saints at{' '}
+        <T
+          accessibilityRole="link"
+          onPress={() => WebBrowser.openBrowserAsync('https://www.churchofjesuschrist.org')}
+          style={{ color: c.acc, fontFamily: fonts.bodySemi, textDecorationLine: 'underline' }}>
+          churchofjesuschrist.org
+        </T>{' '}
+        to learn about temples and how families can be together forever.
+      </T>
       <Card>
         <T>{UNOFFICIAL_NOTICE}</T>
       </Card>
