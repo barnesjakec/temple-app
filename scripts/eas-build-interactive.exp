@@ -5,7 +5,8 @@
 # Answers EAS's yes/no questions with their defaults, except push notifications.
 set timeout 900
 log_user 1
-spawn eas build --platform ios --profile production --no-wait
+# EAS turns off prompts on CI, so hide the CI markers from it.
+spawn env -u GITHUB_ACTIONS -u CONTINUOUS_INTEGRATION CI=false eas build --platform ios --profile production --no-wait
 expect {
   -re {Apple ID:|[Pp]assword} { puts "\nEAS asked for an Apple ID or password; the API key wasn't used. Stopping."; exit 2 }
   -re {[Pp]ush [Nn]otifications.*\(y/N\)} { send "n\r"; exp_continue }
