@@ -348,6 +348,12 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
     cx = (x0 + x1) / 2.0 / w
     s -= 1.0 * max(0.0, abs(cx - 0.5) - 0.2)
     s -= 3.0 * blocked
+    # Landscaping across the bottom of the temple (shrubs, flower beds, hedges): extra penalty,
+    # since Jake wants the plain building with no landscaping in the shape.
+    bh_ = y1 - y0 + 1
+    low = (rows >= y1 - 0.25 * bh_) & (rows <= min(h - 1, y1 + 0.05 * h)) & (np.arange(w)[None, :] >= x0) & (np.arange(w)[None, :] <= x1)
+    landscaping = (occ & low).sum() / float(max(1, low.sum()))
+    s -= 2.5 * landscaping
     s -= 3.0 * min(edge, 0.5)
     s -= 1.2 if sky < 0.03 else 0.0
     s -= 2.0 * min(interior / 0.1, 1.0)
@@ -357,7 +363,8 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
         s -= 0.6  # building fills the frame: likely a close-up
     info = {"building": round(float(frac), 3), "blocked": round(float(blocked), 3), "edge": round(float(edge), 3),
             "sky": round(float(sky), 3), "interior": round(float(interior), 3), "bright": round(bright),
-            "height": round(float(height), 3), "color": round(color, 1), "skyBright": round(sky_bright)}
+            "height": round(float(height), 3), "color": round(color, 1), "skyBright": round(sky_bright),
+            "landscaping": round(float(landscaping), 3)}
     return round(float(s), 3), info
 
 
@@ -407,28 +414,45 @@ def building_mask(img: Image.Image, pr: dict) -> np.ndarray:
     keep = [i + 1 for i, s in enumerate(sizes) if s >= 0.15 * sizes.max()]
     m = np.isin(lab, keep)
     m = ndi.binary_fill_holes(m)
-    return square_base(m)
+    return square_base(m, po > 0.4)
 
 
-def square_base(m: np.ndarray) -> np.ndarray:
-    """Give the shape a clean, level base: cut off what hangs below the main base line (steps,
-    shrubs, people) and fill short gaps just above it."""
+def square_base(m: np.ndarray, veg: np.ndarray | None = None) -> np.ndarray:
+    """Give the shape a clean, level base with no landscaping: where shrubs, trees, flowers or people
+    hide the bottom of the wall, extend the wall straight down to the ground line; cut off anything
+    hanging below that line; fill short gaps just above it."""
     m = m.copy()
+    h, w = m.shape
     ys, xs = np.where(m)
     bh = ys.max() - ys.min() + 1
     cols = np.unique(xs)
-    h = m.shape[0]
     bottoms = h - 1 - np.argmax(m[::-1, cols], axis=0)
-    base = int(np.percentile(bottoms, 70))
+    look = max(3, int(0.02 * bh))
+    hidden = np.zeros(len(cols), bool)
+    veg_bottom = bottoms.copy()
+    if veg is not None:
+        for i, (x, b) in enumerate(zip(cols, bottoms)):
+            below = veg[b + 1:min(h, b + 1 + look), x]
+            if below.any():
+                hidden[i] = True
+                run = veg[b + 1:, x]
+                stop = np.argmin(run) if not run.all() else len(run)  # end of the plant patch
+                veg_bottom[i] = b + stop
+    clear = bottoms[~hidden]
+    if len(clear) >= max(5, 0.2 * len(cols)):
+        base = int(np.percentile(clear, 70))
+    else:
+        base = int(np.percentile(veg_bottom, 50))
+    base = min(base, ys.max())
     m[base + 1:, :] = False
     gap = max(3, int(0.12 * bh))
-    for x, b in zip(cols, bottoms):
-        lo = min(b, base)
+    reach = int(0.35 * bh)
+    for i, x in enumerate(cols):
         col = m[: base + 1, x]
         if not col.any():
             continue
         lo = np.where(col)[0].max()
-        if 0 < base - lo <= gap:
+        if 0 < base - lo <= (reach if hidden[i] else gap):
             m[lo:base + 1, x] = True
     lab, n = ndi.label(m)
     if n > 1:

@@ -1,5 +1,5 @@
 {
- "note": "Sample run 2: same 16 temples after fixes (photo type checks, square base, spire band).",
+ "note": "Sample run 3: same 16 temples; also no landscaping (penalize shrubs in front, fill wall behind them).",
  "ids": [
   "salt-lake-temple",
   "washington-d-c-temple",
