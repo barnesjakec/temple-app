@@ -1,0 +1,17 @@
+[
+ {
+  "score": 0.728,
+  "file": "Freiberg-Temple.jpg",
+  "building": 0.206,
+  "blocked": 0.057,
+  "edge": 0.129,
+  "sky": 0.601,
+  "interior": 0.0,
+  "bright": 145,
+  "height": 0.505,
+  "color": 58.9,
+  "skyBright": 151,
+  "landscaping": 0.093,
+  "year": 2017
+ }
+]

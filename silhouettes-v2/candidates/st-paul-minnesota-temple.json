@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.788,
+  "file": "St._Paul_Minnesota_Temple_2018.jpg",
+  "building": 0.238,
+  "blocked": 0.095,
+  "edge": 0.099,
+  "sky": 0.481,
+  "interior": 0.0,
+  "bright": 122,
+  "height": 0.555,
+  "color": 72.2,
+  "skyBright": 158,
+  "landscaping": 0.098,
+  "lead": true,
+  "year": 2018
+ }
+]

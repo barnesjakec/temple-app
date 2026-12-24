@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.321,
+  "file": "Phoenix,_AZ_Temple_-_Completed.JPG",
+  "building": 0.285,
+  "blocked": 0.189,
+  "edge": 0.219,
+  "sky": 0.498,
+  "interior": 0.0,
+  "bright": 122,
+  "height": 0.955,
+  "color": 45.8,
+  "skyBright": 183,
+  "landscaping": 0.137,
+  "lead": true,
+  "oldGood": true,
+  "year": 2014
+ }
+]

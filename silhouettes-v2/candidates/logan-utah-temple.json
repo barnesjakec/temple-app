@@ -1,0 +1,18 @@
+[
+ {
+  "score": -0.765,
+  "file": "Logan_Utah_Temple.jpg",
+  "building": 0.188,
+  "blocked": 0.181,
+  "edge": 0.0,
+  "sky": 0.496,
+  "interior": 0.0,
+  "bright": 109,
+  "height": 0.676,
+  "color": 77.6,
+  "skyBright": 119,
+  "landscaping": 0.55,
+  "lead": true,
+  "year": 2005
+ }
+]

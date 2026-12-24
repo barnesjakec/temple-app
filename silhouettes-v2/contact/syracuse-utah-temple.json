@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Syracuse_Utah_Temple_(May_2025).jpg",
-  "year": 2025,
-  "width": 4080,
-  "height": 2296
- },
- "2": {
-  "file": "11172022SyracuseUtahTempleDroneDay-14.jpg",
-  "year": 2022,
-  "width": 4000,
-  "height": 2250
- },
- "3": {
-  "file": "11172022_SyracuseUtahTempleDroneDay-07.jpg",
-  "year": 2022,
-  "width": 4000,
-  "height": 2250
- },
- "4": {
-  "file": "11172022_SyracuseUtahTempleDroneDay-03.jpg",
-  "year": 2022,
-  "width": 4000,
-  "height": 2250
- }
+ "1": "Syracuse_Utah_Temple_(May_2025).jpg"
 }

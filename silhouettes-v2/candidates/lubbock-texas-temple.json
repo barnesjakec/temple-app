@@ -1,0 +1,19 @@
+[
+ {
+  "score": 1.037,
+  "file": "LubbockTexasTemple.jpg",
+  "building": 0.214,
+  "blocked": 0.054,
+  "edge": 0.022,
+  "sky": 0.514,
+  "interior": 0.0,
+  "bright": 133,
+  "height": 0.713,
+  "color": 59.4,
+  "skyBright": 150,
+  "landscaping": 0.164,
+  "lead": true,
+  "oldGood": true,
+  "year": 2007
+ }
+]

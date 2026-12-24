@@ -1,0 +1,18 @@
+[
+ {
+  "score": -2.336,
+  "file": "Templet_i_Stockholm_2017a.jpg",
+  "building": 0.016,
+  "blocked": 0.109,
+  "edge": 0.0,
+  "sky": 0.289,
+  "interior": 0.0,
+  "bright": 118,
+  "height": 0.147,
+  "color": 31.3,
+  "skyBright": 221,
+  "landscaping": 0.661,
+  "lead": true,
+  "year": 2017
+ }
+]

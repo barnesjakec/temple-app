@@ -1,38 +1,3 @@
 {
- "1": {
-  "file": "Orem_Utah_Temple_Gardens.jpg",
-  "year": 2023,
-  "width": 4032,
-  "height": 3024
- },
- "2": {
-  "file": "Orem_Utah_Temple_Stonework.jpg",
-  "year": 2023,
-  "width": 4032,
-  "height": 3024
- },
- "3": {
-  "file": "Orem_Temple_20230617_101644.jpg",
-  "year": 2023,
-  "width": 4000,
-  "height": 3000
- },
- "4": {
-  "file": "Orem_Utah_Temple.jpg",
-  "year": 2023,
-  "width": 3024,
-  "height": 4032
- },
- "5": {
-  "file": "OremUtahTemple1.jpg",
-  "year": 2022,
-  "width": 4000,
-  "height": 2250
- },
- "6": {
-  "file": "OremUtahTemple.jpg",
-  "year": 2021,
-  "width": 4000,
-  "height": 2250
- }
+ "1": "Orem_Temple_20230617_101644.jpg"
 }

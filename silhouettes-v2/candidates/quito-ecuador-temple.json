@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.192,
+  "file": "Templo_de_Quito_(Ecuador).jpg",
+  "building": 0.34,
+  "blocked": 0.053,
+  "edge": 0.029,
+  "sky": 0.477,
+  "interior": 0.0,
+  "bright": 126,
+  "height": 0.668,
+  "color": 90.9,
+  "skyBright": 73,
+  "landscaping": 0.08,
+  "lead": true,
+  "oldGood": true,
+  "year": 2022
+ }
+]

@@ -1,32 +1,3 @@
 {
- "1": {
-  "file": "Kona_Hawaii_Temple.jpg",
-  "year": 2012,
-  "width": 995,
-  "height": 761
- },
- "2": {
-  "file": "Kona_Hawaii_LDS_Temple,_Kailua-Kona,_Hawaii_(8)_(4549526338).jpg",
-  "year": 2010,
-  "width": 2816,
-  "height": 2112
- },
- "3": {
-  "file": "Kona_Hawaii_LDS_Temple,_Kailua-Kona,_Hawaii_(4548891559).jpg",
-  "year": 2010,
-  "width": 2816,
-  "height": 2112
- },
- "4": {
-  "file": "Kona_Hawaii_LDS_Temple,_Kailua-Kona,_Hawaii_(2)_(4549525908).jpg",
-  "year": 2010,
-  "width": 2816,
-  "height": 2112
- },
- "5": {
-  "file": "Kona_Hawaii_Temple_by_Trevor_Taylor.jpeg",
-  "year": 2008,
-  "width": 2576,
-  "height": 1932
- }
+ "1": "Kona_Hawaii_Temple.jpg"
 }

@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.569,
+  "file": "Newport_Beach_LDSTemple.JPG",
+  "building": 0.16,
+  "blocked": 0.04,
+  "edge": 0.0,
+  "sky": 0.333,
+  "interior": 0.0,
+  "bright": 111,
+  "height": 0.667,
+  "color": 71.5,
+  "skyBright": 131,
+  "landscaping": 0.295,
+  "lead": true,
+  "oldGood": true,
+  "year": 2008
+ }
+]

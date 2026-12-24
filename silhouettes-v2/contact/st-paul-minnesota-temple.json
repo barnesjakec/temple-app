@@ -1,14 +1,3 @@
 {
- "1": {
-  "file": "St._Paul_Minnesota_Temple_2018.jpg",
-  "year": 2018,
-  "width": 4032,
-  "height": 3024
- },
- "2": {
-  "file": "St._Paul_Minnesota_Temple_in_March_2008.jpeg",
-  "year": 2008,
-  "width": 2904,
-  "height": 2321
- }
+ "1": "St._Paul_Minnesota_Temple_2018.jpg"
 }

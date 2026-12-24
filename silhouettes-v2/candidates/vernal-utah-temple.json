@@ -1,0 +1,19 @@
+[
+ {
+  "score": 1.571,
+  "file": "Vernal_Utah_temple.jpg",
+  "building": 0.445,
+  "blocked": 0.014,
+  "edge": 0.0,
+  "sky": 0.381,
+  "interior": 0.0,
+  "bright": 124,
+  "height": 0.805,
+  "color": 34.3,
+  "skyBright": 222,
+  "landscaping": 0.035,
+  "lead": true,
+  "oldGood": true,
+  "year": 2006
+ }
+]

@@ -1,14 +1,3 @@
 {
- "1": {
-  "file": "Ex_Templo_de_Corpus_Christi_-_Avenida_Ju\u00e1rez,_Ciudad_de_M\u00e9xico.jpg",
-  "year": 2019,
-  "width": 4608,
-  "height": 3456
- },
- "2": {
-  "file": "Ciudad_Juarez_Temple_by_Christine_Asay.jpg",
-  "year": 2008,
-  "width": 1024,
-  "height": 768
- }
+ "1": "Ciudad_Juarez_Temple_by_Christine_Asay.jpg"
 }

@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Latter-day_Saints_Temple.jpg",
-  "year": 2026,
-  "width": 4080,
-  "height": 3072
- },
- "2": {
-  "file": "The_Church_of_Jesus_Christ_of_Latter-Day_Siants_Temple,_Aba_Nigeria_Temple.jpg",
-  "year": 2026,
-  "width": 3072,
-  "height": 4080
- },
- "3": {
-  "file": "Latter-day_Saints_Temples.jpg",
-  "year": 2026,
-  "width": 3072,
-  "height": 4080
- },
- "4": {
-  "file": "Aba_Nigeria_Temple.jpg",
-  "year": 2005,
-  "width": 4992,
-  "height": 3328
- }
+ "1": "Latter-day_Saints_Temples.jpg"
 }

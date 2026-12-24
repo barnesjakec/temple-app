@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Front_view_of_the_Durban_Temple_of_the_Church_of_Jesus_Christ_of_Latter_day_Saints.jpg",
-  "year": 2020,
-  "width": 960,
-  "height": 1280
- },
- "2": {
-  "file": "South_Africa_Tour_2019_Vishwananda.jpg",
-  "year": 2019,
-  "width": 6000,
-  "height": 3376
- },
- "3": {
-  "file": "9_2_412_0009-Narainsamy_Temple-Newlands-Durban-s.jpg",
-  "year": 1988,
-  "width": 1500,
-  "height": 1364
- },
- "4": {
-  "file": "9_2_407_0004-First_Indian_Temple_in_SA-KZN-s.jpg",
-  "year": 1988,
-  "width": 1500,
-  "height": 977
- }
+ "1": "Front_view_of_the_Durban_Temple_of_the_Church_of_Jesus_Christ_of_Latter_day_Saints.jpg"
 }

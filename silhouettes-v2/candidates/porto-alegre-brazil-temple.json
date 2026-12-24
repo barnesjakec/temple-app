@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.249,
+  "file": "Templo_de_Porto_Alegre_(16_November_2008).jpg",
+  "building": 0.227,
+  "blocked": 0.151,
+  "edge": 0.042,
+  "sky": 0.466,
+  "interior": 0.0,
+  "bright": 133,
+  "height": 0.504,
+  "color": 66.6,
+  "skyBright": 167,
+  "landscaping": 0.189,
+  "lead": true,
+  "year": 2008
+ }
+]

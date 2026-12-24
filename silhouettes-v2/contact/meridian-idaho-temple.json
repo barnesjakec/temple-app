@@ -1,20 +1,3 @@
 {
- "1": {
-  "file": "Meridian_Idaho_Temple.jpg",
-  "year": 2018,
-  "width": 5660,
-  "height": 4043
- },
- "2": {
-  "file": "Meridian_Idaho_Temple,_Springtime.jpg",
-  "year": 2018,
-  "width": 1600,
-  "height": 1200
- },
- "3": {
-  "file": "Meridian_Idaho_Temple_Site.jpg",
-  "year": 2011,
-  "width": 906,
-  "height": 681
- }
+ "1": "Meridian_Idaho_Temple.jpg"
 }

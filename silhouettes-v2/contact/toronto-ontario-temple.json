@@ -1,38 +1,3 @@
 {
- "1": {
-  "file": "Toronto_temple1.jpg",
-  "year": 2007,
-  "width": 1024,
-  "height": 768
- },
- "2": {
-  "file": "Toronto_temple2.jpg",
-  "year": 2007,
-  "width": 1024,
-  "height": 768
- },
- "3": {
-  "file": "Toronto_temple3.jpg",
-  "year": 2007,
-  "width": 1024,
-  "height": 768
- },
- "4": {
-  "file": "Toronto_temple5.jpg",
-  "year": 2007,
-  "width": 1024,
-  "height": 768
- },
- "5": {
-  "file": "Toronto_temple4.jpg",
-  "year": 2007,
-  "width": 749,
-  "height": 792
- },
- "6": {
-  "file": "Toronto_L.D.S._Temple,_Brampton,_Ontario_(2481250720).jpg",
-  "year": 1997,
-  "width": 1160,
-  "height": 774
- }
+ "1": "Toronto_temple1.jpg"
 }

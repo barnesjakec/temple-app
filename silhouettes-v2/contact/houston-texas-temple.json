@@ -1,32 +1,3 @@
 {
- "1": {
-  "file": "Temple_Beth_Israel_(Houston,_Texas)_-_04.jpg",
-  "year": 2026,
-  "width": 5251,
-  "height": 3938
- },
- "2": {
-  "file": "Magneta_Impatien_Walleriana_from_The_Houston_Texas_Temple's_gardens.jpg",
-  "year": 2024,
-  "width": 1080,
-  "height": 1080
- },
- "3": {
-  "file": "HoustonTemple.jpg",
-  "year": 2013,
-  "width": 3146,
-  "height": 4276
- },
- "4": {
-  "file": "Houston_Temple.jpg",
-  "year": 2006,
-  "width": 1416,
-  "height": 1796
- },
- "5": {
-  "file": "Houston_Temple-a.png",
-  "year": 2006,
-  "width": 1357,
-  "height": 1309
- }
+ "1": "Houston_Temple-a.png"
 }

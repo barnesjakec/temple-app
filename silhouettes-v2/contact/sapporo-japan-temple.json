@@ -1,38 +1,3 @@
 {
- "1": {
-  "file": "Gate,_Higashi_Hongan-ji_Sapporo_Betsuin_-_Mar_5,_2024.jpg",
-  "year": 2024,
-  "width": 6000,
-  "height": 3375
- },
- "2": {
-  "file": "Sapporo_LDS_Temple_2.jpg",
-  "year": 2016,
-  "width": 1200,
-  "height": 800
- },
- "3": {
-  "file": "Sapporo_LDS_Temple_4.jpg",
-  "year": 2016,
-  "width": 1200,
-  "height": 800
- },
- "4": {
-  "file": "Sapporo_LDS_Temple_1.jpg",
-  "year": 2016,
-  "width": 1200,
-  "height": 800
- },
- "5": {
-  "file": "Sapporo_LDS_Temple_3.jpg",
-  "year": 2016,
-  "width": 1200,
-  "height": 800
- },
- "6": {
-  "file": "Sapporo_Japan_Temple.jpg",
-  "year": 2011,
-  "width": 1224,
-  "height": 1009
- }
+ "1": "Sapporo_LDS_Temple_3.jpg"
 }

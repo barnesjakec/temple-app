@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.516,
+  "file": "Indianapolis_Indiana_Temple.jpg",
+  "building": 0.293,
+  "blocked": 0.144,
+  "edge": 0.0,
+  "sky": 0.482,
+  "interior": 0.0,
+  "bright": 154,
+  "height": 0.813,
+  "color": 30.0,
+  "skyBright": 209,
+  "landscaping": 0.279,
+  "lead": true,
+  "year": 2019
+ }
+]

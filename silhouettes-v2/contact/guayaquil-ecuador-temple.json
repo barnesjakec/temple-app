@@ -1,20 +1,3 @@
 {
- "1": {
-  "file": "LDS_Temple_Ecuador.jpg",
-  "year": 2006,
-  "width": 2592,
-  "height": 1944
- },
- "2": {
-  "file": "2005-April-Ecuador_067.jpeg",
-  "year": 2005,
-  "width": 1024,
-  "height": 768
- },
- "3": {
-  "file": "2005-April-Ecuador_067_retouched.jpeg",
-  "year": 2005,
-  "width": 1024,
-  "height": 768
- }
+ "1": "LDS_Temple_Ecuador.jpg"
 }

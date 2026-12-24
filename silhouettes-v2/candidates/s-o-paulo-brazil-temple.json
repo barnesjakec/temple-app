@@ -1,0 +1,18 @@
+[
+ {
+  "score": -1.925,
+  "file": "Templo_de_sao_paulo.jpg",
+  "building": 0.145,
+  "blocked": 0.1,
+  "edge": 0.068,
+  "sky": 0.513,
+  "interior": 0.0,
+  "bright": 96,
+  "height": 0.66,
+  "color": 67.3,
+  "skyBright": 76,
+  "landscaping": 0.389,
+  "lead": true,
+  "year": 2011
+ }
+]

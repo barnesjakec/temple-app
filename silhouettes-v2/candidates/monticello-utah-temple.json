@@ -1,0 +1,18 @@
+[
+ {
+  "score": -1.196,
+  "file": "Monticellotemple.jpg",
+  "building": 0.247,
+  "blocked": 0.275,
+  "edge": 0.205,
+  "sky": 0.384,
+  "interior": 0.0,
+  "bright": 128,
+  "height": 0.693,
+  "color": 81.3,
+  "skyBright": 135,
+  "landscaping": 0.423,
+  "lead": true,
+  "year": 2007
+ }
+]

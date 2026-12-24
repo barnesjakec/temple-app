@@ -1,14 +1,3 @@
 {
- "1": {
-  "file": "Templo_SUD_de_Campinas.jpg",
-  "year": 2018,
-  "width": 1916,
-  "height": 1600
- },
- "2": {
-  "file": "Campinas_Brazil_Temple_by_Andres_Segal.jpeg",
-  "year": 2005,
-  "width": 1280,
-  "height": 957
- }
+ "1": "Templo_SUD_de_Campinas.jpg"
 }

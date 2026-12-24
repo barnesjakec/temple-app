@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Haei_Sau_Buddhist_Temple.jpg",
-  "year": 2022,
-  "width": 2560,
-  "height": 1920
- },
- "2": {
-  "file": "Iglesia_De_Los_Mormones_(231790269).jpeg",
-  "year": 2017,
-  "width": 2048,
-  "height": 1365
- },
- "3": {
-  "file": "Ciudad_Evita_desde_Ricchieri.JPG",
-  "year": 2012,
-  "width": 3240,
-  "height": 4320
- },
- "4": {
-  "file": "Buenos_Aires_Argentina_Temple_by_nadiamercer.jpeg",
-  "year": 2007,
-  "width": 3072,
-  "height": 2304
- }
+ "1": "Buenos_Aires_Argentina_Temple_by_nadiamercer.jpeg"
 }

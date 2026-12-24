@@ -1,0 +1,19 @@
+[
+ {
+  "score": -1.267,
+  "file": "Templo_de_curitiba.jpg",
+  "building": 0.32,
+  "blocked": 0.099,
+  "edge": 0.203,
+  "sky": 0.589,
+  "interior": 0.0,
+  "bright": 80,
+  "height": 0.629,
+  "color": 63.1,
+  "skyBright": 56,
+  "landscaping": 0.225,
+  "lead": true,
+  "oldGood": true,
+  "year": 2008
+ }
+]

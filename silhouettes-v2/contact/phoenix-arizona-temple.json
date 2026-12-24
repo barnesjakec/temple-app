@@ -1,14 +1,3 @@
 {
- "1": {
-  "file": "Phoenix,_AZ_Temple_-_Completed.JPG",
-  "year": 2014,
-  "width": 4608,
-  "height": 3456
- },
- "2": {
-  "file": "Phoenix_Arizona_Temple_site.jpg",
-  "year": 2009,
-  "width": 4272,
-  "height": 2848
- }
+ "1": "Phoenix,_AZ_Temple_-_Completed.JPG"
 }

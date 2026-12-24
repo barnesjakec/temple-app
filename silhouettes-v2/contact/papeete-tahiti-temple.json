@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Temple_chinois_Kanti_de_Tahiti.jpg",
-  "year": 2019,
-  "width": 3918,
-  "height": 2612
- },
- "2": {
-  "file": "Temple_mormon_Tahiti.jpg",
-  "year": 2018,
-  "width": 4032,
-  "height": 3024
- },
- "3": {
-  "file": "Temple_Mormon_Papeete.jpg",
-  "year": 2018,
-  "width": 960,
-  "height": 1280
- },
- "4": {
-  "file": "Temple_kanti.jpg",
-  "year": 2016,
-  "width": 1280,
-  "height": 960
- }
+ "1": "Temple_mormon_Tahiti.jpg"
 }

@@ -1,0 +1,18 @@
+[
+ {
+  "score": 1.125,
+  "file": "Meridian_Idaho_Temple.jpg",
+  "building": 0.403,
+  "blocked": 0.06,
+  "edge": 0.0,
+  "sky": 0.375,
+  "interior": 0.0,
+  "bright": 194,
+  "height": 0.759,
+  "color": 28.2,
+  "skyBright": 219,
+  "landscaping": 0.124,
+  "lead": true,
+  "year": 2018
+ }
+]

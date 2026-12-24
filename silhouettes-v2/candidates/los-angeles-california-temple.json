@@ -1,0 +1,17 @@
+[
+ {
+  "score": 0.392,
+  "file": "Los_Angeles_Temple_1.jpg",
+  "building": 0.218,
+  "blocked": 0.054,
+  "edge": 0.199,
+  "sky": 0.606,
+  "interior": 0.0,
+  "bright": 159,
+  "height": 0.736,
+  "color": 41.8,
+  "skyBright": 180,
+  "landscaping": 0.055,
+  "year": 2006
+ }
+]

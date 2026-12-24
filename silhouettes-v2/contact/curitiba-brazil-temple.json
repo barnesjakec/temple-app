@@ -1,32 +1,3 @@
 {
- "1": {
-  "file": "Ukrainian_temple_in_Curitiba_-_Brazil._(25213402004).jpg",
-  "year": 2016,
-  "width": 5310,
-  "height": 3540
- },
- "2": {
-  "file": "TemploMormonCuritiba.JPG",
-  "year": 2010,
-  "width": 800,
-  "height": 583
- },
- "3": {
-  "file": "Templo_de_curitiba.jpg",
-  "year": 2008,
-  "width": 1200,
-  "height": 950
- },
- "4": {
-  "file": "Thomas_S_Monson4.jpg",
-  "year": 2008,
-  "width": 800,
-  "height": 534
- },
- "5": {
-  "file": "Curitiba_Brazil_Temple_8091_by_David_Terry.jpeg",
-  "year": 2008,
-  "width": 775,
-  "height": 509
- }
+ "1": "Templo_de_curitiba.jpg"
 }

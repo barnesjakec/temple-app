@@ -1,26 +1,3 @@
 {
- "1": {
-  "file": "Bentonville_Arkansas_Temple_20230619_0927b.jpg",
-  "year": 2023,
-  "width": 4096,
-  "height": 3072
- },
- "2": {
-  "file": "Bentonville_Arkansas_Temple_20230619_0926.jpg",
-  "year": 2023,
-  "width": 4096,
-  "height": 3072
- },
- "3": {
-  "file": "Bentonville_Arkansas_Temple_20230619_0927.jpg",
-  "year": 2023,
-  "width": 4096,
-  "height": 3072
- },
- "4": {
-  "file": "Bentonville_Arkansas_Temple_20230619_0928.jpg",
-  "year": 2023,
-  "width": 4096,
-  "height": 3072
- }
+ "1": "Bentonville_Arkansas_Temple_20230619_0926.jpg"
 }

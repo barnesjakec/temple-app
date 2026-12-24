@@ -1,14 +1,3 @@
 {
- "1": {
-  "file": "Regina_Saskatchewan_Temple.jpg",
-  "year": 2021,
-  "width": 1689,
-  "height": 950
- },
- "2": {
-  "file": "Regina_temple_by_Kim_Siever.jpeg",
-  "year": 2004,
-  "width": 960,
-  "height": 1280
- }
+ "1": "Regina_Saskatchewan_Temple.jpg"
 }

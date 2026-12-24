@@ -1,38 +1,3 @@
 {
- "1": {
-  "file": "Raleigh_Temple_Exterior.jpg",
-  "year": 2023,
-  "width": 3104,
-  "height": 2314
- },
- "2": {
-  "file": "Raleigh_North_Carolina_Latter-day_Saint_Temple.jpg",
-  "year": 2023,
-  "width": 3024,
-  "height": 4032
- },
- "3": {
-  "file": "Raleigh_North_Carolina_Temple.jpg",
-  "year": 2021,
-  "width": 4032,
-  "height": 3024
- },
- "4": {
-  "file": "Raleigh_NC_Temple.jpg",
-  "year": 2021,
-  "width": 4032,
-  "height": 3024
- },
- "5": {
-  "file": "RaleighTemple2.JPG",
-  "year": 2008,
-  "width": 604,
-  "height": 432
- },
- "6": {
-  "file": "Raleigh_North_Carolina_Temple_by_Open_Box.jpeg",
-  "year": 2006,
-  "width": 1024,
-  "height": 688
- }
+ "1": "Raleigh_NC_Temple.jpg"
 }

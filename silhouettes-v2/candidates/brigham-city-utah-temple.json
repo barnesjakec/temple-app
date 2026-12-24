@@ -1,0 +1,19 @@
+[
+ {
+  "score": -0.074,
+  "file": "LDS_temple,_Brigham_City.jpg",
+  "building": 0.287,
+  "blocked": 0.043,
+  "edge": 0.0,
+  "sky": 0.643,
+  "interior": 0.0,
+  "bright": 212,
+  "height": 0.85,
+  "color": 10.0,
+  "skyBright": 254,
+  "landscaping": 0.096,
+  "lead": true,
+  "oldGood": true,
+  "year": 2011
+ }
+]
