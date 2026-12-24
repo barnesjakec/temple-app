@@ -1,6 +1,6 @@
 [
  {
-  "score": 1.178,
+  "score": 1.578,
   "file": "2019_Salt_Lake_Temple_02.jpg",
   "building": 0.446,
   "blocked": 0.015,
@@ -12,6 +12,8 @@
   "color": 78.9,
   "skyBright": 84,
   "landscaping": 0.047,
+  "lead": true,
+  "oldGood": true,
   "year": 2019
  }
 ]

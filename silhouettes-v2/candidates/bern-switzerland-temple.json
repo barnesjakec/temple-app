@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.67,
+  "score": 1.071,
   "file": "2018-Muenchenbuchsee-Tempel.jpg",
   "building": 0.095,
   "blocked": 0.013,
@@ -12,6 +12,8 @@
   "color": 94.8,
   "skyBright": 118,
   "landscaping": 0.133,
+  "lead": true,
+  "oldGood": true,
   "year": 2018
  }
 ]

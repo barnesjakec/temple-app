@@ -1,6 +1,6 @@
 [
  {
-  "score": 0.918,
+  "score": 1.319,
   "file": "Gran_Templo_Morm\u00f3n_en_Asunci\u00f3n.jpg",
   "building": 0.193,
   "blocked": 0.11,
@@ -12,6 +12,8 @@
   "color": 78.6,
   "skyBright": 162,
   "landscaping": 0.046,
+  "lead": true,
+  "oldGood": true,
   "year": 2014
  }
 ]

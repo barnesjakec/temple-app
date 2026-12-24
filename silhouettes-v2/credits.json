@@ -65,10 +65,11 @@
    "color": 24.8,
    "skyBright": 219,
    "landscaping": 0.159,
+   "lead": true,
    "year": 2022
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2022,
   "detailPhoto": {
    "file": "The_Church_of_Jesus_Christ_of_Latter-day_Saints_Ghana.jpg",
@@ -83,8 +84,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2022-03-13"
   },
-  "leadPhotoYear": null,
-  "openings": 30,
+  "leadPhotoYear": 2022,
+  "openings": 3,
   "commonsCategory": "Accra Ghana Temple"
  },
  {
@@ -173,7 +174,7 @@
    "date": "2012-01-27"
   },
   "leadPhotoYear": null,
-  "openings": 13,
+  "openings": 4,
   "commonsCategory": "Albuquerque New Mexico Temple"
  },
  {
@@ -278,7 +279,7 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "photoScore": 0.918,
+  "photoScore": 1.319,
   "photoChecks": {
    "building": 0.193,
    "blocked": 0.11,
@@ -290,10 +291,12 @@
    "color": 78.6,
    "skyBright": 162,
    "landscaping": 0.046,
+   "lead": true,
+   "oldGood": true,
    "year": 2014
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2014,
   "detailPhoto": {
    "file": "Gran_Templo_Mormón_en_Asunción.jpg",
@@ -308,8 +311,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2014-05-08"
   },
-  "leadPhotoYear": null,
-  "openings": 5,
+  "leadPhotoYear": 2014,
+  "openings": 6,
   "commonsCategory": "Asunción Paraguay Temple"
  },
  {
@@ -334,10 +337,11 @@
    "color": 43.3,
    "skyBright": 155,
    "landscaping": 0.482,
+   "lead": true,
    "year": 2021
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2021,
   "detailPhoto": {
    "file": "Atlanta_Georgia_Temple_33.jpg",
@@ -352,7 +356,7 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2021-06-05"
   },
-  "leadPhotoYear": null,
+  "leadPhotoYear": 2021,
   "openings": 9,
   "commonsCategory": "Atlanta Georgia Temple"
  },
@@ -443,7 +447,7 @@
    "date": "2026-06-05"
   },
   "leadPhotoYear": 2026,
-  "openings": 12,
+  "openings": 6,
   "commonsCategory": null
  },
  {
@@ -488,7 +492,7 @@
    "date": "2026-02-03"
   },
   "leadPhotoYear": 2026,
-  "openings": 9,
+  "openings": 6,
   "commonsCategory": "Bangkok Thailand Temple"
  },
  {
@@ -589,7 +593,7 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "photoScore": 0.67,
+  "photoScore": 1.071,
   "photoChecks": {
    "building": 0.095,
    "blocked": 0.013,
@@ -601,10 +605,12 @@
    "color": 94.8,
    "skyBright": 118,
    "landscaping": 0.133,
+   "lead": true,
+   "oldGood": true,
    "year": 2018
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2018,
   "detailPhoto": {
    "file": "2018-Muenchenbuchsee-Tempel.jpg",
@@ -619,8 +625,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2018-07-17"
   },
-  "leadPhotoYear": null,
-  "openings": 7,
+  "leadPhotoYear": 2018,
+  "openings": 4,
   "commonsCategory": "Bern Switzerland Temple"
  },
  {
@@ -666,7 +672,7 @@
    "date": "2004-05-01"
   },
   "leadPhotoYear": 2004,
-  "openings": 11,
+  "openings": 10,
   "commonsCategory": "Billings Montana Temple"
  },
  {
@@ -3032,7 +3038,7 @@
    "date": "2006-09-20"
   },
   "leadPhotoYear": 2006,
-  "openings": 17,
+  "openings": 13,
   "commonsCategory": "Houston Texas Temple"
  },
  {
@@ -3190,10 +3196,11 @@
    "color": 13.8,
    "skyBright": 178,
    "landscaping": 0.457,
+   "lead": true,
    "year": 2023
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2023,
   "detailPhoto": {
    "file": "Kansas_City_Temple_Exterior.jpg",
@@ -3208,7 +3215,7 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2023-08-03"
   },
-  "leadPhotoYear": null,
+  "leadPhotoYear": 2023,
   "openings": 3,
   "commonsCategory": "Kansas City Missouri Temple"
  },
@@ -3342,7 +3349,7 @@
    "date": "2018"
   },
   "leadPhotoYear": null,
-  "openings": 36,
+  "openings": 28,
   "commonsCategory": "Laie Hawaii Temple"
  },
  {
@@ -3932,7 +3939,7 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "photoScore": -0.512,
+  "photoScore": -0.112,
   "photoChecks": {
    "building": 0.451,
    "blocked": 0.009,
@@ -3944,10 +3951,12 @@
    "color": 66.1,
    "skyBright": 66,
    "landscaping": 0.017,
+   "lead": true,
+   "oldGood": true,
    "year": 2024
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2024,
   "detailPhoto": {
    "file": "Manti_Temple_East_Wall_Distance.jpg",
@@ -3962,8 +3971,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "2024-03-09"
   },
-  "leadPhotoYear": null,
-  "openings": 13,
+  "leadPhotoYear": 2024,
+  "openings": 11,
   "commonsCategory": "Manti Utah Temple"
  },
  {
@@ -4627,7 +4636,7 @@
    "date": "2025-10-25"
   },
   "leadPhotoYear": null,
-  "openings": 16,
+  "openings": 13,
   "commonsCategory": "Nauvoo Illinois Temple"
  },
  {
@@ -4717,7 +4726,7 @@
    "date": "2017-01-09"
   },
   "leadPhotoYear": null,
-  "openings": 7,
+  "openings": 5,
   "commonsCategory": "Oakland California Temple"
  },
  {
@@ -6068,7 +6077,7 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "note": "Silhouette adapted from the source photo; shared under the same license where it is share-alike.",
-  "photoScore": 1.178,
+  "photoScore": 1.578,
   "photoChecks": {
    "building": 0.446,
    "blocked": 0.015,
@@ -6080,10 +6089,12 @@
    "color": 78.9,
    "skyBright": 84,
    "landscaping": 0.047,
+   "lead": true,
+   "oldGood": true,
    "year": 2019
   },
   "photosTried": 1,
-  "differentFromWikipediaPhoto": true,
+  "differentFromWikipediaPhoto": false,
   "photoYear": 2019,
   "detailPhoto": {
    "file": "2019_Salt_Lake_Temple_02.jpg",
@@ -6098,7 +6109,7 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2019"
   },
-  "leadPhotoYear": null,
+  "leadPhotoYear": 2019,
   "openings": 0,
   "commonsCategory": "Salt Lake Temple"
  },

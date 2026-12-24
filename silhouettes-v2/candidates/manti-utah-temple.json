@@ -1,6 +1,6 @@
 [
  {
-  "score": -0.512,
+  "score": -0.112,
   "file": "Manti_Temple_East_Wall_Distance.jpg",
   "building": 0.451,
   "blocked": 0.009,
@@ -12,6 +12,8 @@
   "color": 66.1,
   "skyBright": 66,
   "landscaping": 0.017,
+  "lead": true,
+  "oldGood": true,
   "year": 2024
  }
 ]
