@@ -155,16 +155,30 @@ def find_category(name: str) -> str | None:
             return page["title"][9:]
     data = api_get(COMMONS_API, {"action": "query", "list": "search", "srsearch": name,
                                  "srnamespace": 14, "srlimit": 5})
+    first = name.split()[0].lower()
     for m in data.get("query", {}).get("search", []):
         title = m["title"][9:]
-        if name.lower() in title.lower():
+        low = title.lower()
+        if first in low and "temple" in low and not skip_name(title):
             return title
     return None
 
 
+STEMS = ("baptis", "missionar", "render", "construct", "interior", "dedicat", "illustrat", "engrav", "litho",
+         "postcard", "drawing", "painting", "sketch", "window", "door", "statue", "moroni", "chapel", "panoram")
+
+
 def skip_name(name: str) -> bool:
-    low = name.lower().replace("_", " ")
-    return any(w in low for w in SKIP_WORDS)
+    """Whole words only, so 'Los Angeles', 'Cardston' and 'Design' are not thrown out."""
+    tokens = re.findall(r"[a-z]+", name.lower().rsplit(".", 1)[0])
+    joined = " " + " ".join(tokens) + " "
+    for w in SKIP_WORDS:
+        if " " in w:
+            if f" {w} " in joined:
+                return True
+        elif w in tokens:
+            return True
+    return any(t.startswith(STEMS) for t in tokens)
 
 
 def category_members(cat: str, kind: str, limit: int = 200) -> list[str]:
@@ -185,8 +199,7 @@ def gather_names(t: dict, cat: str | None) -> list[str]:
         try:
             names += category_members(cat, "file")
             for sub in category_members(cat, "subcat", 30):
-                low = sub.lower()
-                if any(w in low for w in SKIP_CAT_WORDS):
+                if skip_name(sub) or any(w in sub.lower() for w in ("history", "people", "events", "photographs by", "videos", "audio", "visitor", "meetinghouse", "chapel", "construction", "interior", "open house", "dedication")):
                     continue
                 names += category_members(sub, "file", 100)
                 time.sleep(0.3)
@@ -355,6 +368,8 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
     landscaping = (occ & low).sum() / float(max(1, low.sum()))
     s -= 2.5 * landscaping
     s -= 3.0 * min(edge, 0.5)
+    if main[:3, :].sum() > 0.02 * (x1 - x0 + 1):
+        s -= 1.5  # top of the temple (tower, spire) is cut off by the frame
     s -= 1.2 if sky < 0.03 else 0.0
     s -= 2.0 * min(interior / 0.1, 1.0)
     s -= 1.0 if bright < 70 else 0.0
@@ -601,6 +616,32 @@ def svg(polys, size: int) -> str:
             f'<path fill="#000" fill-rule="evenodd" d="{d}"/></svg>\n')
 
 
+def contact_sheet(t: dict, scored: list, out: Path) -> None:
+    """Numbered thumbnails of every photo considered, best score first, for hand-picking."""
+    tiles = [x for x in scored if x[3] is not None][:12]
+    if not tiles:
+        return
+    cell, cols = 220, 4
+    rows_ = (len(tiles) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * (cell + 6) + 6, rows_ * (cell + 6) + 40), "white")
+    d = ImageDraw.Draw(sheet)
+    try:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 20)
+        small = ImageFont.truetype("DejaVuSans.ttf", 14)
+    except OSError:
+        font = small = ImageFont.load_default()
+    d.text((6, 8), t["name"], fill="black", font=font)
+    for k, (sc, p, info, img) in enumerate(tiles):
+        x, y = 6 + (k % cols) * (cell + 6), 40 + (k // cols) * (cell + 6)
+        sheet.paste(ImageOps.pad(img, (cell, cell), color="white"), (x, y))
+        d.rectangle((x, y, x + 60, y + 22), fill="yellow")
+        d.text((x + 4, y + 2), f"{k + 1} {sc:.1f}", fill="black", font=small)
+    (out / "contact").mkdir(parents=True, exist_ok=True)
+    sheet.save(out / "contact" / f"{t['id']}.jpg", quality=72)
+    (out / "contact" / f"{t['id']}.json").write_text(json.dumps(
+        {str(k + 1): x[1]["file"] for k, x in enumerate(tiles)}, indent=1) + "\n")
+
+
 def make_outputs(tid: str, photo: Image.Image, pr: dict, out: Path) -> dict:
     m = building_mask(photo, pr)
     pw = None
@@ -641,7 +682,7 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
             if p["file"] == (t.get("photo") or {}).get("file"):
                 info["lead"] = True
                 if OLD_GOOD.get(t["id"]) == "good":
-                    s += 0.3  # this photo already made a good silhouette in the first run
+                    s += 0.8  # this photo already made a good silhouette in the first run (checked by eye)
                     info["oldGood"] = True
             year = int(p["date"][:4]) if (p.get("date") or "")[:4].isdigit() else None
             if year and year < 1990:
@@ -649,17 +690,20 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
             elif year and year >= 2010:
                 s += 0.15
             s = round(s, 3)
-            scored.append((s, p, info))
+            small = img.copy()
+            small.thumbnail((240, 240))
+            scored.append((s, p, info, small))
             print(f"  {s:6.2f} {p['file'][:70]} {info}", flush=True)
         except Exception as e:
             print(f"  {p['file']}: {e}", flush=True)
     if not scored:
         return None
     scored.sort(key=lambda x: -x[0])
+    contact_sheet(t, scored, out)
     (out / "candidates").mkdir(parents=True, exist_ok=True)
     (out / "candidates" / f"{t['id']}.json").write_text(json.dumps(
-        [{"score": s, "file": p["file"], **i} for s, p, i in scored], indent=1) + "\n")
-    s, p, info = scored[0]
+        [{"score": s, "file": p["file"], **i} for s, p, i, _ in scored], indent=1) + "\n")
+    s, p, info, _ = scored[0]
     size = FINAL_W if p["width"] > FINAL_W else 960 if p["width"] > 960 else None
     big_url = p["thumbUrl"].replace(f"/{SCORE_W}px-", f"/{size}px-") if size and f"/{SCORE_W}px-" in p["thumbUrl"] else p["thumbUrl"]
     try:

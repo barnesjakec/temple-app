@@ -1,22 +1,5 @@
 {
- "note": "Sample run 3: same 16 temples; also no landscaping (penalize shrubs in front, fill wall behind them).",
- "ids": [
-  "salt-lake-temple",
-  "washington-d-c-temple",
-  "manti-utah-temple",
-  "nauvoo-illinois-temple",
-  "laie-hawaii-temple",
-  "st-george-utah-temple",
-  "idaho-falls-idaho-temple",
-  "boise-idaho-temple",
-  "mesa-arizona-temple",
-  "los-angeles-california-temple",
-  "atlanta-georgia-temple",
-  "houston-texas-temple",
-  "louisville-kentucky-temple",
-  "medford-oregon-temple",
-  "bern-switzerland-temple",
-  "kansas-city-missouri-temple"
- ],
- "shards": 1
+ "note": "Full run: every operating, renovating, closed or soon-to-be-dedicated temple. Contact sheets saved for hand-picking.",
+ "all": true,
+ "shards": 3
 }
