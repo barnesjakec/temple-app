@@ -743,6 +743,15 @@ def scout(t: dict, cat: str | None, out: Path, per: int = 24) -> int:
 # ---------------------------------------------------------------- main
 
 def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set, out: Path) -> dict | None:
+    if picks and t["id"] not in picks:
+        # No usable photo for a silhouette, but a hand-picked detail-page photo.
+        if DETAIL_PICK.get(t["id"]):
+            rec = license_info([DETAIL_PICK[t["id"]].replace("_", " ")], SCORE_W)
+            if rec:
+                d = list(rec.values())[0]
+                print(f"{t['name']}: detail photo only ({d['file']})", flush=True)
+                return {"id": t["id"], "name": t["name"], "detailOnly": True, "detailPhoto": app_photo(d)}
+        return None
     cands = candidates(t, cat, picks, blocked)
     print(f"{t['name']}: category {cat!r}, {len(cands)} candidate photos", flush=True)
     scored = []
@@ -833,6 +842,7 @@ def main() -> int:
     ap.add_argument("--shard", default="1/1")
     ap.add_argument("--sheets", action="store_true")
     ap.add_argument("--scout", action="store_true")
+    ap.add_argument("--picked", action="store_true", help="only temples in picks.json / detail-picks.json")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
     out = Path(a.out)
@@ -842,7 +852,11 @@ def main() -> int:
     if a.sheets:
         sheets(temples)
         return 0
-    if a.all:
+    if a.picked:
+        p = json.loads(PICKS.read_text()) if PICKS.exists() else {}
+        dp = json.loads(DETAIL_PICKS.read_text()) if DETAIL_PICKS.exists() else {}
+        ids = sorted(set(p) | set(dp))
+    elif a.all:
         ids = [i for i, t in temples.items() if t["status"] in GAME_STATUSES]
     else:
         ids = [i.strip() for i in a.ids.split(",") if i.strip()]
@@ -916,20 +930,31 @@ def sheets(temples: dict) -> None:
     if (OUT / "credits.json").exists():
         for c in json.loads((OUT / "credits.json").read_text()):
             by_id.setdefault(c["id"], c)
-    items = sorted(by_id.values(), key=lambda c: c["name"])
+    all_items = sorted(by_id.values(), key=lambda c: c["name"])
+    items = [c for c in all_items if not c.get("detailOnly")]
     (OUT / "credits.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
     problems = []
     for f in sorted((OUT / "parts").glob("problems-*.txt")):
         problems += [l for l in f.read_text().splitlines() if l.strip()]
-    picks = {c["id"]: c["detailPhoto"] for c in items if c.get("detailPhoto")}
+    picks = {c["id"]: c["detailPhoto"] for c in all_items if c.get("detailPhoto")}
+    wrong_f = OUT / "wrong-photo.json"
+    wrong = set(json.loads(wrong_f.read_text())["ids"]) if wrong_f.exists() else set()
+    for tid in wrong:
+        picks.setdefault(tid, None)
     (ROOT / "data" / "photo-picks.json").write_text(json.dumps(picks, ensure_ascii=False, indent=1) + "\n")
     data = json.loads(DATA.read_text())
-    newer, same, recent_none = 0, 0, []
+    newer, same, recent_none, removed = 0, 0, [], []
+    sil_ids = {c["id"] for c in items}
     for t in data["temples"]:
+        if t["status"] in GAME_STATUSES:
+            t["game"]["eligible"] = t["id"] in sil_ids  # only temples with a checked silhouette
         if t["id"] not in picks:
             continue
         old = (t.get("photo") or {}).get("file")
         t["photo"] = picks[t["id"]]
+        if t["photo"] is None:
+            removed.append(t["name"])
+            continue
         y = year_of(t["photo"])
         if old != t["photo"]["file"]:
             newer += 1
@@ -937,13 +962,12 @@ def sheets(temples: dict) -> None:
             same += 1
         if not y or y < 2022:
             recent_none.append(f"{t['name']} ({y or 'date unknown'})")
-        if t["status"] in GAME_STATUSES:
-            t["game"]["eligible"] = True
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     (OUT / "build-report.txt").write_text(
         f"{len(items)} silhouettes\n"
-        f"Detail photos: {newer} changed, {same} kept\n"
-        f"Newest usable photo older than 2022 or undated: {len(recent_none)}\n"
+        f"Detail photos: {newer} changed, {same} kept, {len(removed)} removed (showed a different building)\n"
+        + "".join(f"  removed: {r}\n" for r in removed)
+        + f"Newest usable photo older than 2022 or undated: {len(recent_none)}\n"
         + "".join(f"  {r}\n" for r in recent_none)
         + "".join(f"Skipped: {p}\n" for p in problems))
     (OUT / "review").mkdir(exist_ok=True)

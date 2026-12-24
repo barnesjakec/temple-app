@@ -24,7 +24,7 @@ jobs:
           r = json.load(open("silhouettes-v2/run.json"))
           n = int(r.get("shards", 1))
           print("shards=" + json.dumps(list(range(1, n + 1))))
-          args = "--all" if r.get("all") else "--ids " + ",".join(r["ids"])
+          args = "--picked" if r.get("picked") else "--all" if r.get("all") else "--ids " + ",".join(r["ids"])
           if r.get("scout"):
               args += " --scout"
           print("args=" + args + f" --total {n}")

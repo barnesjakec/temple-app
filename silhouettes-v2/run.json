@@ -1,6 +1,5 @@
 {
- "note": "Scout run: numbered contact sheets of up to 24 free photos per temple for hand-picking.",
- "scout": true,
- "all": true,
+ "note": "Build from hand-picked photos (picks.json for silhouettes, detail-picks.json for detail pages).",
+ "picked": true,
  "shards": 3
 }
