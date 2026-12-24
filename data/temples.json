@@ -403,7 +403,7 @@
    },
    "kmFromSaltLake": 13954.5,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -1144,7 +1144,7 @@
    },
    "kmFromSaltLake": 2537.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -1216,7 +1216,7 @@
    },
    "kmFromSaltLake": 11409.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -1530,7 +1530,7 @@
    },
    "kmFromSaltLake": 13092.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -2477,7 +2477,7 @@
    },
    "kmFromSaltLake": 1114.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -2556,7 +2556,7 @@
    },
    "kmFromSaltLake": 5502.1,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -2639,7 +2639,7 @@
    },
    "kmFromSaltLake": 478.4,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -2797,7 +2797,7 @@
    },
    "kmFromSaltLake": 13.1,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -3116,7 +3116,7 @@
    },
    "kmFromSaltLake": 12359.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -3438,7 +3438,7 @@
    },
    "kmFromSaltLake": 249.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -4193,7 +4193,7 @@
    },
    "kmFromSaltLake": 5543.2,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -4413,7 +4413,7 @@
    },
    "kmFromSaltLake": 11960.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -5015,7 +5015,7 @@
    },
    "kmFromSaltLake": 2523.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -5155,7 +5155,7 @@
    },
    "kmFromSaltLake": 8002.5,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -5370,7 +5370,7 @@
    },
    "kmFromSaltLake": 1213.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -5590,7 +5590,7 @@
    },
    "kmFromSaltLake": 2825.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -5813,7 +5813,7 @@
    },
    "kmFromSaltLake": 8079.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -6313,7 +6313,7 @@
    },
    "kmFromSaltLake": 603.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -7773,7 +7773,7 @@
    },
    "kmFromSaltLake": 3325.8,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -7906,7 +7906,7 @@
    },
    "kmFromSaltLake": 8901.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -8217,7 +8217,7 @@
    },
    "kmFromSaltLake": 816.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -8296,7 +8296,7 @@
    },
    "kmFromSaltLake": 9576.2,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -8770,7 +8770,7 @@
    },
    "kmFromSaltLake": 2375.1,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -8915,7 +8915,7 @@
    },
    "kmFromSaltLake": 5768.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -11281,7 +11281,7 @@
    },
    "kmFromSaltLake": 4777.4,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -11995,7 +11995,7 @@
    },
    "kmFromSaltLake": 6876.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -12220,7 +12220,7 @@
    },
    "kmFromSaltLake": 8210.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -12686,7 +12686,7 @@
    },
    "kmFromSaltLake": 2271.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -13002,7 +13002,7 @@
    },
    "kmFromSaltLake": 8446.8,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -13138,7 +13138,7 @@
    },
    "kmFromSaltLake": 7157.2,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -13216,7 +13216,7 @@
    },
    "kmFromSaltLake": 3167.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -13820,7 +13820,7 @@
    },
    "kmFromSaltLake": 934.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -13981,7 +13981,7 @@
    },
    "kmFromSaltLake": 2021.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -14115,7 +14115,7 @@
    },
    "kmFromSaltLake": 492.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -14320,7 +14320,7 @@
    },
    "kmFromSaltLake": 2663.1,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -14826,7 +14826,7 @@
    },
    "kmFromSaltLake": 10163.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -16139,7 +16139,7 @@
    },
    "kmFromSaltLake": 3013.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -16978,7 +16978,7 @@
    },
    "kmFromSaltLake": 2858.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -17057,7 +17057,7 @@
    },
    "kmFromSaltLake": 4754.9,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -17351,7 +17351,7 @@
    },
    "kmFromSaltLake": 15680.3,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -19366,7 +19366,7 @@
    },
    "kmFromSaltLake": 1214.5,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -20836,7 +20836,7 @@
    },
    "kmFromSaltLake": 1861.4,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -21404,7 +21404,7 @@
    },
    "kmFromSaltLake": 4691.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -21591,7 +21591,7 @@
    },
    "kmFromSaltLake": 47.5,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -21721,7 +21721,7 @@
    },
    "kmFromSaltLake": 1112.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -22180,7 +22180,7 @@
    },
    "kmFromSaltLake": 871.6,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -22484,7 +22484,7 @@
    },
    "kmFromSaltLake": 1607.4,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "hard",
     "lookalikeGroup": "small-standard-1998"
    }
@@ -22639,7 +22639,7 @@
    },
    "kmFromSaltLake": 7995.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -23364,7 +23364,7 @@
    },
    "kmFromSaltLake": 2731.1,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -24091,7 +24091,7 @@
    },
    "kmFromSaltLake": 8812.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -24410,7 +24410,7 @@
    },
    "kmFromSaltLake": 941.4,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -25805,7 +25805,7 @@
    },
    "kmFromSaltLake": 1291.7,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
@@ -26082,7 +26082,7 @@
    },
    "kmFromSaltLake": 1335.0,
    "game": {
-    "eligible": true,
+    "eligible": false,
     "difficulty": "medium",
     "lookalikeGroup": null
    }
