@@ -25,6 +25,8 @@ jobs:
           n = int(r.get("shards", 1))
           print("shards=" + json.dumps(list(range(1, n + 1))))
           args = "--all" if r.get("all") else "--ids " + ",".join(r["ids"])
+          if r.get("scout"):
+              args += " --scout"
           print("args=" + args + f" --total {n}")
           PY
 
@@ -83,7 +85,7 @@ jobs:
       - name: Review sheets
         run: |
           python -u scripts/merge_v2_parts.py artifacts
-          python -u scripts/silhouettes_v2.py --sheets
+          if ls silhouettes-v2/parts/credits-*.json >/dev/null 2>&1; then python -u scripts/silhouettes_v2.py --sheets; fi
       - name: Commit results
         run: |
           git config user.name "temple-data-bot"

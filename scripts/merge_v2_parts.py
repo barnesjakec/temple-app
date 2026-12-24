@@ -24,10 +24,13 @@ def main() -> int:
     for part in sorted(src.glob("part-*")):
         k = part.name.split("-")[1]
         cred = part / "parts" / f"credits-{k}.json"
-        if not cred.exists():
+        sc = part / "parts" / f"scout-{k}.json"
+        if sc.exists():
+            shutil.copy2(sc, OUT / "parts" / sc.name)
+        if not cred.exists() and not sc.exists():
             print(f"{part.name}: no credits file")
             continue
-        items = json.loads(cred.read_text())
+        items = json.loads(cred.read_text()) if cred.exists() else json.loads(sc.read_text())
         ids = {c["id"] for c in items}
         for d in DIRS:
             for f in (part / d).glob("*") if (part / d).exists() else []:
@@ -35,7 +38,8 @@ def main() -> int:
                 if tid in ids:
                     (OUT / d).mkdir(exist_ok=True)
                     shutil.copy2(f, OUT / d / f.name)
-        shutil.copy2(cred, OUT / "parts" / cred.name)
+        if cred.exists():
+            shutil.copy2(cred, OUT / "parts" / cred.name)
         prob = part / "parts" / f"problems-{k}.txt"
         if prob.exists():
             shutil.copy2(prob, OUT / "parts" / prob.name)

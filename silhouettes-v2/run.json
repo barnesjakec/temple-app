@@ -1,5 +1,6 @@
 {
- "note": "Full run: every open temple. Newest clean photo for detail pages; contact sheets saved for hand-picking.",
+ "note": "Scout run: numbered contact sheets of up to 24 free photos per temple for hand-picking.",
+ "scout": true,
  "all": true,
  "shards": 3
 }

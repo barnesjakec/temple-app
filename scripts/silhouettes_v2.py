@@ -39,6 +39,7 @@ DATA = ROOT / "data" / "temples.json"
 OLD = ROOT / "silhouettes"
 OUT = ROOT / "silhouettes-v2"
 PICKS = OUT / "picks.json"  # optional {"temple-id": "File_name.jpg"} to pin a photo by hand
+DETAIL_PICKS = OUT / "detail-picks.json"  # optional {"temple-id": "File_name.jpg"}: detail-page photo, by hand
 BLOCK = OUT / "blocklist.json"  # optional {"temple-id": ["File_a.jpg", ...]} photos never to use
 
 GAME_STATUSES = ("operating", "renovation", "dedication_scheduled", "closed")
@@ -72,6 +73,7 @@ INTERIOR = {"ceiling", "floor", "chair", "seat", "painting", "chandelier", "bed"
             "rug", "cushion", "lamp", "sconce", "shelf"}
 
 SESSION = None
+DETAIL_PICK: dict = {}
 try:
     OLD_GOOD = json.loads((OLD / "review" / "by-eye.json").read_text())["ratings"]
 except Exception:
@@ -280,7 +282,7 @@ def candidates(t: dict, cat: str | None, picks: dict, blocked: set) -> list[dict
     names = [n for n in names if n.replace(" ", "_") not in blocked][:120]
     info = license_info(names, SCORE_W)
     usable = [p for p in info.values()
-              if p["width"] >= 700 and p["height"] >= 450 and p["width"] >= p["height"] * 0.7]
+              if p["width"] >= 600 and p["height"] >= 450 and p["width"] >= p["height"] * 0.55]
     # Newest photos first, so renovated and newly finished temples show their current look.
     usable.sort(key=lambda p: (-(year_of(p) or 0), -min(p["width"], 4000)))
     keep = usable[:N_CANDIDATES]
@@ -340,6 +342,7 @@ def colorfulness(img: Image.Image) -> float:
 
 
 def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
+    img = img.resize(pr["size"])  # the parser shrinks the photo; score at the same size
     b = pr["building"] > 0.5
     occ = pr["occluder"] > 0.5
     h, w = b.shape
@@ -686,6 +689,57 @@ def render_all(tid: str, m, holes, out: Path) -> dict:
     return {"openings": int(ndi.label(holes)[1])}
 
 
+# ---------------------------------------------------------------- scouting for hand-picks
+
+def scout(t: dict, cat: str | None, out: Path, per: int = 24) -> int:
+    """Numbered contact sheet of up to 24 free photos (12 newest, then the rest by category order),
+    with the year on each, for choosing photos by eye."""
+    names = gather_names(t, cat)
+    lead = (t.get("photo") or {}).get("file")
+    if lead:
+        names = [lead.replace("_", " ")] + [n for n in names if n.replace(" ", "_") != lead]
+    info = license_info(names[:150], 330)
+    usable = [p for p in info.values() if p["width"] >= 600 and p["height"] >= 400]
+    order = {n.replace(" ", "_"): i for i, n in enumerate(names)}
+    newest = sorted(usable, key=lambda p: (-(year_of(p) or 0), -p["width"]))[: per // 2]
+    rest = sorted([p for p in usable if p not in newest], key=lambda p: order.get(p["file"], 999))
+    chosen = newest + rest[: per - len(newest)]
+    if lead and all(p["file"] != lead for p in chosen):
+        chosen += [p for p in usable if p["file"] == lead]
+    tiles = []
+    for p in chosen:
+        try:
+            img = Image.open(io.BytesIO(fetch(p["thumbUrl"]))).convert("RGB")
+            tiles.append((p, img))
+        except Exception as e:
+            print(f"  {p['file']}: {e}", flush=True)
+    print(f"{t['name']}: category {cat!r}, {len(usable)} usable, {len(tiles)} on sheet", flush=True)
+    if not tiles:
+        return 0
+    cell, cols = 170, 6
+    n_rows = (len(tiles) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * (cell + 4) + 4, n_rows * (cell + 4) + 34), "white")
+    d = ImageDraw.Draw(sheet)
+    try:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 18)
+        small = ImageFont.truetype("DejaVuSans-Bold.ttf", 13)
+    except OSError:
+        font = small = ImageFont.load_default()
+    d.text((4, 6), t["name"], fill="black", font=font)
+    meta = {}
+    for k, (p, img) in enumerate(tiles, 1):
+        x, y = 4 + (k - 1) % cols * (cell + 4), 34 + (k - 1) // cols * (cell + 4)
+        sheet.paste(ImageOps.pad(img, (cell, cell), color=(235, 235, 235)), (x, y))
+        label = f"{k} {year_of(p) or '?'}" + (" W" if p["file"] == lead else "")
+        d.rectangle((x, y, x + 9 + 8 * len(label), y + 17), fill="yellow")
+        d.text((x + 3, y + 1), label, fill="black", font=small)
+        meta[str(k)] = {"file": p["file"], "year": year_of(p), "width": p["width"], "height": p["height"]}
+    (out / "contact").mkdir(parents=True, exist_ok=True)
+    sheet.save(out / "contact" / f"{t['id']}.jpg", quality=68)
+    (out / "contact" / f"{t['id']}.json").write_text(json.dumps(meta, indent=1) + "\n")
+    return len(tiles)
+
+
 # ---------------------------------------------------------------- main
 
 def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set, out: Path) -> dict | None:
@@ -726,6 +780,10 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
     # Detail-page photo: the newest photo that is nearly as clean as the best one.
     good_enough = [x for x in scored if x[0] >= max(0.0, s - 0.6)]
     detail = max(good_enough, key=lambda x: (year_of(x[1]) or 0, x[0]))[1] if good_enough else p
+    if DETAIL_PICK.get(t["id"]):
+        rec = license_info([DETAIL_PICK[t["id"]].replace("_", " ")], SCORE_W)
+        if rec:
+            detail = list(rec.values())[0]
     lead_rec = next((x[1] for x in scored if x[1]["file"] == (t.get("photo") or {}).get("file")), None)
     size = FINAL_W if p["width"] > FINAL_W else 960 if p["width"] > 960 else None
     big_url = p["thumbUrl"].replace(f"/{SCORE_W}px-", f"/{size}px-") if size and f"/{SCORE_W}px-" in p["thumbUrl"] else p["thumbUrl"]
@@ -774,6 +832,7 @@ def main() -> int:
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--shard", default="1/1")
     ap.add_argument("--sheets", action="store_true")
+    ap.add_argument("--scout", action="store_true")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
     out = Path(a.out)
@@ -790,8 +849,28 @@ def main() -> int:
     k, n = (int(x) for x in a.shard.split("/"))
     ids = ids[k - 1::n]
     picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
+    DETAIL_PICK.update(json.loads(DETAIL_PICKS.read_text()) if DETAIL_PICKS.exists() else {})
     blocklist = json.loads(BLOCK.read_text()) if BLOCK.exists() else {}
     cats = commons_categories([temples[i] for i in ids if i in temples])
+    if a.scout:
+        done = []
+        for tid in ids:
+            t = temples[tid]
+            cat = cats.get(tid)
+            if not cat:
+                try:
+                    cat = find_category(t["name"])
+                except Exception:
+                    cat = None
+            try:
+                nphotos = scout(t, cat, out)
+            except Exception as e:
+                print(f"{t['name']}: scout failed: {e}", flush=True)
+                nphotos = 0
+            done.append({"id": tid, "name": t["name"], "photos": nphotos, "commonsCategory": cat})
+            (out / "parts").mkdir(exist_ok=True)
+            (out / "parts" / f"scout-{k}.json").write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
+        return 0
     parser = Parser()
     credits, problems = [], []
     deadline = time.time() + int(os.environ.get("SIL_MINUTES", "140")) * 60
