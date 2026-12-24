@@ -47,11 +47,13 @@ jobs:
       - name: Install
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install transformers opencv-python-headless scipy pillow requests numpy
+          pip install transformers opencv-python-headless scipy pillow requests numpy "rembg[cpu]"
       - uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface
-          key: hf-segformer-b5-ade-640
+          path: |
+            ~/.cache/huggingface
+            ~/.u2net
+          key: hf-segformer-b5-ade-640-rembg
       - name: Make silhouettes
         env:
           SIL_MINUTES: "150"

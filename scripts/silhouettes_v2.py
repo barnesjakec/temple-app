@@ -69,6 +69,8 @@ OCCLUDER = {
     "bus", "truck", "van", "bicycle", "flower", "traffic light", "sculpture", "trade name", "poster",
     "bannister", "minibike", "boat", "tent", "animal", "bench", "fountain", "awning", "canopy", "umbrella",
 }
+GROUND = {"grass", "road", "floor", "earth", "sidewalk", "field", "path", "dirt track", "land", "water", "pool",
+          "swimming pool", "sand", "runway", "stairs", "stairway", "step"}
 INTERIOR = {"ceiling", "floor", "chair", "seat", "painting", "chandelier", "bed", "sofa", "table", "curtain",
             "rug", "cushion", "lamp", "sconce", "shelf"}
 
@@ -310,6 +312,7 @@ class Parser:
             "interior": [i for i, n in labels.items() if n in INTERIOR],
             "sky": [i for i, n in labels.items() if n == "sky"],
             "opening": [i for i, n in labels.items() if n in ("windowpane", "door")],
+            "ground": [i for i, n in labels.items() if n in GROUND],
         }
 
     def probs(self, img: Image.Image, long_side: int) -> dict[str, np.ndarray]:
@@ -406,7 +409,47 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
 
 # ---------------------------------------------------------------- cutout and details
 
+REMBG = None
+
+
 def building_mask(img: Image.Image, pr: dict) -> np.ndarray:
+    """Cut-out model for the outline (keeps thin spires and the statue on top), minus whatever the
+    scene parser calls trees, plants, people, cars, signs, lawn or pavement. Falls back to the
+    parser + GrabCut shape when the cut-out misses the building."""
+    global REMBG
+    w, h = img.size
+    pb = cv2.resize(pr["building"].astype(np.float32), (w, h), interpolation=cv2.INTER_LINEAR)
+    po = cv2.resize(pr["occluder"].astype(np.float32), (w, h), interpolation=cv2.INTER_LINEAR)
+    pg = cv2.resize(pr["ground"].astype(np.float32), (w, h), interpolation=cv2.INTER_LINEAR) if "ground" in pr else np.zeros_like(pb)
+    try:
+        from rembg import new_session, remove
+        REMBG = REMBG or new_session("birefnet-general-lite")
+        alpha = np.asarray(remove(img, session=REMBG, only_mask=True), dtype=np.float32) / 255.0
+        if alpha.shape != (h, w):
+            alpha = cv2.resize(alpha, (w, h))
+    except Exception as e:
+        print(f"  cut-out model failed: {e}", flush=True)
+        return grabcut_mask(img, pr)
+    bld = pb > 0.5
+    m = alpha > 0.5
+    m &= ~(((po > 0.5) | (pg > 0.5)) & ~bld)
+    m = ndi.binary_opening(m, iterations=1)
+    lab, n = ndi.label(m)
+    if n == 0 or bld.sum() == 0:
+        return grabcut_mask(img, pr)
+    keep = []
+    for i, sl in enumerate(ndi.find_objects(lab), 1):
+        c = lab[sl] == i
+        if (c & bld[sl]).sum() >= 0.3 * c.sum() and c.sum() >= 0.01 * m.sum():
+            keep.append(i)
+    m = np.isin(lab, keep)
+    if m.sum() < 0.5 * bld.sum():  # cut-out lost the building: use the other method
+        return grabcut_mask(img, pr)
+    m = ndi.binary_fill_holes(m)
+    return square_base(m, po > 0.4)
+
+
+def grabcut_mask(img: Image.Image, pr: dict) -> np.ndarray:
     """Scene-parsing building probability, refined to the photo's real edges with GrabCut."""
     w, h = img.size
     pb = cv2.resize(pr["building"].astype(np.float32), (w, h), interpolation=cv2.INTER_LINEAR)
@@ -514,6 +557,7 @@ def openings(img: Image.Image, m: np.ndarray, pw: np.ndarray | None = None) -> n
     dark = ndi.binary_opening(dark, iterations=1)
     dark = ndi.binary_closing(dark, iterations=1)
     inner = ndi.binary_erosion(m, iterations=max(2, bh // 60))
+    inner[int(ys.max() - 0.1 * bh):, :] = False  # base band: gaps there are shrubs and steps, not windows
     lab, n = ndi.label(dark)
     out = np.zeros_like(m)
     area = float(m.sum())

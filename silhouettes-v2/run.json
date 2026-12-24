@@ -1,5 +1,22 @@
 {
- "note": "Build from hand-picked photos (picks.json for silhouettes, detail-picks.json for detail pages).",
- "picked": true,
- "shards": 3
+ "note": "Test of the combined outline method on 16 hand-picked temples.",
+ "ids": [
+  "albuquerque-new-mexico-temple",
+  "accra-ghana-temple",
+  "asunci-n-paraguay-temple",
+  "bangkok-thailand-temple",
+  "atlanta-georgia-temple",
+  "bacolod-philippines-temple",
+  "bern-switzerland-temple",
+  "billings-montana-temple",
+  "salt-lake-temple",
+  "washington-d-c-temple",
+  "nauvoo-illinois-temple",
+  "laie-hawaii-temple",
+  "manti-utah-temple",
+  "oakland-california-temple",
+  "houston-texas-temple",
+  "kansas-city-missouri-temple"
+ ],
+ "shards": 1
 }
