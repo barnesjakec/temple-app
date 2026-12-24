@@ -1,0 +1,41 @@
+name: Silhouettes v2 merge only
+
+on:
+  push:
+    branches: [silhouettes-v2]
+    paths: ["silhouettes-v2/merge.json"]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install opencv-python-headless scipy pillow numpy requests
+      - id: r
+        run: echo "run_id=$(python3 -c 'import json;print(json.load(open("silhouettes-v2/merge.json"))["runId"])')" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: artifacts/
+          run-id: ${{ steps.r.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Merge and review sheets
+        run: |
+          python -u scripts/merge_v2_parts.py artifacts
+          python -u scripts/silhouettes_v2.py --sheets
+      - name: Commit results
+        run: |
+          git config user.name "temple-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A silhouettes-v2 data/photo-picks.json data/temples.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Silhouettes v2: merged build results"
+          git pull --rebase
+          git push

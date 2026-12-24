@@ -57,6 +57,7 @@ jobs:
           ARGS="${{ needs.plan.outputs.args }}"
           TOTAL="${ARGS##*--total }"
           ARGS="${ARGS% --total*}"
+          rm -rf silhouettes-v2/parts
           python -u scripts/silhouettes_v2.py $ARGS --shard ${{ matrix.shard }}/$TOTAL
       - uses: actions/upload-artifact@v4
         if: always()
@@ -78,10 +79,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           pattern: part-*
-          merge-multiple: true
-          path: silhouettes-v2/
+          path: artifacts/
       - name: Review sheets
-        run: python -u scripts/silhouettes_v2.py --sheets
+        run: |
+          python -u scripts/merge_v2_parts.py artifacts
+          python -u scripts/silhouettes_v2.py --sheets
       - name: Commit results
         run: |
           git config user.name "temple-data-bot"
