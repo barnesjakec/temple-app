@@ -54,11 +54,13 @@ SKIP_WORDS = (
     "cemetery", "plan", "diagram", "stained", "glass", "mural", "celestial", "sealing", "altar", "garden",
     "crowd", "people", "family", "wedding", "bride", "missionar", "christmas", "lights", "close", "closeup",
     "spire", "steeple", "angel", "tower top", "cropped", "crop", "insignia", "seal", "stamp", "coin",
+    "postcard", "post card", "card", "sketch", "engraving", "litho", "illustration", "stereo", "vintage",
+    "historic", "souvenir", "scan", "newspaper", "book", "page", "album",
 )
 SKIP_CAT_WORDS = SKIP_WORDS + ("history", "people", "events", "photographs by", "videos", "audio")
 N_CANDIDATES = 14
-SCORE_W = 640  # width for scoring photos
-FINAL_W = 1280  # width for the final cutout
+SCORE_W = 500  # width for scoring photos (a standard Wikimedia thumbnail size)
+FINAL_W = 1280  # width for the final cutout (standard size too; other sizes get rate-limited)
 
 BUILDING = {"building", "house", "skyscraper", "tower", "column", "windowpane", "door", "wall", "dome"}
 OCCLUDER = {
@@ -70,6 +72,10 @@ INTERIOR = {"ceiling", "floor", "chair", "seat", "painting", "chandelier", "bed"
             "rug", "cushion", "lamp", "sconce", "shelf"}
 
 SESSION = None
+try:
+    OLD_GOOD = json.loads((OLD / "review" / "by-eye.json").read_text())["ratings"]
+except Exception:
+    OLD_GOOD = {}
 
 
 def http():
@@ -96,11 +102,11 @@ def api_get(url: str, params: dict, tries: int = 8) -> dict:
 
 
 def fetch(url: str) -> bytes:
-    for attempt in range(6):
+    for attempt in range(3):
         r = http().get(url, timeout=60)
         if r.status_code == 429 or r.status_code >= 500:
             wait = r.headers.get("Retry-After", "")
-            time.sleep(min(int(wait), 60) if wait.isdigit() else 10 * (attempt + 1))
+            time.sleep(min(int(wait), 30) if wait.isdigit() else 15 * (attempt + 1))
             continue
         r.raise_for_status()
         time.sleep(1.0)  # stay well under Wikimedia's download limits
@@ -141,7 +147,13 @@ def commons_categories(temples: list[dict]) -> dict[str, str]:
 
 
 def find_category(name: str) -> str | None:
-    data = api_get(COMMONS_API, {"action": "query", "list": "search", "srsearch": f'intitle:"{name}"',
+    tries = [name, name.replace(" Temple", " LDS Temple"), name.replace("St. ", "St ")]
+    data = api_get(COMMONS_API, {"action": "query", "prop": "categoryinfo",
+                                 "titles": "|".join("Category:" + t for t in tries)})
+    for page in data.get("query", {}).get("pages", []):
+        if not page.get("missing") and (page.get("categoryinfo") or {}).get("files", 0) > 0:
+            return page["title"][9:]
+    data = api_get(COMMONS_API, {"action": "query", "list": "search", "srsearch": name,
                                  "srnamespace": 14, "srlimit": 5})
     for m in data.get("query", {}).get("search", []):
         title = m["title"][9:]
@@ -162,7 +174,7 @@ def category_members(cat: str, kind: str, limit: int = 200) -> list[str]:
 
 
 def search_files(name: str) -> list[str]:
-    data = api_get(COMMONS_API, {"action": "query", "list": "search", "srsearch": f'"{name}"',
+    data = api_get(COMMONS_API, {"action": "query", "list": "search", "srsearch": name,
                                  "srnamespace": 6, "srlimit": 40})
     return [m["title"][5:] for m in data.get("query", {}).get("search", [])]
 
@@ -181,10 +193,11 @@ def gather_names(t: dict, cat: str | None) -> list[str]:
         except Exception as e:
             print(f"  category lookup failed: {e}", flush=True)
     if len(names) < 8:
-        try:
-            names += search_files(t["name"])
-        except Exception as e:
-            print(f"  search failed: {e}", flush=True)
+        for q in (t["name"], t["name"].replace(" Temple", "") + " temple"):
+            try:
+                names += search_files(q)
+            except Exception as e:
+                print(f"  search failed: {e}", flush=True)
     seen, out = set(), []
     for n in names:
         if n in seen or not n.lower().endswith((".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp")):
@@ -287,6 +300,14 @@ class Parser:
         return out
 
 
+def colorfulness(img: Image.Image) -> float:
+    """Hasler and Suesstrunk: about 0-10 for black-and-white or sepia scans and drawings, 20+ for color photos."""
+    a = np.asarray(img, dtype=np.float32)
+    rg = a[:, :, 0] - a[:, :, 1]
+    yb = 0.5 * (a[:, :, 0] + a[:, :, 1]) - a[:, :, 2]
+    return float(np.hypot(rg.std(), yb.std()) + 0.3 * np.hypot(rg.mean(), yb.mean()))
+
+
 def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
     b = pr["building"] > 0.5
     occ = pr["occluder"] > 0.5
@@ -316,7 +337,16 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
     bright = float(gray.mean())
     # A sky band above the building's top shows the whole height is in frame.
     above = (pr["sky"][: max(1, y0), x0:x1 + 1] > 0.5).mean() if y0 > 2 else 0.0
+    height = (y1 - y0 + 1) / float(h)
+    color = colorfulness(img)
+    sky_px = gray[pr["sky"] > 0.5]
+    sky_bright = float(sky_px.mean()) if sky_px.size > 50 else bright
     s = min(frac / 0.22, 1.0) * 1.0
+    s -= 4.0 * max(0.0, 0.4 - height)  # temple small in the frame (far away, or behind a pool or lawn)
+    s -= 1.5 if color < 15 else 0.0  # black-and-white, sepia, postcard or drawing
+    s -= 1.5 if sky_bright < 80 else 0.0  # night or dusk
+    cx = (x0 + x1) / 2.0 / w
+    s -= 1.0 * max(0.0, abs(cx - 0.5) - 0.2)
     s -= 3.0 * blocked
     s -= 3.0 * min(edge, 0.5)
     s -= 1.2 if sky < 0.03 else 0.0
@@ -326,7 +356,8 @@ def score_photo(pr: dict, img: Image.Image) -> tuple[float, dict]:
     if frac > 0.75:
         s -= 0.6  # building fills the frame: likely a close-up
     info = {"building": round(float(frac), 3), "blocked": round(float(blocked), 3), "edge": round(float(edge), 3),
-            "sky": round(float(sky), 3), "interior": round(float(interior), 3), "bright": round(bright)}
+            "sky": round(float(sky), 3), "interior": round(float(interior), 3), "bright": round(bright),
+            "height": round(float(height), 3), "color": round(color, 1), "skyBright": round(sky_bright)}
     return round(float(s), 3), info
 
 
@@ -346,6 +377,14 @@ def building_mask(img: Image.Image, pr: dict) -> np.ndarray:
     base = np.isin(lab, keep)
     r = max(4, int(0.018 * max(w, h)))
     band_out = ndi.binary_dilation(base, iterations=r)
+    # Spires and the statue on top are thin and the parser often trims their tips: let GrabCut look
+    # further up above the building's roofline.
+    up = max(r, int(0.06 * h))
+    tops = np.where(base.any(0), base.argmax(0), h)
+    rows = np.arange(h)[:, None]
+    above = (rows >= (tops - up)[None, :]) & (rows < tops[None, :])
+    above = ndi.binary_dilation(above, structure=np.ones((1, 2 * r + 1), bool))
+    band_out |= above
     band_in = ndi.binary_erosion(base, iterations=r)
     gc = np.full((h, w), cv2.GC_BGD, np.uint8)
     gc[band_out] = cv2.GC_PR_BGD
@@ -360,15 +399,42 @@ def building_mask(img: Image.Image, pr: dict) -> np.ndarray:
     except cv2.error:
         m = base
     # GrabCut can leak into a white sky or pavement; never let it grow far past the parser's shape.
-    m &= ndi.binary_dilation(base, iterations=r)
-    m = ndi.binary_opening(m, iterations=1)
+    m &= band_out
     lab, n = ndi.label(m)
     if n == 0:
         return base
     sizes = ndi.sum(m, lab, range(1, n + 1))
     keep = [i + 1 for i, s in enumerate(sizes) if s >= 0.15 * sizes.max()]
     m = np.isin(lab, keep)
-    return ndi.binary_fill_holes(m)
+    m = ndi.binary_fill_holes(m)
+    return square_base(m)
+
+
+def square_base(m: np.ndarray) -> np.ndarray:
+    """Give the shape a clean, level base: cut off what hangs below the main base line (steps,
+    shrubs, people) and fill short gaps just above it."""
+    m = m.copy()
+    ys, xs = np.where(m)
+    bh = ys.max() - ys.min() + 1
+    cols = np.unique(xs)
+    h = m.shape[0]
+    bottoms = h - 1 - np.argmax(m[::-1, cols], axis=0)
+    base = int(np.percentile(bottoms, 70))
+    m[base + 1:, :] = False
+    gap = max(3, int(0.12 * bh))
+    for x, b in zip(cols, bottoms):
+        lo = min(b, base)
+        col = m[: base + 1, x]
+        if not col.any():
+            continue
+        lo = np.where(col)[0].max()
+        if 0 < base - lo <= gap:
+            m[lo:base + 1, x] = True
+    lab, n = ndi.label(m)
+    if n > 1:
+        sizes = ndi.sum(m, lab, range(1, n + 1))
+        m = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s >= 0.05 * sizes.max()])
+    return m
 
 
 def openings(img: Image.Image, m: np.ndarray, pw: np.ndarray | None = None) -> np.ndarray:
@@ -517,16 +583,14 @@ def make_outputs(tid: str, photo: Image.Image, pr: dict, out: Path) -> dict:
     if "opening" in pr:
         pw = cv2.resize(pr["opening"].astype(np.float32), photo.size, interpolation=cv2.INTER_LINEAR)
     holes = openings(photo, m, pw)
-    lines = outline_lines(photo, m)
     (out / "masks").mkdir(parents=True, exist_ok=True)
     Image.fromarray((m * 255).astype(np.uint8)).save(out / "masks" / f"{tid}.png", optimize=True)
     Image.fromarray((holes * 255).astype(np.uint8)).save(out / "masks" / f"{tid}-openings.png", optimize=True)
-    Image.fromarray((lines * 255).astype(np.uint8)).save(out / "masks" / f"{tid}-lines.png", optimize=True)
-    return render_all(tid, m, holes, lines, out)
+    return render_all(tid, m, holes, out)
 
 
-def render_all(tid: str, m, holes, lines, out: Path) -> dict:
-    for d in ("detailed", "game", "svg", "lines"):
+def render_all(tid: str, m, holes, out: Path) -> dict:
+    for d in ("detailed", "game", "svg", "outline"):
         (out / d).mkdir(parents=True, exist_ok=True)
     det, _ = render(m, holes, 512, simplify=0.6, min_hole=3)
     det.save(out / "detailed" / f"{tid}.png", optimize=True)
@@ -534,8 +598,8 @@ def render_all(tid: str, m, holes, lines, out: Path) -> dict:
     game, polys = render(m, holes, 256, simplify=0.9, min_hole=10)
     game.save(out / "game" / f"{tid}.png", optimize=True)
     (out / "svg" / f"{tid}.svg").write_text(svg(polys, 256))
-    ln, _ = render(m, holes, 512, simplify=0.6, min_hole=3, lines=lines)
-    ln.save(out / "lines" / f"{tid}.png", optimize=True)
+    ol, _ = render(m, np.zeros_like(m), 512, simplify=0.6, min_hole=3)  # the 'outline only' look
+    ol.save(out / "outline" / f"{tid}.png", optimize=True)
     return {"openings": int(ndi.label(holes)[1])}
 
 
@@ -552,6 +616,15 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
             s, info = score_photo(pr, img)
             if p["file"] == (t.get("photo") or {}).get("file"):
                 info["lead"] = True
+                if OLD_GOOD.get(t["id"]) == "good":
+                    s += 0.3  # this photo already made a good silhouette in the first run
+                    info["oldGood"] = True
+            year = int(p["date"][:4]) if (p.get("date") or "")[:4].isdigit() else None
+            if year and year < 1990:
+                s -= 0.8  # old photo: scans are rough and many temples were renovated since
+            elif year and year >= 2010:
+                s += 0.15
+            s = round(s, 3)
             scored.append((s, p, info))
             print(f"  {s:6.2f} {p['file'][:70]} {info}", flush=True)
         except Exception as e:
@@ -563,7 +636,8 @@ def process(t: dict, cat: str | None, parser: Parser, picks: dict, blocked: set,
     (out / "candidates" / f"{t['id']}.json").write_text(json.dumps(
         [{"score": s, "file": p["file"], **i} for s, p, i in scored], indent=1) + "\n")
     s, p, info = scored[0]
-    big_url = p["url"] if p["width"] <= FINAL_W else p["thumbUrl"].replace(f"/{SCORE_W}px-", f"/{FINAL_W}px-")
+    size = FINAL_W if p["width"] > FINAL_W else 960 if p["width"] > 960 else None
+    big_url = p["thumbUrl"].replace(f"/{SCORE_W}px-", f"/{size}px-") if size and f"/{SCORE_W}px-" in p["thumbUrl"] else p["thumbUrl"]
     try:
         photo = Image.open(io.BytesIO(fetch(big_url))).convert("RGB")
     except Exception:
@@ -669,7 +743,7 @@ def sheets(temples: dict) -> None:
     except OSError:
         font = ImageFont.load_default()
     cell, gap, lab = 240, 8, 26
-    cols = ["photo", "old", "new", "lines", "game"]
+    cols = ["photo", "old", "outline", "windows", "game"]
     per = 8
     for n in range(0, len(items), per):
         chunk = items[n:n + per]
@@ -684,7 +758,7 @@ def sheets(temples: dict) -> None:
             tiles.append(ImageOps.pad(Image.open(ph).convert("RGB"), (cell, cell), color="white") if ph.exists() else None)
             old = OLD / f"{c['id']}.png"
             tiles.append(Image.open(old).convert("RGB").resize((cell, cell)) if old.exists() else None)
-            for d_ in ("detailed", "lines"):
+            for d_ in ("outline", "detailed"):
                 f = OUT / d_ / f"{c['id']}.png"
                 tiles.append(Image.open(f).convert("RGB").resize((cell, cell), Image.LANCZOS) if f.exists() else None)
             g = OUT / "game" / f"{c['id']}.png"

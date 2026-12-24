@@ -1,8 +1,22 @@
 {
- "note": "Sample run: a spread of famous, distinctive and previously failed temples, to compare styles.",
- "ids": ["salt-lake-temple", "washington-d-c-temple", "manti-utah-temple", "nauvoo-illinois-temple",
-         "laie-hawaii-temple", "st-george-utah-temple", "idaho-falls-idaho-temple", "boise-idaho-temple",
-         "mesa-arizona-temple", "los-angeles-california-temple", "atlanta-georgia-temple", "houston-texas-temple",
-         "louisville-kentucky-temple", "medford-oregon-temple", "bern-switzerland-temple", "kansas-city-missouri-temple"],
+ "note": "Sample run 2: same 16 temples after fixes (photo type checks, square base, spire band).",
+ "ids": [
+  "salt-lake-temple",
+  "washington-d-c-temple",
+  "manti-utah-temple",
+  "nauvoo-illinois-temple",
+  "laie-hawaii-temple",
+  "st-george-utah-temple",
+  "idaho-falls-idaho-temple",
+  "boise-idaho-temple",
+  "mesa-arizona-temple",
+  "los-angeles-california-temple",
+  "atlanta-georgia-temple",
+  "houston-texas-temple",
+  "louisville-kentucky-temple",
+  "medford-oregon-temple",
+  "bern-switzerland-temple",
+  "kansas-city-missouri-temple"
+ ],
  "shards": 1
 }
