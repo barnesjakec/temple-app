@@ -1,4 +1,9 @@
-import { formatDate, num, placeLabel, shortName, Temple, temples } from './temples';
+import { formatDate, generatedAt, num, placeLabel, shortName, Temple, temples } from './temples';
+
+// Only temples already dedicated as of the data date count for dates and waits,
+// so a scheduled future dedication doesn't show up as the newest.
+const today = (generatedAt ?? new Date().toISOString()).slice(0, 10);
+const done = (t: Temple) => !!t.dedicated && t.dedicated <= today;
 
 export type Ranked = { id: string; label: string; sub: string; value: string };
 export type Superlative = {
@@ -32,11 +37,11 @@ const DEFS: Def[] = [
   { key: 'smallest', group: 'Size', title: 'Smallest', note: 'Floor area.', get: (t) => t.floorAreaSqFt, dir: 'asc', fmt: (_, v) => `${num(v)} sq ft` },
   { key: 'most-rooms', group: 'Size', title: 'Most sealing rooms', note: 'Sealing rooms listed on Wikipedia.', get: (t) => t.sealingRooms, dir: 'desc', fmt: (_, v) => `${v} rooms` },
   { key: 'biggest-site', group: 'Size', title: 'Biggest grounds', note: 'Site area in acres.', get: (t) => t.siteAreaAcres, dir: 'desc', fmt: (_, v) => `${v.toLocaleString('en-US')} acres` },
-  { key: 'oldest', group: 'Time', title: 'Oldest', note: 'Earliest dedication date.', get: (t) => (t.dedicated ? Date.parse(t.dedicated) : null), dir: 'asc', fmt: (t) => formatDate(t.dedicated) ?? '' },
-  { key: 'newest', group: 'Time', title: 'Newest', note: 'Latest dedication date.', get: (t) => (t.dedicated ? Date.parse(t.dedicated) : null), dir: 'desc', fmt: (t) => formatDate(t.dedicated) ?? '' },
-  { key: 'longest-wait', group: 'Time', title: 'Longest wait', note: 'From announcement to dedication.', get: (t) => t.daysAnnouncedToDedicated, dir: 'desc', fmt: (_, v) => days(v) },
-  { key: 'shortest-wait', group: 'Time', title: 'Shortest wait', note: 'From announcement to dedication.', get: (t) => t.daysAnnouncedToDedicated, dir: 'asc', fmt: (_, v) => days(v), only: (t) => (t.daysAnnouncedToDedicated ?? 0) > 0 },
-  { key: 'fastest-built', group: 'Time', title: 'Fastest built', note: 'From groundbreaking to dedication.', get: (t) => t.daysGroundbreakingToDedicated, dir: 'asc', fmt: (_, v) => days(v), only: (t) => (t.daysGroundbreakingToDedicated ?? 0) > 0 },
+  { key: 'oldest', group: 'Time', title: 'Oldest', note: 'Earliest dedication date.', get: (t) => (t.dedicated ? Date.parse(t.dedicated) : null), dir: 'asc', fmt: (t) => formatDate(t.dedicated) ?? '', only: done },
+  { key: 'newest', group: 'Time', title: 'Newest', note: 'Latest dedication date.', get: (t) => (t.dedicated ? Date.parse(t.dedicated) : null), dir: 'desc', fmt: (t) => formatDate(t.dedicated) ?? '', only: done },
+  { key: 'longest-wait', group: 'Time', title: 'Longest wait', note: 'From announcement to dedication.', get: (t) => t.daysAnnouncedToDedicated, dir: 'desc', fmt: (_, v) => days(v), only: done },
+  { key: 'shortest-wait', group: 'Time', title: 'Shortest wait', note: 'From announcement to dedication.', get: (t) => t.daysAnnouncedToDedicated, dir: 'asc', fmt: (_, v) => days(v), only: (t) => done(t) && (t.daysAnnouncedToDedicated ?? 0) > 0 },
+  { key: 'fastest-built', group: 'Time', title: 'Fastest built', note: 'From groundbreaking to dedication.', get: (t) => t.daysGroundbreakingToDedicated, dir: 'asc', fmt: (_, v) => days(v), only: (t) => done(t) && (t.daysGroundbreakingToDedicated ?? 0) > 0 },
   { key: 'rededicated', group: 'Time', title: 'Rededicated most', note: 'Times rededicated after renovation.', get: (t) => t.rededicationCount || null, dir: 'desc', fmt: (_, v) => (v === 1 ? 'Once' : `${v} times`) },
   { key: 'northernmost', group: 'Place', title: 'Northernmost', note: 'By latitude.', get: (t) => t.location?.lat, dir: 'desc', fmt: (_, v) => `${v.toFixed(2)}° N` },
   { key: 'southernmost', group: 'Place', title: 'Southernmost', note: 'By latitude.', get: (t) => t.location?.lat, dir: 'asc', fmt: (_, v) => `${Math.abs(v).toFixed(2)}° ${v < 0 ? 'S' : 'N'}` },
