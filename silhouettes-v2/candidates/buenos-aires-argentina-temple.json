@@ -1,0 +1,45 @@
+[
+ {
+  "score": 0.056,
+  "file": "Buenos_Aires_Argentina_Temple_by_nadiamercer.jpeg",
+  "building": 0.06,
+  "blocked": 0.031,
+  "edge": 0.0,
+  "sky": 0.53,
+  "interior": 0.0,
+  "bright": 132,
+  "height": 0.323,
+  "color": 37.2,
+  "skyBright": 184,
+  "landscaping": 0.046
+ },
+ {
+  "score": -0.091,
+  "file": "Buenos_Aires_Argentina_Temple_by_nadiamercer_crop.jpeg",
+  "building": 0.252,
+  "blocked": 0.151,
+  "edge": 0.174,
+  "sky": 0.614,
+  "interior": 0.0,
+  "bright": 151,
+  "height": 0.803,
+  "color": 30.3,
+  "skyBright": 195,
+  "landscaping": 0.167,
+  "lead": true
+ },
+ {
+  "score": -2.59,
+  "file": "Iglesia_De_Los_Mormones_(231790269).jpeg",
+  "building": 0.092,
+  "blocked": 0.173,
+  "edge": 0.0,
+  "sky": 0.657,
+  "interior": 0.0,
+  "bright": 45,
+  "height": 0.529,
+  "color": 16.4,
+  "skyBright": 36,
+  "landscaping": 0.116
+ }
+]

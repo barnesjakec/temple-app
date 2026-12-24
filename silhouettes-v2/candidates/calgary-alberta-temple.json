@@ -1,0 +1,21 @@
+[
+ {
+  "score": -1.525,
+  "file": "Calgary_Alberta_Temple_by_Luis_E._Del_Rio.jpg",
+  "building": 0.414,
+  "blocked": 0.146,
+  "edge": 0.249,
+  "sky": 0.373,
+  "interior": 0.0,
+  "bright": 122,
+  "height": 0.949,
+  "color": 14.9,
+  "skyBright": 187,
+  "landscaping": 0.115
+ },
+ {
+  "score": -8.85,
+  "file": "Calgary_Alberta_Temple.jpg",
+  "why": "building too small"
+ }
+]

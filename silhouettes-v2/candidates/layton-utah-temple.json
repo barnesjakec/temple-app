@@ -1,0 +1,60 @@
+[
+ {
+  "score": 0.747,
+  "file": "LaytonUtahTemple.jpg",
+  "building": 0.082,
+  "blocked": 0.02,
+  "edge": 0.0,
+  "sky": 0.09,
+  "interior": 0.0,
+  "bright": 129,
+  "height": 0.512,
+  "color": 27.2,
+  "skyBright": 180,
+  "landscaping": 0.007
+ },
+ {
+  "score": 0.412,
+  "file": "11172022_LaytonUtahTempleDroneDay-23.jpg",
+  "building": 0.049,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.242,
+  "interior": 0.0,
+  "bright": 121,
+  "height": 0.335,
+  "color": 47.1,
+  "skyBright": 175,
+  "landscaping": 0.0
+ },
+ {
+  "score": -0.472,
+  "file": "11172022LaytonUtahTempleDroneDay-03.jpg",
+  "building": 0.329,
+  "blocked": 0.182,
+  "edge": 0.125,
+  "sky": 0.06,
+  "interior": 0.0,
+  "bright": 109,
+  "height": 0.868,
+  "color": 32.5,
+  "skyBright": 234,
+  "landscaping": 0.0,
+  "lead": true,
+  "oldGood": true
+ },
+ {
+  "score": -1.341,
+  "file": "Laytonutahtemple.jpg",
+  "building": 0.095,
+  "blocked": 0.0,
+  "edge": 0.127,
+  "sky": 0.256,
+  "interior": 0.0,
+  "bright": 127,
+  "height": 0.637,
+  "color": 31.7,
+  "skyBright": 171,
+  "landscaping": 0.016
+ }
+]

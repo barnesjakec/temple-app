@@ -1,0 +1,59 @@
+[
+ {
+  "score": -1.126,
+  "file": "Caracas_Venezuela_Temple.jpg",
+  "building": 0.287,
+  "blocked": 0.18,
+  "edge": 0.375,
+  "sky": 0.457,
+  "interior": 0.0,
+  "bright": 115,
+  "height": 0.724,
+  "color": 56.6,
+  "skyBright": 171,
+  "landscaping": 0.305,
+  "lead": true
+ },
+ {
+  "score": -2.45,
+  "file": "Gran_Templo_de_la_Gran_Logia_de_Venezuela.jpg",
+  "building": 0.826,
+  "blocked": 0.0,
+  "edge": 0.921,
+  "sky": 0.156,
+  "interior": 0.0,
+  "bright": 162,
+  "height": 1.0,
+  "color": 25.0,
+  "skyBright": 229,
+  "landscaping": 0.0
+ },
+ {
+  "score": -2.846,
+  "file": "Hanukkiya_at_Miranda_Square_Caracas.jpg",
+  "building": 0.107,
+  "blocked": 0.288,
+  "edge": 0.499,
+  "sky": 0.486,
+  "interior": 0.0,
+  "bright": 103,
+  "height": 0.696,
+  "color": 30.6,
+  "skyBright": 163,
+  "landscaping": 0.509
+ },
+ {
+  "score": -3.939,
+  "file": "Hejal_de_la_Asociacion_Bet_El_2011.jpg",
+  "building": 0.985,
+  "blocked": 0.0,
+  "edge": 1.578,
+  "sky": 0.0,
+  "interior": 0.014,
+  "bright": 98,
+  "height": 1.0,
+  "color": 60.1,
+  "skyBright": 98,
+  "landscaping": 0.0
+ }
+]

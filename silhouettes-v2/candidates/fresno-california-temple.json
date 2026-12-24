@@ -1,0 +1,59 @@
+[
+ {
+  "score": -0.049,
+  "file": "Fresno_Temple_by_mugwamp83.jpeg",
+  "building": 0.304,
+  "blocked": 0.0,
+  "edge": 0.449,
+  "sky": 0.696,
+  "interior": 0.0,
+  "bright": 143,
+  "height": 0.635,
+  "color": 44.4,
+  "skyBright": 186,
+  "landscaping": 0.0
+ },
+ {
+  "score": -1.673,
+  "file": "Fresno_LDS_Temple_name.JPG",
+  "building": 0.161,
+  "blocked": 0.421,
+  "edge": 0.0,
+  "sky": 0.541,
+  "interior": 0.0,
+  "bright": 197,
+  "height": 0.586,
+  "color": 53.6,
+  "skyBright": 232,
+  "landscaping": 0.578
+ },
+ {
+  "score": -1.844,
+  "file": "Fresno_Temple_rear.JPG",
+  "building": 0.094,
+  "blocked": 0.419,
+  "edge": 0.014,
+  "sky": 0.464,
+  "interior": 0.0,
+  "bright": 174,
+  "height": 0.639,
+  "color": 39.2,
+  "skyBright": 204,
+  "landscaping": 0.485,
+  "lead": true
+ },
+ {
+  "score": -5.455,
+  "file": "Side_of_Fresno_Temple_by_mugwamp83.jpeg",
+  "building": 0.948,
+  "blocked": 0.052,
+  "edge": 1.979,
+  "sky": 0.0,
+  "interior": 0.0,
+  "bright": 145,
+  "height": 1.0,
+  "color": 11.9,
+  "skyBright": 145,
+  "landscaping": 0.0
+ }
+]

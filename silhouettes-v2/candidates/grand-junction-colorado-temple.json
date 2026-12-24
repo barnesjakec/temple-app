@@ -1,0 +1,17 @@
+[
+ {
+  "score": 0.506,
+  "file": "Grand_Junction_Colorado_Temple_2024-09-01.jpg",
+  "building": 0.257,
+  "blocked": 0.12,
+  "edge": 0.0,
+  "sky": 0.573,
+  "interior": 0.0,
+  "bright": 125,
+  "height": 0.78,
+  "color": 47.3,
+  "skyBright": 162,
+  "landscaping": 0.233,
+  "lead": true
+ }
+]

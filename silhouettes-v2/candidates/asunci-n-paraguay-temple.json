@@ -1,0 +1,60 @@
+[
+ {
+  "score": 0.845,
+  "file": "Asunci\u00f3n_temple_by_Bwood720.jpeg",
+  "building": 0.212,
+  "blocked": 0.142,
+  "edge": 0.0,
+  "sky": 0.128,
+  "interior": 0.0,
+  "bright": 74,
+  "height": 0.627,
+  "color": 19.2,
+  "skyBright": 204,
+  "landscaping": 0.22,
+  "lead": true,
+  "oldGood": true
+ },
+ {
+  "score": 0.731,
+  "file": "Gran_Templo_Morm\u00f3n_en_Asunci\u00f3n.jpg",
+  "building": 0.193,
+  "blocked": 0.11,
+  "edge": 0.0,
+  "sky": 0.404,
+  "interior": 0.0,
+  "bright": 121,
+  "height": 0.531,
+  "color": 78.6,
+  "skyBright": 162,
+  "landscaping": 0.046
+ },
+ {
+  "score": -0.322,
+  "file": "Iglesia_de_San_Francisco,_antiguo_refectorio,_sal\u00f3n_De_Profundis_y_Claustro_y_Convento.JPG",
+  "building": 0.519,
+  "blocked": 0.045,
+  "edge": 0.482,
+  "sky": 0.37,
+  "interior": 0.0,
+  "bright": 92,
+  "height": 0.881,
+  "color": 48.4,
+  "skyBright": 149,
+  "landscaping": 0.076
+ },
+ {
+  "score": -3.247,
+  "file": "Bardolino_Light_(119255309).jpeg",
+  "building": 0.019,
+  "blocked": 0.0,
+  "edge": 0.0,
+  "sky": 0.239,
+  "interior": 0.0,
+  "bright": 28,
+  "height": 0.117,
+  "color": 24.7,
+  "skyBright": 17,
+  "landscaping": 0.0
+ }
+]
