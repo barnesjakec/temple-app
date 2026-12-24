@@ -1,15 +1,16 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
-type Saved = { fav: Record<string, true>; visited: Record<string, true>; best: number };
+type Saved = { fav: Record<string, true>; visited: Record<string, true>; best: number; bestNumbers: number };
 type Store = Saved & {
   toggleFav: (id: string) => void;
   toggleVisited: (id: string) => void;
   recordScore: (score: number) => void;
+  recordNumbersScore: (score: number) => void;
 };
 
 const KEY = 'templepedia:v1';
-const empty: Saved = { fav: {}, visited: {}, best: 0 };
+const empty: Saved = { fav: {}, visited: {}, best: 0, bestNumbers: 0 };
 const Ctx = createContext<Store | null>(null);
 
 export function StoreProvider({ children }: { children: ReactNode }) {
@@ -41,6 +42,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       toggleFav: (id) => update((s) => ({ ...s, fav: flip(s.fav, id) })),
       toggleVisited: (id) => update((s) => ({ ...s, visited: flip(s.visited, id) })),
       recordScore: (score) => update((s) => ({ ...s, best: Math.max(s.best, score) })),
+      recordNumbersScore: (score) => update((s) => ({ ...s, bestNumbers: Math.max(s.bestNumbers, score) })),
     };
   }, [saved, update]);
 

@@ -45,6 +45,7 @@ function Nav() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="temple/[id]" options={{ title: '' }} />
         <Stack.Screen name="superlative/[key]" options={{ title: '' }} />
+        <Stack.Screen name="numbers" options={{ title: 'Temple Numbers' }} />
         <Stack.Screen name="about" options={{ title: 'About', presentation: 'modal' }} />
       </Stack>
     </ThemeProvider>

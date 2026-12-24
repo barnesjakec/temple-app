@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
@@ -46,7 +47,7 @@ function newRound(): Q[] {
 
 export default function Guess() {
   const c = usePalette();
-  const { best, recordScore } = useStore();
+  const { best, bestNumbers, recordScore } = useStore();
   const [qs, setQs] = useState<Q[] | null>(null);
   const [i, setI] = useState(0);
   const [score, setScore] = useState(0);
@@ -64,14 +65,23 @@ export default function Guess() {
   if (!qs) {
     return (
       <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={styles.pad}>
-        <T kind="h1">Guess the Temple</T>
-        <View style={[styles.sil, { backgroundColor: '#fff', borderColor: c.line }]}>
-          {pool[0] ? <Image source={silhouettes[pool[0].id]} style={styles.silImg} contentFit="contain" /> : null}
+        <T kind="mut">Two games. Each round has 10 questions that start easy and get harder, shuffled every time you play.</T>
+        <View style={[styles.game, { borderColor: c.line }]}>
+          <T kind="h2">Guess the Temple</T>
+          <View style={[styles.sil, { backgroundColor: '#fff', borderColor: c.line, height: 160 }]}>
+            {pool[0] ? <Image source={silhouettes[pool[0].id]} style={styles.silImg} contentFit="contain" /> : null}
+          </View>
+          <T>See a silhouette, pick the temple from four names.</T>
+          <T kind="mut">Best score: {best} of {ROUND}</T>
+          <Btn label="Play Guess the Temple" onPress={start} />
+          <T kind="small">{pool.length} temples in this game so far. More are added as better photos are found.</T>
         </View>
-        <T>See a silhouette, pick the temple from four names. Each round starts easy and gets harder, and the temples are shuffled every time you play.</T>
-        <T kind="mut">Best score: {best} of {ROUND}</T>
-        <Btn label="Start a round" onPress={start} />
-        <T kind="small">{pool.length} temples in the game so far. More are added as better photos are found.</T>
+        <View style={[styles.game, { borderColor: c.line }]}>
+          <T kind="h2">Temple Numbers</T>
+          <T>How many temples are in a state or country, or were dedicated in a decade? Pick the right number from four.</T>
+          <T kind="mut">Best score: {bestNumbers} of 10</T>
+          <Btn label="Play Temple Numbers" onPress={() => router.push('/numbers')} />
+        </View>
       </ScrollView>
     );
   }
@@ -83,7 +93,7 @@ export default function Guess() {
         <T style={{ fontFamily: fonts.headBold, fontSize: 56, color: c.ink }}>{score} of {ROUND}</T>
         <T kind="mut">Best score: {Math.max(best, score)}</T>
         <Btn label="Play again with new temples" onPress={start} />
-        <Btn label="Back to the game home" ghost onPress={() => setQs(null)} />
+        <Btn label="Back to the games" ghost onPress={() => setQs(null)} />
       </View>
     );
   }
@@ -149,5 +159,6 @@ const styles = StyleSheet.create({
   silImg: { width: '100%', height: '100%' },
   track: { height: 8, borderRadius: 4, overflow: 'hidden' },
   ans: { borderWidth: 2, borderRadius: 12, paddingVertical: 14, paddingHorizontal: 14 },
+  game: { borderWidth: 1, borderRadius: 16, padding: 14, gap: 10 },
   btn: { borderWidth: 2, borderRadius: 14, paddingVertical: 14, alignItems: 'center', alignSelf: 'stretch' },
 });
