@@ -1,0 +1,102 @@
+# Builds the Templepedia iPhone app on Expo's servers, and sends a finished
+# build to App Store Connect (TestFlight) when asked. Run it from the Actions
+# tab ("Run workflow") or through the GitHub API. Needs these repository
+# secrets (Settings > Secrets and variables > Actions):
+#   EXPO_TOKEN     Expo access token (expo.dev > Account settings > Access tokens)
+#   ASC_KEY_P8     full text of the App Store Connect API key .p8 file
+#   ASC_KEY_ID     the key's Key ID
+#   ASC_ISSUER_ID  the Issuer ID shown above the key list
+#   APPLE_TEAM_ID  Team ID from developer.apple.com > Membership details
+name: iOS build
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "build = make a new iOS build. submit = send the latest finished build to TestFlight."
+        type: choice
+        options: [build, submit]
+        default: build
+      team_type:
+        description: "Apple team type"
+        type: choice
+        options: [INDIVIDUAL, COMPANY_OR_ORGANIZATION]
+        default: INDIVIDUAL
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-build
+  cancel-in-progress: false
+
+jobs:
+  ios:
+    runs-on: ubuntu-latest
+    env:
+      EXPO_ASC_API_KEY_PATH: ${{ github.workspace }}/asc-api-key.p8
+      EXPO_ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      EXPO_ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      EXPO_APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      EXPO_APPLE_TEAM_TYPE: ${{ inputs.team_type }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the secrets are there
+        run: |
+          missing=""
+          for v in EXPO_TOKEN ASC_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID APPLE_TEAM_ID; do
+            [ -n "${!v}" ] || missing="$missing $v"
+          done
+          if [ -n "$missing" ]; then echo "::error::Missing repository secrets:$missing"; exit 1; fi
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: expo/expo-github-action@v9
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - run: npm ci
+
+      - name: Write the App Store Connect key file
+        run: printf '%s\n' "$ASC_KEY_P8" > asc-api-key.p8
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+
+      - name: Create the Expo project if it doesn't exist yet
+        run: |
+          if [ "$(jq -r '.expo.extra.eas.projectId // empty' app.json)" = "" ]; then
+            eas init --non-interactive --force
+            git config user.name "github-actions[bot]"
+            git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+            git add app.json
+            git commit -m "Link the app to its Expo project"
+            git push
+          else
+            echo "Expo project already linked"
+          fi
+
+      - name: Build for iOS
+        if: inputs.action == 'build'
+        run: eas build --platform ios --profile production --non-interactive --no-wait
+
+      - name: Send the latest build to TestFlight
+        if: inputs.action == 'submit'
+        run: |
+          jq --arg p "$EXPO_ASC_API_KEY_PATH" --arg k "$EXPO_ASC_KEY_ID" --arg i "$EXPO_ASC_ISSUER_ID" \
+            '.submit.production.ios += {ascApiKeyPath: $p, ascApiKeyId: $k, ascApiKeyIssuerId: $i}' eas.json > eas.tmp && mv eas.tmp eas.json
+          eas submit --platform ios --profile production --latest --non-interactive --no-wait
+
+      - name: Remove the key file
+        if: always()
+        run: rm -f asc-api-key.p8
