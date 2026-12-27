@@ -1,0 +1,19 @@
+[
+ {
+  "score": 1.474,
+  "file": "047_Bountiful,_Utah-cropped.jpg",
+  "building": 0.37,
+  "blocked": 0.029,
+  "edge": 0.0,
+  "sky": 0.204,
+  "interior": 0.0,
+  "bright": 126,
+  "height": 0.829,
+  "color": 32.6,
+  "skyBright": 176,
+  "landscaping": 0.055,
+  "lead": true,
+  "oldGood": true,
+  "year": 2008
+ }
+]

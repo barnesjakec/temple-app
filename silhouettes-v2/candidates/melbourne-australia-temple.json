@@ -1,0 +1,18 @@
+[
+ {
+  "score": -1.099,
+  "file": "Melbourne_australia_temple.jpg",
+  "building": 0.288,
+  "blocked": 0.164,
+  "edge": 0.24,
+  "sky": 0.579,
+  "interior": 0.0,
+  "bright": 110,
+  "height": 0.648,
+  "color": 84.9,
+  "skyBright": 131,
+  "landscaping": 0.475,
+  "lead": true,
+  "year": 2008
+ }
+]

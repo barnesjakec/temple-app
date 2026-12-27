@@ -1,0 +1,18 @@
+[
+ {
+  "score": -0.2,
+  "file": "Oklahoma_city_lds_mormon_temple.jpg",
+  "building": 0.303,
+  "blocked": 0.092,
+  "edge": 0.291,
+  "sky": 0.598,
+  "interior": 0.0,
+  "bright": 131,
+  "height": 0.725,
+  "color": 65.5,
+  "skyBright": 116,
+  "landscaping": 0.14,
+  "lead": true,
+  "year": 2008
+ }
+]

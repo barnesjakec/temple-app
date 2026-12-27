@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.973,
+  "file": "MTempleafar.jpg",
+  "building": 0.18,
+  "blocked": 0.071,
+  "edge": 0.045,
+  "sky": 0.614,
+  "interior": 0.0,
+  "bright": 148,
+  "height": 0.612,
+  "color": 38.3,
+  "skyBright": 204,
+  "landscaping": 0.079,
+  "lead": true,
+  "oldGood": true,
+  "year": 2004
+ }
+]

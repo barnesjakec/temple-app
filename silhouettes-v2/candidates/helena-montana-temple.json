@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.515,
+  "file": "Helena_Montana_Temple.jpg",
+  "building": 0.247,
+  "blocked": 0.2,
+  "edge": 0.014,
+  "sky": 0.465,
+  "interior": 0.0,
+  "bright": 153,
+  "height": 0.68,
+  "color": 33.9,
+  "skyBright": 190,
+  "landscaping": 0.404,
+  "lead": true,
+  "oldGood": true,
+  "year": 2023
+ }
+]

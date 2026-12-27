@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.27,
+  "file": "Nashville_Temple.jpg",
+  "building": 0.299,
+  "blocked": 0.0,
+  "edge": 0.343,
+  "sky": 0.641,
+  "interior": 0.0,
+  "bright": 164,
+  "height": 0.658,
+  "color": 41.5,
+  "skyBright": 184,
+  "landscaping": 0.0,
+  "lead": true,
+  "year": 2008
+ }
+]

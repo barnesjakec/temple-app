@@ -1,0 +1,18 @@
+[
+ {
+  "score": -1.516,
+  "file": "Hermosillo_Temple_by_Miguel_Robles.jpg",
+  "building": 0.258,
+  "blocked": 0.132,
+  "edge": 0.427,
+  "sky": 0.382,
+  "interior": 0.0,
+  "bright": 123,
+  "height": 0.536,
+  "color": 70.3,
+  "skyBright": 168,
+  "landscaping": 0.455,
+  "lead": true,
+  "year": 2007
+ }
+]

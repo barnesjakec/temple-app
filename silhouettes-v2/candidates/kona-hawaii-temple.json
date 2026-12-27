@@ -1,0 +1,18 @@
+[
+ {
+  "score": -1.543,
+  "file": "Kona_Hawaii_Temple.jpg",
+  "building": 0.083,
+  "blocked": 0.068,
+  "edge": 0.0,
+  "sky": 0.299,
+  "interior": 0.0,
+  "bright": 107,
+  "height": 0.505,
+  "color": 9.8,
+  "skyBright": 199,
+  "landscaping": 0.255,
+  "lead": true,
+  "year": 2012
+ }
+]

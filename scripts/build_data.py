@@ -417,6 +417,13 @@ def add_coords_and_images(temples: list[dict]) -> None:
             skipped += 1
             continue
         t["photo"] = p
+    # Hand-checked newest photos chosen by silhouettes_v2.py win over Wikipedia's lead photo.
+    picks_file = ROOT / "data" / "photo-picks.json"
+    if picks_file.exists():
+        picks = json.loads(picks_file.read_text())
+        for t in temples:
+            if t.get("id") in picks:
+                t["photo"] = picks[t["id"]]
     log(f"Photos: {sum(1 for t in temples if t['photo'])} free, {skipped} skipped as non-free or not on Commons")
 
 

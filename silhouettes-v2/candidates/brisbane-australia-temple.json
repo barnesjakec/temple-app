@@ -1,0 +1,18 @@
+[
+ {
+  "score": -0.24,
+  "file": "Brisbane_Australia_Temple_exterior.jpg",
+  "building": 0.154,
+  "blocked": 0.173,
+  "edge": 0.021,
+  "sky": 0.417,
+  "interior": 0.0,
+  "bright": 129,
+  "height": 0.449,
+  "color": 50.2,
+  "skyBright": 143,
+  "landscaping": 0.289,
+  "lead": true,
+  "year": 2010
+ }
+]

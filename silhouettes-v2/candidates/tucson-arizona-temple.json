@@ -1,0 +1,18 @@
+[
+ {
+  "score": -0.103,
+  "file": "Tucson_Arizona_Temple_2017.jpg",
+  "building": 0.201,
+  "blocked": 0.189,
+  "edge": 0.0,
+  "sky": 0.469,
+  "interior": 0.0,
+  "bright": 115,
+  "height": 0.445,
+  "color": 52.4,
+  "skyBright": 105,
+  "landscaping": 0.413,
+  "lead": true,
+  "year": 2017
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.697,
+  "file": "Quetzaltenango_Guatemala_Temple.jpg",
+  "building": 0.448,
+  "blocked": 0.032,
+  "edge": 0.146,
+  "sky": 0.524,
+  "interior": 0.0,
+  "bright": 127,
+  "height": 0.931,
+  "color": 31.0,
+  "skyBright": 171,
+  "landscaping": 0.065,
+  "lead": true,
+  "year": 2011
+ }
+]

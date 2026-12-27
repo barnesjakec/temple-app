@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.305,
+  "file": "Houston_Temple-a.png",
+  "building": 0.294,
+  "blocked": 0.128,
+  "edge": 0.0,
+  "sky": 0.632,
+  "interior": 0.0,
+  "bright": 163,
+  "height": 0.909,
+  "color": 51.4,
+  "skyBright": 198,
+  "landscaping": 0.244,
+  "lead": true,
+  "year": 2006
+ }
+]

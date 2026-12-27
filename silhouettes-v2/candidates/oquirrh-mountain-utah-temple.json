@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.804,
+  "file": "$EDC0235.jpg",
+  "building": 0.147,
+  "blocked": 0.089,
+  "edge": 0.0,
+  "sky": 0.588,
+  "interior": 0.0,
+  "bright": 120,
+  "height": 0.635,
+  "color": 47.1,
+  "skyBright": 150,
+  "landscaping": 0.144,
+  "lead": true,
+  "oldGood": true,
+  "year": 2010
+ }
+]

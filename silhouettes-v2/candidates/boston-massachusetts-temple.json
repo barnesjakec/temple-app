@@ -1,0 +1,18 @@
+[
+ {
+  "score": 0.023,
+  "file": "Bostontemple.JPG",
+  "building": 0.276,
+  "blocked": 0.142,
+  "edge": 0.0,
+  "sky": 0.567,
+  "interior": 0.0,
+  "bright": 149,
+  "height": 0.756,
+  "color": 50.8,
+  "skyBright": 142,
+  "landscaping": 0.341,
+  "lead": true,
+  "year": 2005
+ }
+]

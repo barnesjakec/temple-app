@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.326,
+  "file": "Deseret_Peak_Utah_Temple_outside_-_2024.jpg",
+  "building": 0.312,
+  "blocked": 0.017,
+  "edge": 0.08,
+  "sky": 0.569,
+  "interior": 0.0,
+  "bright": 93,
+  "height": 0.733,
+  "color": 85.0,
+  "skyBright": 80,
+  "landscaping": 0.033,
+  "lead": true,
+  "oldGood": true,
+  "year": 2024
+ }
+]

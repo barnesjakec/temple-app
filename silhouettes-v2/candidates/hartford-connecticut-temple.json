@@ -1,0 +1,19 @@
+[
+ {
+  "score": 0.771,
+  "file": "Hartford_Connecticut_Temple_2019.jpg",
+  "building": 0.179,
+  "blocked": 0.072,
+  "edge": 0.0,
+  "sky": 0.549,
+  "interior": 0.0,
+  "bright": 148,
+  "height": 0.604,
+  "color": 35.8,
+  "skyBright": 174,
+  "landscaping": 0.348,
+  "lead": true,
+  "oldGood": true,
+  "year": 2019
+ }
+]
