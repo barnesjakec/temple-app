@@ -51,7 +51,26 @@ const data = raw as unknown as Raw;
 
 export const generatedAt = data.generatedAt;
 
-export const temples: Temple[] = [...data.temples].sort((a, b) =>
+/** Wikipedia infoboxes sometimes give a flag, map or Church logo instead of a temple photo. */
+const NOT_A_PHOTO = /(\.svg$|flag_of|_logo|logo_de|_map\.)/i;
+
+/** Fixes known data slips before the app shows them. */
+function clean(t: Temple): Temple {
+  const photo = t.photo && !NOT_A_PHOTO.test(decodeURIComponentSafe(t.photo.url)) ? t.photo : null;
+  // Announced temples often carry the announcer's name in the "dedicated by" field.
+  const dedicatedBy = t.dedicated ? t.dedicatedBy : null;
+  return photo === t.photo && dedicatedBy === t.dedicatedBy ? t : { ...t, photo, dedicatedBy };
+}
+
+function decodeURIComponentSafe(s: string) {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+}
+
+export const temples: Temple[] = data.temples.map(clean).sort((a, b) =>
   shortName(a).localeCompare(shortName(b)),
 );
 
