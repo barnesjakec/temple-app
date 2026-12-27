@@ -1,7 +1,6 @@
 import { Image } from 'expo-image';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { SymbolView } from 'expo-symbols';
-import * as WebBrowser from 'expo-web-browser';
 import { Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
 
 import { Card, FactGrid, StatusPill, T } from '@/components/ui';
@@ -40,14 +39,7 @@ export default function TempleDetail() {
         <T kind="h3" style={styles.h3}>Where it stands</T>
         <Stages t={t} />
         <Design t={t} />
-        <T kind="small" style={{ marginTop: 20 }}>
-          Details from Wikipedia (CC BY-SA). Templepedia is unofficial and not affiliated with the Church.
-        </T>
-        {t.wikipediaUrl ? (
-          <Pressable onPress={() => WebBrowser.openBrowserAsync(t.wikipediaUrl!)} style={{ marginTop: 6 }}>
-            <T style={{ color: c.acc, fontFamily: fonts.bodySemi, fontSize: 14 }}>Read more on Wikipedia ›</T>
-          </Pressable>
-        ) : null}
+        <Credits t={t} />
       </View>
     </ScrollView>
   );
@@ -61,9 +53,9 @@ function Hero({ t }: { t: Temple }) {
   return (
     <View>
       <Image source={{ uri: p.thumbUrl ?? p.url }} style={styles.hero} contentFit="cover" transition={200} />
-      <Pressable onPress={() => p.pageUrl && WebBrowser.openBrowserAsync(p.pageUrl)} style={styles.credit}>
+      <View style={styles.credit}>
         <T style={{ color: '#fff', fontSize: 11 }} numberOfLines={1}>Photo: {credit || 'Wikimedia Commons'}</T>
-      </Pressable>
+      </View>
     </View>
   );
 }
@@ -82,11 +74,40 @@ function Actions({ t }: { t: Temple }) {
       {btn(fav[t.id] ? 'Saved' : 'Favorite', fav[t.id] ? 'star.fill' : 'star', !!fav[t.id], () => toggleFav(t.id))}
       {btn(visited[t.id] ? 'Visited' : 'Been here', visited[t.id] ? 'checkmark.circle.fill' : 'checkmark.circle', !!visited[t.id], () => toggleVisited(t.id))}
       {btn('Share', 'square.and.arrow.up', false, () =>
-        Share.share({ message: `${t.name}${t.wikipediaUrl ? `\n${t.wikipediaUrl}` : ''}` }),
+        Share.share({ message: `${t.name}, from Templepedia` }),
       )}
       {t.location ? btn('Map', 'mappin.and.ellipse', false, () => router.navigate({ pathname: '/map', params: { focus: t.id } })) : null}
     </View>
   );
+}
+
+/** Plain-text credits. Nothing here is tappable: the app has no links that leave it. */
+function Credits({ t }: { t: Temple }) {
+  const article = wikiTitle(t.wikipediaUrl);
+  const p = t.photo;
+  const photoCredit = p ? [p.author, p.license].filter(Boolean).join(', ') : '';
+  return (
+    <View style={{ marginTop: 20, gap: 4 }}>
+      <T kind="small">
+        Details from the Wikipedia article {article ? `\u201c${article}\u201d` : 'on this temple'}, used under the Creative Commons Attribution-ShareAlike license (CC BY-SA).
+      </T>
+      {p ? (
+        <T kind="small">Photo: {photoCredit || 'unknown author'}, via Wikimedia Commons.</T>
+      ) : null}
+      <T kind="small">Templepedia is unofficial and not affiliated with the Church.</T>
+    </View>
+  );
+}
+
+function wikiTitle(url: string | null): string | null {
+  if (!url) return null;
+  const last = url.split('/wiki/')[1];
+  if (!last) return null;
+  try {
+    return decodeURIComponent(last.split('#')[0]).replace(/_/g, ' ');
+  } catch {
+    return last.replace(/_/g, ' ');
+  }
 }
 
 const STAGES = ['Announced', 'Groundbreaking', 'Construction', 'Dedicated'];
