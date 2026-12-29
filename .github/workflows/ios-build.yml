@@ -1,26 +1,31 @@
 # Builds the Templepedia iPhone app on Expo's servers, and sends a finished
 # build to App Store Connect (TestFlight) when asked. Run it from the Actions
-# tab ("Run workflow") or through the GitHub API. Needs these repository
-# secrets (Settings > Secrets and variables > Actions):
-#   EXPO_TOKEN     Expo access token (expo.dev > Account settings > Access tokens)
-#   ASC_KEY_P8     full text of the App Store Connect API key .p8 file
-#   ASC_KEY_ID     the key's Key ID
-#   ASC_ISSUER_ID  the Issuer ID shown above the key list
-#   APPLE_TEAM_ID  Team ID from developer.apple.com > Membership details
+# tab ("Run workflow") or through the GitHub API.
+#
+# Needs one repository secret (Settings > Secrets and variables > Actions):
+#   EXPO_TOKEN   Expo access token (expo.dev > Account settings > Access tokens)
+#
+# The App Store Connect API key lives on the Expo account (expo.dev >
+# Account settings > Credentials). scripts/expo-apple-key.mjs fetches it for
+# each run, so no Apple secrets are kept in GitHub.
+#
+# copy-key is a one-time action: it copies the key from the old GitHub
+# secrets (ASC_KEY_P8, ASC_KEY_ID, ASC_ISSUER_ID, APPLE_TEAM_ID) onto the Expo
+# account. After that those four secrets can be deleted.
 name: iOS build
 
 on:
-  # Also runs when .github/ios-request changes on the app branch; that file
-  # holds "build" or "submit".
+  # Also runs when .github/ios-request changes on the app branch; its first
+  # line is "build", "submit", "status" or "copy-key".
   push:
     branches: [app-v1]
     paths: ['.github/ios-request']
   workflow_dispatch:
     inputs:
       action:
-        description: "build = make a new iOS build. submit = send the latest finished build to TestFlight."
+        description: "build = make a new iOS build. submit = send the latest finished build to TestFlight. copy-key = one-time copy of the Apple key into Expo."
         type: choice
-        options: [build, submit, status]
+        options: [build, submit, status, copy-key]
         default: build
       team_type:
         description: "Apple team type"
@@ -39,10 +44,7 @@ jobs:
   ios:
     runs-on: ubuntu-latest
     env:
-      EXPO_ASC_API_KEY_PATH: ${{ github.workspace }}/asc-api-key.p8
-      EXPO_ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-      EXPO_ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-      EXPO_APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
       EXPO_APPLE_TEAM_TYPE: ${{ inputs.team_type || 'INDIVIDUAL' }}
     steps:
       - uses: actions/checkout@v5
@@ -52,41 +54,38 @@ jobs:
         run: |
           a="${{ inputs.action }}"
           [ -n "$a" ] || a="$(head -n1 .github/ios-request | tr -d '[:space:]')"
-          case "$a" in build|submit|status) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
+          case "$a" in build|submit|status|copy-key) ;; *) echo "::error::Unknown action '$a'"; exit 1;; esac
           echo "action=$a" >> "$GITHUB_OUTPUT"
 
-      - name: Check the secrets are there
+      - name: Check the Expo token is there
         run: |
-          missing=""
-          for v in EXPO_TOKEN ASC_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID APPLE_TEAM_ID; do
-            [ -n "${!v}" ] || missing="$missing $v"
-          done
-          if [ -n "$missing" ]; then echo "::error::Missing repository secrets:$missing"; exit 1; fi
-        env:
-          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          if [ -z "$EXPO_TOKEN" ]; then echo "::error::Missing repository secret: EXPO_TOKEN"; exit 1; fi
 
       - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
 
+      - name: Copy the Apple key from GitHub secrets into Expo (one time)
+        if: steps.what.outputs.action == 'copy-key'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: node scripts/expo-apple-key.mjs upload
+
       - uses: expo/expo-github-action@v9
+        if: steps.what.outputs.action != 'copy-key'
         with:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
 
       - run: npm ci
-
-      - name: Write the App Store Connect key file
-        run: printf '%s\n' "$ASC_KEY_P8" > asc-api-key.p8
-        env:
-          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        if: steps.what.outputs.action != 'copy-key'
 
       - name: Create the Expo project if it doesn't exist yet
+        if: steps.what.outputs.action != 'copy-key'
         run: |
           if [ "$(jq -r '.expo.extra.eas.projectId // empty' app.json)" = "" ]; then
             eas init --non-interactive --force
@@ -98,6 +97,10 @@ jobs:
           else
             echo "Expo project already linked"
           fi
+
+      - name: Get the Apple key from Expo
+        if: steps.what.outputs.action == 'build' || steps.what.outputs.action == 'submit'
+        run: node scripts/expo-apple-key.mjs fetch
 
       - name: Build for iOS
         if: steps.what.outputs.action == 'build'
