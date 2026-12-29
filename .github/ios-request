@@ -1,2 +1,2 @@
-status
-# check build 7 upload
+copy-key
+# one-time copy of the Apple key from GitHub secrets into Expo
